@@ -4,7 +4,7 @@ const englishWorks = {
     "A valley at sunrise, from a line drawing",
     "A simple mountain sketch sets the perspective for a photographic landscape.",
     "Follow the river bend, horizon and tree crown across both images. Texture and light change substantially, while those three landmarks remain recognizable.",
-    "The drawing is supplied as an editing input. The instruction fixes the layout, proportions and perspective, and leaves material and lighting choices to the model. Drag the slider on the homepage to inspect the result.",
+    "The drawing is supplied as an editing input. The instruction fixes the layout, proportions and perspective, and leaves material and lighting choices to the model. Drag the slider in this case to inspect the result.",
     [
       "Notebook: sketch-to-image edit"
     ],
@@ -1890,15 +1890,307 @@ const englishWorks = {
       "Inspect the implementation and run instructions",
       "Open the pinned game entry point"
     ]
+  ],
+  "split-cook-props": [
+    "Dungeon props that open and break",
+    "Three pairs of sprites give treasure chests, crates and stone doors distinct states.",
+    "Coins appear when the chest opens. Slats break away from the crate. The stone arch remains after the door opens. Each of the six source images is 256 × 256.",
+    "The original prompt lists the props and asks for one consistent style. The asset-pack settings give each piece a transparent background.",
+    [
+      "Original prompt and generation settings"
+    ],
+    [
+      "Closed chest",
+      "Open chest",
+      "Browse the prop set"
+    ],
+    "Read the original prompt"
+  ],
+  "split-cook-buildings": [
+    "Isometric houses for a town street",
+    "A two-word prompt and a fixed isometric view produce a group of houses.",
+    "Each house shows two exterior walls. Charcoal, red and blue roofs distinguish the three examples. The chimney house also has a twelve-frame loop and a matching sprite sheet.",
+    "The preset specifies a detailed style, isometric view and transparent background. The repository pairs those settings with standalone buildings and animated variants.",
+    [
+      "Original prompt and generation settings"
+    ],
+    [
+      "Play the building loop",
+      "Inspect the sprite sheet",
+      "Browse the buildings"
+    ],
+    "Read the original prompt"
+  ],
+  "split-cook-icons": [
+    "Spell icons that read at hotbar size",
+    "Fire, ice, lightning and a vortex keep distinct silhouettes in a shared square format.",
+    "The fireball has a yellow core and an orange trail. The ice crystal radiates outwards and the lightning branches at sharp angles. The preview shows the first eight individual exports.",
+    "The author combines a short subject prompt with a seven-by-seven grid setting and a detailed style. The repository provides individual icons.",
+    [
+      "Original prompt and generation settings"
+    ],
+    [
+      "Fireball icon",
+      "Ice crystal icon",
+      "Browse individual icons"
+    ],
+    "Read the original prompt"
+  ],
+  "split-cook-logo": [
+    "A title logo for Loot Goblins",
+    "A fictional dungeon game gets a transparent wordmark from its name and a one-line pitch.",
+    "The yellow LOOT sits above the green GOBLINS. A goblin peers over the lettering and a skull clasp anchors the red banners below. The original is 1024 pixels square.",
+    "The author supplies the title and a dungeon-race pitch, then chooses a detailed splash-art preset with a transparent background. The finished wordmark ships alongside other game logos.",
+    [
+      "Original prompt and generation settings"
+    ],
+    [
+      "Inspect the transparent wordmark"
+    ],
+    "Read the original prompt"
+  ],
+  "split-racing-kit": [
+    "Eleven sprites for a top-down race",
+    "Cars, pickups and road markings share one overhead view, making their scale easy to check together.",
+    "The blue player car trails three differently shaped opponents. Cones, a barrel and two pickups read smaller than the cars; a chequered finish strip spans the road.",
+    "A shared camera rule fixes the overhead angle. Each vehicle gets a heading, while road pieces, obstacles and the finish strip have their own briefs. A demo composes the generated sprites.",
+    [
+      "Read the eleven asset briefs"
+    ],
+    [
+      "See the track composition",
+      "Inspect the scene assembly"
+    ]
+  ],
+  "split-match-pieces": [
+    "Match-three gems and clearing effects",
+    "Five ordinary gem colours, a rainbow piece and a clearing effect are shown together on a five-by-five board.",
+    "Red, blue, green, yellow and purple gems stand out against the dark cells. Three illuminated yellow pieces share an upper-left highlight; a fused special piece and burst remain distinct at the centre.",
+    "The common art direction fixes the cut, lighting and shadow. Separate briefs define five gem colours, two special pieces, two effects and the board cell.",
+    [
+      "Read the piece and effect briefs"
+    ],
+    [
+      "Inspect the composed board",
+      "Inspect the board composition"
+    ]
+  ],
+  "split-rpg-stat-hud": [
+    "Character stat icons at 16 pixels",
+    "Agility, dexterity, cooldown and health regeneration each have a single silhouette for the character sheet and combat chips.",
+    "The transparent PNGs show a winged boot, target, hourglass and green heart with an up arrow. The heart retains a small sparkle, and each stat reads by shape.",
+    "The author records each subject brief and requests small-size readability. Green subjects are keyed from magenta, while other colours can use a lime backdrop.",
+    [
+      "Read the individual stat prompts",
+      "Read the shared style and backdrop blocks"
+    ],
+    [
+      "Inspect the agility boot",
+      "Inspect the dexterity target",
+      "Inspect the cooldown hourglass",
+      "Inspect the regeneration heart"
+    ]
+  ],
+  "split-castle-room-kit": [
+    "A library and study for one castle",
+    "The first room sets the colours, scale and floor materials for the second.",
+    "The side-by-side output shares stone walls, cream tiles, red rugs and a central desk. The second image adds a fireplace and armchairs. The script links the library’s east door to the study’s west door.",
+    "The production script includes both Portuguese room briefs and the door coordinates. Generating the second room references the first room revision to keep their styles related.",
+    [
+      "Read the room briefs and doorway links"
+    ],
+    [
+      "Inspect the two rooms side by side",
+      "Read the floor-plan trial notes"
+    ]
+  ],
+  "split-sunset-parallax": [
+    "A sunset forest for a scrolling platformer",
+    "Separately generated sky and terrain planes move at different rates to create depth.",
+    "Across the 48-frame preview, the orange sky and trees drift slowly while the grass and soil pass faster. The published camera trial accepts sky and ground together and records seam problems with the extra hills plane.",
+    "The brief specifies a sunset forest, side-on projection, horizontal repetition and layer transparency. The final two-plane stack uses a 0.15 factor for the sky and 1.0 for the ground.",
+    [
+      "Read the layer-generation brief",
+      "Read the two-plane camera settings"
+    ],
+    [
+      "Watch the moving parallax background",
+      "Read the camera and seam trial notes"
+    ]
+  ],
+  "split-hud-spells": [
+    "Blue flame and healing hotkeys",
+    "A 64-pixel flame and a 100-pixel healing emblem stay distinct at hotbar scale.",
+    "The flame has a bright spiral core. A broken green ring frames the healing cross. Each transparent PNG embeds its own prompt and ComfyUI graph.",
+    "The icon graph asks for one compact glyph, then removes the background, limits the palette and adds a black outline. The graph is free to download. Its image-generation node is metered.",
+    [
+      "Open the icon graph",
+      "Read the settings"
+    ],
+    [
+      "Blue flame PNG with embedded prompt",
+      "Healing PNG with embedded prompt"
+    ]
+  ],
+  "split-roster-figures": [
+    "A wizard and an armored warrior at rest",
+    "Two standing sprites serve as full-body reference frames for later animation.",
+    "The 128×128 wizard separates robe, hands and white beard into readable shapes. The 256×256 warrior keeps the visor, pauldrons and breastplate detail. Each transparent image contains its own prompt.",
+    "The character graph controls canvas size, palette and outline. Dropping an original PNG into ComfyUI reveals the saved graph and character prompt. Running the image node incurs a service charge.",
+    [
+      "Open the full-body character graph"
+    ],
+    [
+      "128-pixel wizard with embedded graph",
+      "256-pixel warrior with embedded graph"
+    ]
+  ],
+  "split-cutout-rig": [
+    "Rigging a scarfed adventurer in eight pieces",
+    "A painted character is separated into aligned body and equipment layers for cutout animation.",
+    "The published board lays sleeves, boots, head and cape on checkerboards, then shows the reassembled character underneath. The original input is also available.",
+    "The graph names eight parts in draw order. SAM locates each one and a FLUX instruction completes areas hidden behind other layers. The export records alignment, draw order and suggested pivots.",
+    [
+      "Read the segmentation and inpainting graph"
+    ],
+    [
+      "Inspect the parts and final composite",
+      "Inspect the input character"
+    ]
+  ],
+  "split-sprite-lighting": [
+    "Relighting a 2D character with a moving light",
+    "A pixel knight and a painted adventurer each receive a normal map for use with engine lights.",
+    "The comparison board puts the original sprites, violet normal maps and several light directions side by side. The scarf and belt pick up different highlights under side lighting.",
+    "The pixel graph estimates surface direction from the silhouette and shading. The HD graph blends in MoGe-2 predictions and previews a circling light. Both graphs preserve their inputs and blend settings.",
+    [
+      "Open the HD normals workflow",
+      "Open the pixel normals workflow"
+    ],
+    [
+      "Compare the originals, normals and lighting"
+    ]
+  ],
+  "split-slime-hop": [
+    "Six frames of a teal slime hop",
+    "A short character prompt and a hand-authored indexed template produce six repeatable hop poses.",
+    "The teal body spreads on contact and tightens in midair. Its amber core and crown shard shift with the silhouette. The original loop and sheet are both available.",
+    "The author publishes the character prompt, six-frame setting and pixel specification. This local v5 renderer assembles hand-authored pose layers and uses no online model for the example.",
+    [
+      "Read the prompt and reproduction settings",
+      "Inspect the pixel specification"
+    ],
+    [
+      "Watch the hop loop",
+      "Inspect all six frames"
+    ]
+  ],
+  "split-scrapyard-robot": [
+    "A scrapyard robot in sixteen 32-pixel poses",
+    "One robot description becomes a four-direction walk sheet plus four standalone poses.",
+    "The 128×128 original has sixteen cells. The orange drum body, red antenna lamp and green arm stay legible as the robot turns. The down-walk GIF can be checked against the first row.",
+    "The creator publishes the complete robot description with its output and records one variant at seed 42. The layout gives three columns to walk poses and one to standalone poses.",
+    [
+      "Read the robot prompt and seed",
+      "Read the licensing notes"
+    ],
+    [
+      "Inspect the original robot sheet",
+      "View the down-walk loop"
+    ]
+  ],
+  "split-iso-city-builder": [
+    "Iso City Builder, from a single crossroads",
+    "Lay roads, zone homes and extend utilities across an isometric grid. The same road network routes the cars through town.",
+    "The opening grid has one building at a crossroads and a budget of 5,000. Pressing V toggles utility coverage. Selecting residential zoning highlights the five-dollar tile tool.",
+    "The brief asks for zoning, roads and growing buildings. Its design file sets the road, demand and utility rules, and the companion skill describes their implementation.",
+    [
+      "Original prompt and game design",
+      "Game-specific production workflow"
+    ],
+    [
+      "Author’s gameplay capture",
+      "Complete runnable project"
+    ]
+  ],
+  "split-ember-isle": [
+    "Ember Isle, a three-heart island adventure",
+    "Five regions lead from the coast through snow to a volcano. Code paints the characters, terrain and slashes.",
+    "Starting a new game opens the seaside with three hearts, a sword and a ten-enemy objective. Shore edges, palm trees and moving creatures share the low-resolution pixel grid.",
+    "The public skill explicitly names Ember Isle as its reference implementation. It couples its art rules with enemies, level progression, saved games and campaign checks.",
+    [
+      "Game-specific production workflow"
+    ],
+    [
+      "Author’s gameplay capture",
+      "Complete runnable project"
+    ]
+  ],
+  "split-nova-blitz": [
+    "Nova Blitz and the scoring nova",
+    "Steer a cyan ship through a vertical star field, chain hits and time a screen-clearing nova.",
+    "Moving across the first wave and firing destroyed four targets and raised the score from zero to 400 during review. The cyan blast ring and segmented shield stand out against the dark field.",
+    "The state file retains the one-line brief and specifies automatic fire, two nova charges and a victory condition. The repository also preserves sprite descriptions and the generation script.",
+    [
+      "Original prompt and game design",
+      "Generation script and level design"
+    ],
+    [
+      "Author’s gameplay capture",
+      "Complete runnable project"
+    ],
+    "Original prompt from the game state"
+  ],
+  "split-sewer-bot": [
+    "Sewer Bot and the five batteries",
+    "A maintenance robot gathers power cells while crossing a sewer full of mechanical pests and toxic platforms.",
+    "The playable opening places the robot in a lower tunnel. Moving right changes its position against the orange pipe wall. Separate HUD elements track health and progress toward five batteries.",
+    "The published brief specifies the robot and sewer setting. Its design file describes power cells, glowing acid, enemies and the objective. The generation script retains the matching level layouts.",
+    [
+      "Original prompt and game design",
+      "Generation script and level design"
+    ],
+    [
+      "Author’s gameplay capture",
+      "Complete runnable project"
+    ]
+  ],
+  "split-pixel-town": [
+    "Pixel Town and its five hidden chests",
+    "Follow village paths to hidden chests and approach residents to start conversations. Exploration and dialogue drive the game.",
+    "The character can walk along the road from the central crossroads, past houses, flowers and wandering residents. A separate game-state counter tracks discovered chests toward the five-chest goal.",
+    "The brief combines exploration, local conversations and a treasure hunt. The design record specifies four-way movement and a talk action. The script defines the villagers, chests and map.",
+    [
+      "Original prompt and game design",
+      "Generation script and level design"
+    ],
+    [
+      "Author’s gameplay capture",
+      "Complete runnable project"
+    ]
+  ],
+  "split-redrock": [
+    "Redrock, a cel-shaded downhill race",
+    "Four cars line up on a coastal mountain ridge. Code generates the course, cars, spectators and engine sounds at runtime.",
+    "Pressing Enter starts the race countdown. The course profile shows 5.6 km and a 468 m descent, with fourth-place grid position at the lower left. Wind turbines and distant ridges have crisp outlines.",
+    "The author kept the original brief, specifying a close chase camera, ink outlines, cornering and road dust. The project includes fixed course seeds and verification tools.",
+    [
+      "Read the original production brief"
+    ],
+    [
+      "Play the downhill race",
+      "Track design and controls"
+    ]
   ]
 };
 const englishCategories = {
-  "图像设计":"Image & design", "文字出版":"Writing & publishing", "音乐声音":"Sound & music", "游戏设计与实现":"Game design & development",
+  "图像设计":"Image & design", "文字出版":"Writing & publishing", "音乐声音":"Sound & music", "完整游戏制作":"Full game creation", "游戏素材与系统":"Game assets & systems",
   "科学数据":"Science & data", "三维空间":"3D & space", "工程制造":"Engineering", "动态影像":"Motion"
 };
 const englishAuthors = {qwen:"Qwen team"};
 const interfaceText = {
   zh:{
+    games:"游戏制作", fullGameIntro:"从制作原稿到能上手玩的游戏。", gameAssetIntro:"拆看角色动作、界面、关卡和玩法系统。",
     name:"提示词乐园", title:"promptparady · 提示词乐园", description:"通过可验证的作品，寻找 GitHub 上开放授权的提示词与创作工作流。",
     skip:"跳到作品索引", home:"提示词乐园首页", navigation:"主导航", index:"作品索引", notes:"收录手记", shuffle:"随机发现", pick:"编辑选片", hero:["线稿里的","山谷日出。"], heroDescription:"同一条河、同一棵树。从几笔轮廓到山间晨光，拖动分界线，看模型怎样保住画面的构图。", readCase:"翻开创作档案", before:"输入线稿", after:"生成作品",
     sketchAlt:"编辑前的山脉、河流、树木轮廓", valleyAlt:"成图中的山间日出、蜿蜒的河流和右侧树木",range:"调整线稿所占比例", rangeValue:"线稿", search:"搜索作品、模型、作者…",searchLabel:"搜索作品、模型、作者或仓库",licenseLabel:"按提示词许可筛选", allLicenses:"全部许可", customLicense:"工作流专用许可", groupLabel:"按类别筛选",all:"全部",rank:"按编辑推荐排列",
@@ -1906,7 +2198,7 @@ const interfaceText = {
     stats:(n,r)=>n+" 组作品 · "+r+" 个来源仓库", matches:(n,t)=>"找到 "+n+" 组作品，共 "+t+" 组",
     record:"首轮检索与活跃度核验（JSON）", searchNotes:"怎样找到这些项目", acceptNotes:"一组作品怎样入选", artNotes:"如何读预览和原稿", credits:"素材署名与许可", licenseText:"许可文本",
     intro:(n,r)=> "2026 年 12 月 1 日 · 本期收录 "+n+" 组作品，来自 "+r+" 个来源仓库。",
-    discovery:"首轮检索得到 566 个仓库。本轮扩大到 29 组检索，并沿六份精选清单寻找原始项目。可以在候选池查看仓库、提示词与成品线索，以及固定提交中的成对文件。",
+    discovery:"首轮检索得到 566 个仓库。本轮扩大到 34 组检索，并沿六份精选清单寻找原始项目。可以在候选池查看仓库、提示词与成品线索，以及固定提交中的成对文件。",
     lastCommit:"默认分支最近提交",
     selection:[
       "仓库活跃：截至 2026 年 12 月 1 日，默认分支最近一次提交须晚于 2025 年 12 月 1 日，按北京时间的日期判断。文档提交也算；单纯新增 star 或 issue 不计。",
@@ -1914,13 +2206,14 @@ const interfaceText = {
       "作品可验证：作者发布了可查看、试听、下载或运行的具体成品，并有记录把它与这套提示词联系起来。",
       "质量有依据：成品完成了明确任务，条目能指出可亲自检查的细节，例如改图前后的构图、整篇漫画的角色连续性或曲谱与录音的对应关系。"
     ],
-    assessment:"入选依据是公开作品和创作记录的编辑审阅。星数仅用于发现候选。目前没有统一数值评分，也没有逐项重新运行模型。",
+    assessment:"完整游戏制作收录原稿或制作工作流能对应到一款可玩游戏的案例。游戏素材与系统收录独立可核对的角色动作、地块、界面、关卡、玩法或试玩工具。每组作品只在一栏计数。入选依据是公开作品和创作记录的编辑审阅。星数仅用于发现候选。目前没有统一数值评分，也没有逐项重新运行模型。",
     previews:"作品按钮通往原版文件、试听或演示。索引中的文字题签由本站排版。图片预览可能缩放、转码或取自单帧。多视角定位、舱位存活率、知识图节点、摘要长度、小费金额和音乐波形均按来源数据重绘。CADAM 封面取自作者发布的环绕动图，详情提供上游原件。原稿摘段保留原语言，完整版本见固定提交。",
     fable:"例如，Fable 仓库将 CC0 用于清单；链接的作品仍要追到作者授权。没有找到提示词授权或找不到对应成品的案例，均留在候选阶段。",fableLink:"查看清单原声明",
     extra:"论文延伸阅读",poem:"用押韵诗证明质数无穷",extraNote:"（独立论文案例，未计入 GitHub 作品统计）。",
     nojs:"请启用 JavaScript 查看分类作品档案。", dataLink:"读取完整目录数据"
   },
   en:{
+    games:"Game development", fullGameIntro:"From the original brief to a playable game.", gameAssetIntro:"Explore character animation, interfaces, levels and mechanics.",
     name:"Prompt Paradise", title:"promptparady · Prompt Paradise", description:"Discover openly licensed prompts and creative workflows on GitHub through the finished work they produced.",
     skip:"Skip to the collection",home:"Prompt Paradise home",navigation:"Main navigation",index:"Collection",notes:"Field notes",shuffle:"Surprise me",pick:"Editor's pick",hero:["A valley,","at sunrise."],heroDescription:"One river, one tree. Drag the divider to see which lines survived the journey from a rough sketch to a sunlit valley.",readCase:"Explore the case",before:"Input sketch",after:"Final image",
     sketchAlt:"Input line drawing of the mountains, river and tree",valleyAlt:"Finished image of sunrise over a winding river with a tree on the right",range:"Adjust the share of the input sketch",rangeValue:"Input sketch",search:"Search works, models, authors…",searchLabel:"Search by work, model, author or repository",licenseLabel:"Filter by prompt license",allLicenses:"All licenses",customLicense:"Workflow-specific terms",groupLabel:"Filter by category",all:"All",rank:"In editorial order",
@@ -1928,7 +2221,7 @@ const interfaceText = {
     stats:(n,r)=>n+" works · "+r+" source repositories", matches:(n,t)=>n+" of "+t+" works match",
     record:"First search and activity audit (JSON)",searchNotes:"Finding the projects",acceptNotes:"What qualifies",artNotes:"Reading the previews and prompts",credits:"Credits and licenses",licenseText:"License text",
     intro:(n,r)=> "1 December 2026 · "+n+" works from "+r+" source repositories.",
-    discovery:"The first search found 566 repositories. The expanded pool uses 29 searches and follows six curated lists. It includes pinned leads to prompts and outputs, and a separate queue of matching workflow and media files.",
+    discovery:"The first search found 566 repositories. The expanded pool uses 34 searches and follows six curated lists. It includes pinned leads to prompts and outputs, and a separate queue of matching workflow and media files.",
     lastCommit:"Latest default-branch commit",
     selection:[
       "Active repository: for the 1 December 2026 review, the default branch must have a commit dated after 1 December 2025, using Shanghai calendar dates. Documentation commits count. Stars and issues alone do not.",
@@ -1936,7 +2229,7 @@ const interfaceText = {
       "Verifiable output: the creator provides a specific work that can be viewed, heard, downloaded or run, and a record connecting it to the prompts.",
       "Observable quality: the work meets a clear objective and the entry identifies a detail to inspect, such as preserved composition, character continuity across a comic or correspondence between a score and a recording."
     ],
-    assessment:"Selections reflect editorial review of published works and process records. Stars help discover candidates. There is no numerical quality score, and the model runs have not all been independently reproduced.",
+    assessment:"Full game creation pairs a brief or workflow with a playable game. Game assets and systems covers individually verifiable animations, tiles, interfaces, levels, mechanics and playtesting tools. Each case counts once. Selections reflect editorial review of published works and process records. Stars help discover candidates. There is no numerical quality score, and the model runs have not all been independently reproduced.",
     previews:"Output links open the original files, recordings or demos. Typographic covers are our own layouts. Image previews may be resized, transcoded or extracted from a frame. Multiview, Titanic, knowledge-graph, summary-length, receipt and audio graphics are redrawn from the published data. The CADAM covers use stills from the original orbit animations. Case links open the originals. Quoted prompts stay in the language in which they were written.",
     fable:"For example, the Fable repository applies CC0 to its list. Works linked from the list require their own licensing evidence. Candidates lacking prompt reuse terms or a matched output stay outside the collection.",fableLink:"Read the list's license statement",
     extra:"Related paper",poem:"A rhyming proof of the infinitude of primes",extraNote:" (a separate paper example, excluded from the GitHub totals).",
@@ -1954,5 +2247,10 @@ const promptTranslations = {
   "cad-01-twisted-hex-vase": "设计一个扭转的六边形花瓶。中空壳体约 150 毫米高，从 70 毫米的底部收窄至 50 毫米的瓶口。六边形截面从底到顶旋转 120 度，壁厚 2 毫米，底部封闭。",
   "cad-02-knurled-control-knob": "做一个直径 40 毫米、高 22 毫米的滚花旋钮。侧面为菱形滚花，顶部有凸起的指示线，设 6 毫米 D 形轴孔，侧面留 M3 紧定螺钉孔。",
   "cad-04-honeycomb-bracket": "设计一个 90 度安装角架，两片法兰均为 80 × 80 毫米、厚 5 毫米。两面用六边形蜂窝镂空减重，留四个 M5 安装孔，内角倒圆。",
-  "cad-09-herringbone-planetary-gearbox": "建模一个模数 1.5 的人字齿行星齿轮级。中央太阳轮 18 齿，三个 18 齿行星轮与其啮合，内齿圈有 54 齿，用行星架连接三个行星轮轴。太阳轮、行星轮、齿圈和行星架分别着色。"
+  "cad-09-herringbone-planetary-gearbox": "建模一个模数 1.5 的人字齿行星齿轮级。中央太阳轮 18 齿，三个 18 齿行星轮与其啮合，内齿圈有 54 齿，用行星架连接三个行星轮轴。太阳轮、行星轮、齿圈和行星架分别着色。",
+  "split-cook-props": "俯视角地牢探险素材包：宝箱、木桶、火把、木箱、瓮、门、剑、盾、史莱姆、骷髅、金币和战利品。整套素材保持同一种风格。",
+  "split-cook-buildings": "角色扮演游戏建筑",
+  "split-cook-icons": "魔法法术",
+  "split-cook-logo": "游戏名称：“Loot Goblins”\n\n简介：一群哥布林在地牢里竞逐的探险游戏。",
+  "split-nova-blitz": "霓虹风格的太空街机射击游戏，在发光的赛博朋克宇宙里迎战一波波外星战机。"
 };

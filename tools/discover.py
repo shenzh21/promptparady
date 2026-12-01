@@ -24,7 +24,8 @@ SEARCHES = {
     "sound": ["topic:text-to-music", "topic:music-generation", "topic:text-to-audio"],
     "writing": ["story generation in:description", "comic generation in:description", "novel generation in:description", "论文 海报 in:readme prompt"],
     "science": ["chart generation in:description", "data analysis agent in:description", "report generation llm in:description"],
-    "games": ["generative agents in:name", "LLM game in:description", "AI narrative in:description"],
+    "games": ["generative agents in:name", "LLM game in:description", "AI narrative in:description", "playable game original prompt in:readme", "game jam prompts in:description"],
+    "game-assets": ["spritesheet workflow game in:readme", "game asset prompts in:description", "tileset generation in:description"],
     "spatial": ["topic:text-to-3d", "text to cad in:description", "3D generation in:description"],
     "workflow": ["ComfyUI workflows in:description", "prompt gallery in:description", "プロンプト 生成 in:description", "提示词 工作流 in:description", "awesome prompts in:name"]
 }

@@ -60,7 +60,7 @@ h1 em {font-style:normal;color:#ff996d}
 .section-head {justify-content:space-between;gap:1.25rem;align-items:flex-end}
 .kicker {margin:0 0 .18rem;color:var(--accent);font:700 .75rem var(--mono);letter-spacing:.14em}
 .section-head h2 {margin:0;font-size:clamp(2rem,3vw,3rem);line-height:1.15;letter-spacing:-.055em}
-#work-count {font:500 1rem var(--mono);color:var(--muted);letter-spacing:0;vertical-align:top;margin-left:.6rem}
+#catalog-title span {font:500 1rem var(--mono);color:var(--muted);letter-spacing:0;vertical-align:top;margin-left:.6rem}
 .tools {gap:.55rem}
 .search,.selectwrap {background:#fffefa;border:1px solid #c7cbc0;border-radius:4px;display:flex;align-items:center;height:2.8rem}
 .search {padding:0 .8rem;gap:.6rem}
@@ -168,3 +168,18 @@ html[lang=en] .kicker {text-transform:uppercase}
   .selectwrap select {min-width:0;text-overflow:ellipsis}
 }
 
+.game-shelf {margin:1.5rem 0 2.7rem}
+.game-shelf h1 {font-size:clamp(2rem,3.3vw,3.2rem);margin:0 0 .85rem}
+.game-paths {display:grid;grid-template-columns:1.25fr 1fr;gap:.8rem}
+.game-path {position:relative;display:grid;align-items:end;min-width:0;isolation:isolate;overflow:hidden;background:#19261f;color:white;text-decoration:none;border-radius:.55rem;min-height:clamp(14rem,24vw,23rem)}
+.game-path img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.game-path::before {content:"";position:absolute;inset:0;background:linear-gradient(180deg,#16201c08 25%,#10181462 48%,#101814f5 100%);z-index:-1}
+.game-path div {padding:clamp(1rem,2.2vw,2rem)}
+.game-path h2 {font-size:clamp(1.5rem,2.5vw,2.65rem);line-height:1.1;margin:.35rem 0;letter-spacing:-.035em}
+.game-path:hover h2 {text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:1.5px}
+.game-path p {color:#e9eee8;margin:0;font-size:.94rem}
+.path-caption {font:.82rem var(--mono);color:#f5dcbb}
+.path-count {font:.8rem var(--mono);margin-left:.48rem;vertical-align:super;color:#f5dcbb;letter-spacing:0}
+#reader-body .compare {margin:1rem 0;aspect-ratio:1.65;min-height:0;border-radius:.3rem}
+@media(max-width:670px){.game-paths{grid-template-columns:1fr 1fr;gap:.55rem}.game-path{min-height:12.5rem}.game-path div{padding:.8rem}.game-path p{font-size:.84rem}.game-path h2{font-size:1.35rem}}
+@media(max-width:460px){.game-paths{grid-template-columns:1fr}.game-path{min-height:10.7rem}.game-shelf{margin:1rem 0 1.8rem}}

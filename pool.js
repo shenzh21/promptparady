@@ -11,7 +11,7 @@ const txt = {
     personal:"手工标记保存在当前浏览器，可以导出。正式收录需要核对原稿、许可、对应成品和质量理由。",
     status:["待审阅","优先精读","已看，暂缓","已看，排除"], catalog:"已进正式索引", export:"导出我的标记",score:"线索分",commit:"最近提交",source:"原稿线索",output:"成品线索",readme:"固定版本 README",unknown:"许可待核",
     marks:"审阅标记", hit:n=>n+" 个匹配仓库", none:"没有匹配仓库。试试其他关键词或筛选条件。",previous:"上一页",next:"下一页",pg:(i,n)=>i+" / "+n,placeholder:"名称、描述或清单来源", storage:"当前浏览器无法保存标记。你仍可以导出本次选择。",
-    groups:{image:"图像",motion:"动态影像",sound:"声音",writing:"写作与出版",science:"科学与数据",games:"游戏",spatial:"三维与 CAD",workflow:"工作流",lists:"精选清单及引荐",editor:"正式索引来源"}
+    groups:{image:"图像",motion:"动态影像",sound:"声音",writing:"写作与出版",science:"科学与数据",games:"游戏", "game-assets":"游戏素材与系统",spatial:"三维与 CAD",workflow:"工作流",lists:"精选清单及引荐",editor:"正式索引来源"}
   },
   en: {
     title:"Candidate pool",back:"Collection",loading:"Loading repository snapshot…",failed:"The snapshot could not be loaded. Open this page through the local preview or static host, or download the JSON.",
@@ -22,7 +22,7 @@ const txt = {
     personal:"Review marks are stored in this browser and can be exported. Admission to the catalog requires checking the source prompt, license, matched output and observable quality.",
     status:["Unreviewed","Shortlist","Reviewed · hold","Reviewed · exclude"],catalog:"In the catalog",export:"Export my marks",score:"Signal score",commit:"Latest commit",source:"Prompt lead",output:"Output lead",readme:"Pinned README",unknown:"License unresolved",
     marks:"Review mark",hit:n=>n+(n===1?" matching repository":" matching repositories"),none:"No matches. Try another keyword or filter.",previous:"Previous",next:"Next",pg:(i,n)=>i+" / "+n,placeholder:"Name, description or source list",storage:"Browser storage is unavailable. You can still export your marks for this session.",
-    groups:{image:"Images",motion:"Motion",sound:"Sound",writing:"Writing & publishing",science:"Science & data",games:"Games",spatial:"3D & CAD",workflow:"Workflows",lists:"Curated lists and referrals",editor:"Catalog sources"}
+    groups:{image:"Images",motion:"Motion",sound:"Sound",writing:"Writing & publishing",science:"Science & data",games:"Games", "game-assets":"Game assets & systems",spatial:"3D & CAD",workflow:"Workflows",lists:"Curated lists and referrals",editor:"Catalog sources"}
   }
 };
 let lang = new URL(location.href).searchParams.get("lang");

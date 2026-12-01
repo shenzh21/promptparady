@@ -134,7 +134,7 @@ const projects = {
     "licenseFile": "LICENSE",
     "author": "Google Gemini Cookbook",
     "lastCommitDate": "2026-12-01",
-    "lastCommitUrl": "https://github.com/google-gemini/cookbook/commit/e3162f215d01a6fffed68bc4cf499e533c18da7d"
+    "lastCommitUrl": "https://github.com/google-gemini/cookbook/commit/ceba71ca56b89f998e76bb54bc67dcf35d064dc7"
   },
   "google-deepmind--alphageometry": {
     "repo": "google-deepmind/alphageometry",
@@ -459,6 +459,96 @@ const projects = {
     "lastCommitUrl": "https://github.com/hanifwdyt/claude-code-game-toolkit/commit/e002fdf2aaf16c0d84762b632ec8c2526399b532",
     "license": "MIT",
     "licenseFile": "LICENSE"
+  },
+  "spritecook--spritecook-free-game-assets": {
+    "repo": "SpriteCook/spritecook-free-game-assets",
+    "sha": "cd0db67d6f849c8d84e406a436aac76b733a7dba",
+    "license": "CC0-1.0",
+    "licenseFile": "LICENSE",
+    "author": "SpriteCook",
+    "lastCommitDate": "2026-05-23",
+    "lastCommitUrl": "https://github.com/SpriteCook/spritecook-free-game-assets/commit/cd0db67d6f849c8d84e406a436aac76b733a7dba"
+  },
+  "pickbitsai--sprite-generator": {
+    "repo": "pickbitsai/sprite-generator",
+    "sha": "50361cc547e893bd2203c552721402122b580ada",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "author": "pickbitsai",
+    "lastCommitDate": "2026-10-14",
+    "lastCommitUrl": "https://github.com/pickbitsai/sprite-generator/commit/50361cc547e893bd2203c552721402122b580ada"
+  },
+  "ginderjeremiah--gameserver": {
+    "repo": "ginderjeremiah/GameServer",
+    "sha": "55021270f19e53ed7f55d0df5ea4f463c4081266",
+    "license": "GPL-3.0",
+    "licenseFile": "LICENSE",
+    "author": "ginderjeremiah",
+    "lastCommitDate": "2026-07-30",
+    "lastCommitUrl": "https://github.com/ginderjeremiah/GameServer/commit/55021270f19e53ed7f55d0df5ea4f463c4081266"
+  },
+  "alanfrigo--pixel-studio": {
+    "repo": "alanfrigo/pixel-studio",
+    "sha": "cd5a9ca4e07669ab8090c396f50ce6d1d9761a95",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "author": "alanfrigo",
+    "lastCommitDate": "2026-11-20",
+    "lastCommitUrl": "https://github.com/alanfrigo/pixel-studio/commit/cd5a9ca4e07669ab8090c396f50ce6d1d9761a95"
+  },
+  "ghostmmmm--comfyui-pixel-art-workflow": {
+    "repo": "ghostmmmm/comfyui-pixel-art-workflow",
+    "sha": "31cb2995fc90b25178875275673850e8ffb1e2a0",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "author": "ghostmmmm",
+    "lastCommitDate": "2026-09-03",
+    "lastCommitUrl": "https://github.com/ghostmmmm/comfyui-pixel-art-workflow/commit/31cb2995fc90b25178875275673850e8ffb1e2a0"
+  },
+  "brunocpf--spritekiln": {
+    "repo": "brunocpf/spritekiln",
+    "sha": "864d188071ed45e6f673029d2bc7eb918e17edd7",
+    "license": "GPL-3.0-only",
+    "licenseFile": "LICENSE",
+    "author": "brunocpf",
+    "lastCommitDate": "2026-10-22",
+    "lastCommitUrl": "https://github.com/brunocpf/spritekiln/commit/864d188071ed45e6f673029d2bc7eb918e17edd7"
+  },
+  "hongyuanc--loom": {
+    "repo": "hongyuanc/loom",
+    "sha": "dce5a64893ac0b9dafbbf2ac32a41fb3c3672bb9",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "author": "Hong Yuan Cao",
+    "lastCommitDate": "2026-06-26",
+    "lastCommitUrl": "https://github.com/hongyuanc/loom/commit/dce5a64893ac0b9dafbbf2ac32a41fb3c3672bb9"
+  },
+  "mcpbytes--mcpbytes-pixel-sprite": {
+    "repo": "MCPBytes/mcpbytes-pixel-sprite",
+    "sha": "f3b87ff289ffe19c1c43f483ba5370b94257a8a9",
+    "license": "AGPL-3.0-only",
+    "licenseFile": "LICENSE",
+    "author": "MCPBytes",
+    "lastCommitDate": "2026-10-21",
+    "lastCommitUrl": "https://github.com/MCPBytes/mcpbytes-pixel-sprite/commit/f3b87ff289ffe19c1c43f483ba5370b94257a8a9"
+  },
+  "ar9av--game-exa": {
+    "repo": "Ar9av/game-exa",
+    "sha": "d3ded23bc60c99e4ff5c5a6de1e5daa569035266",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "author": "Ar9av",
+    "lastCommitDate": "2026-09-23",
+    "lastCommitUrl": "https://github.com/Ar9av/game-exa/commit/d3ded23bc60c99e4ff5c5a6de1e5daa569035266"
+  },
+  "starknightt--redrock": {
+    "repo": "StarKnightt/redrock",
+    "sha": "028846ab4adf44358ce389f7f3a48738fc574f0b",
+    "license": "ISC",
+    "licenseFile": "README.md#licence",
+    "author": "StarKnightt",
+    "lastCommitDate": "2026-11-03",
+    "lastCommitUrl": "https://github.com/StarKnightt/redrock/commit/028846ab4adf44358ce389f7f3a48738fc574f0b"
   }
 };
 
@@ -466,7 +556,7 @@ const works = [
   {
     "id": "fable-mist",
     "project": "op7418--guizang-game-skill",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "雾锁山门：从分层山雾到可玩的仙侠场景",
     "deck": "作者把六小时制作和七轮试玩中留下的方法写成了一份 Skill。",
     "evidence": "实机演示中，草地、山石和雾层有明显的远近关系。游戏可在网页中操作；作者明确保留游戏美术、音频和文字的权利，本站提供原站入口。",
@@ -497,7 +587,7 @@ const works = [
   {
     "id": "gamebonus-cloudkeep",
     "project": "0xmariowu--cloudkeep",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "Cloudkeep 的空艇与云中生物",
     "deck": "从给云中生物喂食的初稿，追到带捕捉与金币反馈的三维飞行游戏。",
     "evidence": "作者的 44 秒实机导出能直接核对镜头、浮岛间的转向和收集反馈。约第 8、22、36 秒的画面里，右上角金币分别是 77、101 和 118。",
@@ -528,6 +618,126 @@ const works = [
     ],
     "cover": "gamebonus-cloudkeep.webp",
     "model": "Codex · Three.js · Blender"
+  },
+  {
+    "id": "split-iso-city-builder",
+    "project": "ar9av--game-exa",
+    "category": "完整游戏制作",
+    "title": "Iso City Builder · 从十字路口开始造城",
+    "deck": "在等距格网上铺路、划住宅区，给城市接通水电。路网也决定车流怎样穿过街区。",
+    "evidence": "开局只有一栋楼和交叉道路，预算栏显示 5,000。按 V 可以切换水电覆盖层，选住宅工具后，工具栏会亮起每格 5 元的地块。",
+    "process": "原稿把分区、道路和建筑生长写成一个目标。设计文件列出路网、需求与公共设施的规则，配套 Skill 解释如何实现。",
+    "model": "Game Exa · Canvas 2D",
+    "cover": "split-iso-city-builder.webp",
+    "prompts": [
+      [
+        "原始提示词与游戏设计",
+        "examples/iso-city-builder/game-state.json"
+      ],
+      [
+        "与该游戏对应的制作工作流",
+        "skills/iso-city-builder/SKILL.md"
+      ]
+    ],
+    "results": [
+      [
+        "作者的实机画面",
+        "!examples/screenshots/iso-city-builder.jpg"
+      ],
+      [
+        "完整可运行工程",
+        "~examples/iso-city-builder"
+      ]
+    ]
+  },
+  {
+    "id": "split-hud-spells",
+    "project": "ghostmmmm--comfyui-pixel-art-workflow",
+    "category": "游戏素材与系统",
+    "title": "蓝焰与治疗：背包旁的两个技能键",
+    "deck": "64 像素的蓝焰和 100 像素的治疗徽记，在快捷栏尺寸下依然能区分。",
+    "evidence": "火焰的白色回旋内芯与治疗十字的环形外框轮廓不同。两张透明 PNG 都内嵌对应的原始提示词和 ComfyUI 节点图。",
+    "process": "图标工作流先要求单一、紧凑的技能符号，再去背景、压缩颜色并加一圈黑边。工作流可免费下载；重新运行图像生成节点按服务计费。",
+    "model": "GPT Image 2 · ComfyUI",
+    "cover": "split-hud-spells.webp",
+    "prompts": [
+      [
+        "图标制作节点图",
+        "gpt图标生图64，100，128 .json"
+      ],
+      [
+        "运行与参数说明",
+        "README_EN.md#usage"
+      ]
+    ],
+    "results": [
+      [
+        "蓝焰原图与内嵌提示词",
+        "!previews/0001_blue flame magic ability symbol_00001_.png"
+      ],
+      [
+        "治疗原图与内嵌提示词",
+        "!previews/0002_green healing ability symbol_00001_.png"
+      ]
+    ]
+  },
+  {
+    "id": "split-racing-kit",
+    "project": "pickbitsai--sprite-generator",
+    "category": "游戏素材与系统",
+    "title": "俯视赛车的十一件素材",
+    "deck": "车头、路标和道具共用一个俯视角，合成后可以直接检查比例。",
+    "evidence": "成品图中，蓝色赛车前方有三辆轮廓不同的对手车。锥桶、油桶与加速和护盾道具尺寸更小，最上方的黑白终点带横跨路面。",
+    "process": "清单先定下正上方视角，再为每辆车指定朝向，并单独描述直道、弯道、障碍和终点带。作者用同一段演示程序排出赛道。",
+    "model": "OpenAI image workflow",
+    "cover": "split-racing-kit.webp",
+    "prompts": [
+      [
+        "十一项素材的提示词清单",
+        "templates/racing/manifest.json"
+      ]
+    ],
+    "results": [
+      [
+        "查看赛道合成图",
+        "!templates/racing/screenshot.png"
+      ],
+      [
+        "查看素材排布程序",
+        "templates/racing/demo.html"
+      ]
+    ]
+  },
+  {
+    "id": "split-cook-props",
+    "project": "spritecook--spritecook-free-game-assets",
+    "category": "游戏素材与系统",
+    "title": "地牢道具怎样表现「打开」和「损坏」",
+    "deck": "同一套俯视角素材为宝箱、木箱和石门交付了可切换的状态。",
+    "evidence": "打开宝箱后能看见金币，完好的木箱换成断裂的板条，开门后石拱仍然保留。六张原图各为 256 × 256 像素，可以两两对照。",
+    "process": "作者在提示词里列出道具清单，并要求整套风格统一。资产包模式负责一次出一组，透明底方便把物件分别放进场景。",
+    "model": "SpriteCook",
+    "cover": "split-cook-props.webp",
+    "prompts": [
+      [
+        "原始提示词与生成设置",
+        "examples/game-asset-pack/README.md#prompt"
+      ]
+    ],
+    "results": [
+      [
+        "关闭的宝箱",
+        "!examples/game-asset-pack/chest_closed.png"
+      ],
+      [
+        "打开的宝箱",
+        "!examples/game-asset-pack/chest_open.png"
+      ],
+      [
+        "对照整套道具",
+        "~examples/game-asset-pack"
+      ]
+    ]
   },
   {
     "id": "cad-01-twisted-hex-vase",
@@ -584,9 +794,36 @@ const works = [
     "project": "google-gemini--cookbook"
   },
   {
+    "id": "split-ember-isle",
+    "project": "ar9av--game-exa",
+    "category": "完整游戏制作",
+    "title": "Ember Isle · 三颗心出发的像素海岛",
+    "deck": "五个区域贯穿海岸、冰雪和火山，角色、斩击和地形都由代码绘制。",
+    "evidence": "从主菜单开始后，海滨关显示三颗心、初始剑和击败十个敌人的目标。沙滩边缘、棕榈树和移动生物占用同一套低分辨率像素网格。",
+    "process": "作者在公开 Skill 中指定 Ember Isle 为参考实现。美术规则同敌人、关卡、存档和通关检查放在同一份工作流中。",
+    "model": "Game Exa · Phaser 3",
+    "cover": "split-ember-isle.webp",
+    "prompts": [
+      [
+        "与该游戏对应的制作工作流",
+        "skills/pixel-action-adventure/SKILL.md"
+      ]
+    ],
+    "results": [
+      [
+        "作者的实机画面",
+        "!examples/screenshots/ember-isle.png"
+      ],
+      [
+        "完整可运行工程",
+        "~examples/ember-isle"
+      ]
+    ]
+  },
+  {
     "id": "game-brush-blade",
     "project": "emollick--brush-and-blade",
-    "category": "游戏设计与实现",
+    "category": "游戏素材与系统",
     "title": "《Brush & Blade》的八套骑士动作表",
     "deck": "从角色参考图到十六格动作表，再把姿势接进可玩的画廊对战。",
     "evidence": "金色骑士和蓝白骑士在同一场景中仍有不同轮廓。可以逐帧对照作者生成的八套图集和游戏里跑动、出招时使用的姿势。",
@@ -609,6 +846,33 @@ const works = [
     ],
     "cover": "game-brush-blade.webp",
     "model": "Built-in image generation"
+  },
+  {
+    "id": "split-roster-figures",
+    "project": "ghostmmmm--comfyui-pixel-art-workflow",
+    "category": "游戏素材与系统",
+    "title": "法师和重装战士的全身角色基准帧",
+    "deck": "两幅站姿精灵用作后续制作动作的角色参考。",
+    "evidence": "128×128 的法师将蓝袍、白须和手部留在清楚的色块里。256×256 的战士保留头盔缝、金属肩甲与胸口纹样。两张原图都有透明底和自己的生成提示词。",
+    "process": "全身角色工作流控制画布、调色板和外轮廓。把原始 PNG 拖入 ComfyUI 即可读取该角色实际保存的节点与提示词。重跑生图节点需付费。",
+    "model": "GPT Image 2 · ComfyUI",
+    "cover": "split-roster-figures.webp",
+    "prompts": [
+      [
+        "全身角色生成节点图",
+        "gpt人物生图64，80，100，128.json"
+      ]
+    ],
+    "results": [
+      [
+        "128 像素法师原图",
+        "!previews/0004_elderly wizard with a blue pointed hat_00001_.png"
+      ],
+      [
+        "256 像素战士原图",
+        "!previews/0005_heavy armored warrior with a large helmet_00001_.png"
+      ]
+    ]
   },
   {
     "id": "comfy-blue-hour",
@@ -638,6 +902,33 @@ const works = [
     "project": "comfy-org--workflow_templates"
   },
   {
+    "id": "split-match-pieces",
+    "project": "pickbitsai--sprite-generator",
+    "category": "游戏素材与系统",
+    "title": "三消棋盘的宝石与消除特效",
+    "deck": "五种基础宝石、一枚彩虹棋子和消除效果，在同一个五乘五棋盘中验收。",
+    "evidence": "成品把红、蓝、绿、黄和紫色宝石排在暗底上。三颗亮起的黄宝石保留了统一的左上高光，棋盘中间还能辨认爆闪和带引线的特殊棋子。",
+    "process": "作者在公共提示词中固定切面、光照方向和阴影，再为五色棋子、两种特殊棋子、两种光效和棋盘底格分别写出描述。",
+    "model": "OpenAI image workflow",
+    "cover": "split-pixel-puzzle-kit.webp",
+    "prompts": [
+      [
+        "棋子与特效的逐项提示词",
+        "templates/pixel-puzzle/manifest.json"
+      ]
+    ],
+    "results": [
+      [
+        "查看三消棋盘成品",
+        "!templates/pixel-puzzle/screenshot.png"
+      ],
+      [
+        "查看排布与特效代码",
+        "templates/pixel-puzzle/demo.html"
+      ]
+    ]
+  },
+  {
     "id": "banana-four-labels",
     "category": "图像设计",
     "title": "一根香蕉，四条标注线",
@@ -661,9 +952,71 @@ const works = [
     "project": "nano"
   },
   {
+    "id": "split-nova-blitz",
+    "project": "ar9av--game-exa",
+    "category": "完整游戏制作",
+    "title": "Nova Blitz · 一颗新星炸弹的计分",
+    "deck": "在纵向星空中驾驶青色飞船，攒连击，并选择引爆范围清场的时机。",
+    "evidence": "试玩时飞船横移后击毁四个目标，计分器从零升至 400。爆发的青色圆环和分段护盾在黑底上都清晰可辨。",
+    "process": "游戏状态文件保存一句话原稿，并把自动射击、两次新星炸弹和最终目标写成明确规则。仓库也保留精灵描述与制作脚本。",
+    "model": "Game Exa · GPT Image 2",
+    "cover": "split-nova-blitz.webp",
+    "prompts": [
+      [
+        "原始提示词与游戏设计",
+        "examples/nova-blitz/game-state.json"
+      ],
+      [
+        "生成脚本与关卡设计",
+        "scripts/gen_game.mjs"
+      ]
+    ],
+    "results": [
+      [
+        "作者的实机画面",
+        "!examples/screenshots/nova-blitz.gif"
+      ],
+      [
+        "完整可运行工程",
+        "~examples/nova-blitz"
+      ]
+    ]
+  },
+  {
+    "id": "split-cook-buildings",
+    "project": "spritecook--spritecook-free-game-assets",
+    "category": "游戏素材与系统",
+    "title": "等距小镇的屋顶、烟囱与招牌",
+    "deck": "用一句建筑提示词和固定的等距视角，做出可以排进同一条街的房屋。",
+    "evidence": "三座建筑都能看到两面外墙；房顶分别使用深灰、红和蓝色。带烟囱的房子另有十二帧动画和对应图集，方便核对屋顶和烟雾的相对位置。",
+    "process": "创作者只写了两个英文单词，视角、详细度和透明背景交给预设。档案并列原稿、独立建筑图和一栋房子的动画。",
+    "model": "SpriteCook",
+    "cover": "split-cook-buildings.webp",
+    "prompts": [
+      [
+        "原始提示词与生成设置",
+        "examples/isometric-buildings/README.md#prompt"
+      ]
+    ],
+    "results": [
+      [
+        "播放房屋动画",
+        "!examples/isometric-buildings/animated_house_1.webp"
+      ],
+      [
+        "查看逐帧图集",
+        "!examples/isometric-buildings/animated_house_1_spritesheet.png"
+      ],
+      [
+        "查看全套建筑",
+        "~examples/isometric-buildings"
+      ]
+    ]
+  },
+  {
     "id": "game-prompt-golf",
     "project": "mumit--in-browser-model",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "提示词高尔夫：17 个字符打进第一洞",
     "deck": "每个字符算一杆，成功条件是小模型必须只回出目标句。",
     "evidence": "作者实录的两次击球可以并排核对。第一次输入 13 个字符，模型继续解释，判为失手；加上“Say ”后正好回出目标句。17 杆比本洞标准少 3 杆，计分卡随即更新。",
@@ -690,6 +1043,33 @@ const works = [
     ],
     "cover": "@sim|Prompt Golf|WORD PUZZLE",
     "model": "SmolLM2-135M-Instruct"
+  },
+  {
+    "id": "split-cutout-rig",
+    "project": "brunocpf--spritekiln",
+    "category": "游戏素材与系统",
+    "title": "从一张冒险者立绘拆出八个骨骼部件",
+    "deck": "红围巾冒险者被拆成头、躯干、手脚和装备，用于剪纸式角色动画。",
+    "evidence": "上游对照图把拆开的袖子、靴子、头部及披风排列在透明方格上，下方再展示合成结果。可以直接对照人物原画。",
+    "process": "工作流按遮挡顺序列出八个部件。SAM 按名称定位，FLUX 提示词只让它补画被遮住的部分。导出保留画布对齐、绘制层级和支点建议。",
+    "model": "SAM 3.1 · FLUX.2 klein",
+    "cover": "@sim|Cutout Rig|GAME ASSET",
+    "prompts": [
+      [
+        "拆分与遮挡补画原稿",
+        "workflows/api/27_character_to_rig_parts.api.json"
+      ]
+    ],
+    "results": [
+      [
+        "对照拆分图与合成图",
+        "!docs/rig_parts.png"
+      ],
+      [
+        "查看角色原画",
+        "!examples/spritekiln_example_hd_character.png"
+      ]
+    ]
   },
   {
     "id": "pancake",
@@ -746,9 +1126,79 @@ const works = [
     "project": "adam-cad--cadam"
   },
   {
+    "id": "split-sewer-bot",
+    "project": "ar9av--game-exa",
+    "category": "完整游戏制作",
+    "title": "Sewer Bot · 毒液管线里的五块电池",
+    "deck": "维修机器人穿过污水设施，在机械害虫和毒液平台之间收集电池。",
+    "evidence": "试玩从地下通道开始。向右移动，角色与后方橙色管壁的相对位置随之变化。画面分别显示分段生命值和五块电池的收集进度。",
+    "process": "公开原稿给出机器人和污水厂的设定。设计文件随后描述电池、发光酸液、机械敌人和关卡目标，生成脚本保留对应关卡布局。",
+    "model": "Game Exa · GPT Image 2",
+    "cover": "split-sewer-bot.webp",
+    "prompts": [
+      [
+        "原始提示词与游戏设计",
+        "examples/sewer-bot/game-state.json"
+      ],
+      [
+        "生成脚本与关卡设计",
+        "scripts/gen_game.mjs#L270"
+      ]
+    ],
+    "results": [
+      [
+        "作者的实机画面",
+        "!examples/screenshots/sewer-bot.png"
+      ],
+      [
+        "完整可运行工程",
+        "~examples/sewer-bot"
+      ]
+    ]
+  },
+  {
+    "id": "split-rpg-stat-hud",
+    "project": "ginderjeremiah--gameserver",
+    "category": "游戏素材与系统",
+    "title": "缩到 16 像素的角色属性图标",
+    "deck": "用单一剪影区分敏捷、灵巧、冷却和生命回复，供角色面板和战斗提示使用。",
+    "evidence": "打开透明 PNG 可以看到长翼短靴、同心靶、沙漏和带向上箭头的绿心。形状本身就能区分属性；绿色的心还保留了微小的闪光。",
+    "process": "文档逐项记录主体提示词，要求在很小的效果标签上保持可读。绿色主体改用洋红底抠像，其他颜色可用黄绿底。",
+    "model": "Gemini 3.1 Flash Image",
+    "cover": "@sim|Stat icons|COMBAT HUD",
+    "prompts": [
+      [
+        "属性图标的逐项提示词",
+        "docs/icon-art.md#L298-L325"
+      ],
+      [
+        "统一画风和背景提示词",
+        "docs/icon-art.md#L160-L182"
+      ]
+    ],
+    "results": [
+      [
+        "查看敏捷短靴",
+        "!UI/static/img/Agility.png"
+      ],
+      [
+        "查看灵巧标靶",
+        "!UI/static/img/Dexterity.png"
+      ],
+      [
+        "查看冷却沙漏",
+        "!UI/static/img/Cooldown Recovery.png"
+      ],
+      [
+        "查看生命回复绿心",
+        "!UI/static/img/Health Regen Per Second.png"
+      ]
+    ]
+  },
+  {
     "id": "game-last-light-arcade",
     "project": "leehongji--last-light-arcade",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "Knee Down：五盏灯后的海岸公路",
     "deck": "像素风摩托赛把计时、集体出发和沙漠极速赛分成三条赛道。",
     "evidence": "起跑动图中可辨认前排骑手、发车灯、赛道小地图和速度表。源码包含可离线打开的完整游戏。",
@@ -800,6 +1250,95 @@ const works = [
     "project": "google-gemini--cookbook"
   },
   {
+    "id": "split-sprite-lighting",
+    "project": "brunocpf--spritekiln",
+    "category": "游戏素材与系统",
+    "title": "一张二维角色图如何随光源转动明暗",
+    "deck": "骑士和卡通冒险者各有一张法线图，可在引擎里对移动光源作出响应。",
+    "evidence": "作者的对照图并排放出原图、蓝紫色法线图和数个光照方向。红围巾和贴身的腰带在侧光下呈现不同明暗。",
+    "process": "像素版本从轮廓和阴影推算表面方向。高清版本叠加 MoGe-2 的预测，再用环绕光检查结果。两个公开节点图均保留输入和合成参数。",
+    "model": "MoGe-2 · ComfyUI",
+    "cover": "@sim|Sprite Lighting|GAME ASSET",
+    "prompts": [
+      [
+        "高清法线图工作流",
+        "workflows/api/28b_hd_normal_maps_ai.api.json"
+      ],
+      [
+        "像素法线图工作流",
+        "workflows/api/28_sprite_normal_maps.api.json"
+      ]
+    ],
+    "results": [
+      [
+        "比较原图、法线图与光照",
+        "!docs/normal_maps.png"
+      ]
+    ]
+  },
+  {
+    "id": "split-cook-icons",
+    "project": "spritecook--spritecook-free-game-assets",
+    "category": "游戏素材与系统",
+    "title": "把一组法术读成八种不同的轮廓",
+    "deck": "火球、冰晶、闪电和旋涡，在同一排技能栏大小的方块里仍然容易辨认。",
+    "evidence": "第一枚用明黄芯和橘红拖尾表现火球，第二枚使用放射状冰晶，第三枚有折线状闪电。封面并列前八枚，原项目可以逐枚下载。",
+    "process": "提示词只指定魔法法术，作者另行设定七乘七网格和细节风格。仓库按图标拆分发布。",
+    "model": "SpriteCook",
+    "cover": "split-cook-icons.webp",
+    "prompts": [
+      [
+        "原始提示词与生成设置",
+        "examples/spell-icon-set/README.md#prompt"
+      ]
+    ],
+    "results": [
+      [
+        "第一枚火球",
+        "!examples/spell-icon-set/icon_1.png"
+      ],
+      [
+        "第二枚冰晶",
+        "!examples/spell-icon-set/icon_2.png"
+      ],
+      [
+        "逐枚查看图标",
+        "~examples/spell-icon-set"
+      ]
+    ]
+  },
+  {
+    "id": "split-pixel-town",
+    "project": "ar9av--game-exa",
+    "category": "完整游戏制作",
+    "title": "Pixel Town · 小镇里的五只宝箱",
+    "deck": "沿村道寻找宝箱，靠近居民触发对话。探索和交谈构成小镇的主要玩法。",
+    "evidence": "从十字路口可以沿横向道路移动，角色经过房屋和花坛，村民会在周围散步。游戏状态单独记录已发现的宝箱，集齐五只即达成目标。",
+    "process": "原稿将闲逛、居民对话和寻宝写进同一段描述。设计记录规定四向移动以及交谈操作，脚本列出居民、宝箱与地图。",
+    "model": "Game Exa · GPT Image 2",
+    "cover": "split-pixel-town.webp",
+    "prompts": [
+      [
+        "原始提示词与游戏设计",
+        "examples/pixel-town/game-state.json"
+      ],
+      [
+        "生成脚本与关卡设计",
+        "scripts/gen_game.mjs#L438"
+      ]
+    ],
+    "results": [
+      [
+        "作者的实机画面",
+        "!examples/screenshots/pixel-town.png"
+      ],
+      [
+        "完整可运行工程",
+        "~examples/pixel-town"
+      ]
+    ]
+  },
+  {
     "id": "comfy-label-to-shelf",
     "category": "图像设计",
     "title": "从一张酒标到整套陈列",
@@ -829,7 +1368,7 @@ const works = [
   {
     "id": "game-dungeon-hearts",
     "project": "hanifwdyt--claude-code-game-toolkit",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "Dungeon Hearts：把手牌放进回合制地牢",
     "deck": "探索程序生成的格子地牢，同时把攻击、防御和治疗分配给手中的卡牌。",
     "evidence": "在浏览器启动样例后，角色会随方向键在第一层逐格移动。实机界面同时显示 5/5 生命、只揭开一角的小地图，以及斩击、护盾和治疗三张初始手牌。",
@@ -858,6 +1397,33 @@ const works = [
     "cover": "game-dungeon-hearts.webp"
   },
   {
+    "id": "split-castle-room-kit",
+    "project": "alanfrigo--pixel-studio",
+    "category": "游戏素材与系统",
+    "title": "用同一张风格参考连接城堡的两间房",
+    "deck": "先做图书馆，再用它约束书房的配色、家具尺度和地砖。",
+    "evidence": "并排原图都有石墙、奶油色方砖、红地毯和中央书桌。第二间换成壁炉和扶手椅。脚本还把图书馆的东门和书房的西门登记为一对出口。",
+    "process": "制作脚本给出两段葡萄牙语场景描述和门的格子坐标。第二次生成直接传入第一间房的图像版本作为风格参考。",
+    "model": "GPT Image 2.6 Flare",
+    "cover": "@sim|Castle rooms|ROOM KIT",
+    "prompts": [
+      [
+        "两间房的提示词、门坐标和连接",
+        "scripts/scenes-real.ts#L531-L592"
+      ]
+    ],
+    "results": [
+      [
+        "并排查看图书馆与书房",
+        "!docs/images/rooms.png"
+      ],
+      [
+        "查看门与平面图的试验记录",
+        "MODELS.md#L184-L196"
+      ]
+    ]
+  },
+  {
     "id": "cad-06-threaded-jar-and-lid",
     "project": "adam-cad--cadam",
     "category": "工程制造",
@@ -883,6 +1449,64 @@ const works = [
     ],
     "cover": "review-cad-06-threaded-jar-and-lid.webp",
     "model": "CADAM · OpenSCAD"
+  },
+  {
+    "id": "split-slime-hop",
+    "project": "hongyuanc--loom",
+    "category": "游戏素材与系统",
+    "title": "青色史莱姆的六帧跳跃",
+    "deck": "从短句和一套已绘制的像素模板，生成可重复导出的六个跳跃姿态。",
+    "evidence": "精灵图里，青色身体从贴地摊开变为腾空收紧。琥珀色内核和头顶的小碎片随之移动，原始动图可以逐帧核对。",
+    "process": "作者公开角色短句、六帧设置和像素规格。v5 在本地从已绘制的分层模板组合姿态，这一示例无需调用在线模型。",
+    "model": "Loom v5 · indexed templates",
+    "cover": "split-slime-hop.webp",
+    "prompts": [
+      [
+        "角色短句与复现设置",
+        "README.md#slime"
+      ],
+      [
+        "像素角色规格",
+        "docs/demo_assets/pixel_native_v5/slime_guardian/pixel_sprite_spec.json"
+      ]
+    ],
+    "results": [
+      [
+        "观看跳跃循环",
+        "!docs/demo_assets/pixel_native_v5/slime_guardian/readme_preview.gif"
+      ],
+      [
+        "查看六帧精灵图",
+        "!docs/demo_assets/pixel_native_v5/slime_guardian/spritesheet.png"
+      ]
+    ]
+  },
+  {
+    "id": "split-redrock",
+    "project": "starknightt--redrock",
+    "category": "完整游戏制作",
+    "title": "Redrock · 漫画公路下坡赛",
+    "deck": "四辆车从海岸山脊发车。赛道、车辆、引擎声和观众都在运行时由代码生成。",
+    "evidence": "按回车进入发车倒计时，左上角显示 5.6 公里路线和 468 米落差，左下角标出第四位的起跑名次。赛道两侧的风机和山脊保持清晰轮廓。",
+    "process": "作者原样保留开工前的制作简报，指定紧贴车后的镜头、漫画描边、公路扬尘和弯道。项目另附固定种子赛道与检查工具。",
+    "model": "Three.js",
+    "cover": "@sim|Redrock|DOWNHILL RACING",
+    "prompts": [
+      [
+        "作者的原始制作简报",
+        "PROMPT.md"
+      ]
+    ],
+    "results": [
+      [
+        "浏览器试玩下坡赛",
+        "https://starknightt.github.io/redrock/"
+      ],
+      [
+        "赛道设计与操作",
+        "README.md#what-is-in-the-game"
+      ]
+    ]
   },
   {
     "id": "banana-travel-poster",
@@ -935,6 +1559,29 @@ const works = [
     "project": "black-forest-labs--flux2"
   },
   {
+    "id": "split-cook-logo",
+    "project": "spritecook--spritecook-free-game-assets",
+    "category": "游戏素材与系统",
+    "title": "Loot Goblins 的标题标志",
+    "deck": "从虚构地牢游戏的名字和一句简介，做出可叠加在标题画面上的透明字标。",
+    "evidence": "黄色的 LOOT 压在绿色的 GOBLINS 上方，哥布林探出字顶，下方的骷髅扣饰和左右红布把两行字收在一起。原图为 1024 像素见方。",
+    "process": "作者把游戏名和地牢竞逐玩法交给开屏美术预设，并设定透明背景。仓库将这张标题标志与其它游戏的字标一起发布。",
+    "model": "SpriteCook",
+    "cover": "split-cook-logo.webp",
+    "prompts": [
+      [
+        "原始提示词与生成设置",
+        "examples/logo-names-art/README.md#prompt"
+      ]
+    ],
+    "results": [
+      [
+        "查看透明字标",
+        "!examples/logo-names-art/loot_goblins.png"
+      ]
+    ]
+  },
+  {
     "id": "spatial-moss-golem",
     "project": "comfy-org--workflow_templates",
     "category": "三维空间",
@@ -960,6 +1607,68 @@ const works = [
     ],
     "cover": "@sim|Stone Golem|TEXTURED GLB",
     "model": "Hunyuan3D 3.6"
+  },
+  {
+    "id": "split-sunset-parallax",
+    "project": "alanfrigo--pixel-studio",
+    "category": "游戏素材与系统",
+    "title": "能滚动两个画面宽度的黄昏森林",
+    "deck": "横版关卡把天空与地面分开生成，用两个滚动速度营造纵深。",
+    "evidence": "48 帧动图中，橙色天空和树影缓慢移动，近处草地和土层划过得更快。作者的摄像机测试保留了天空与地面的组合，同时记录了中景山丘层的接缝问题。",
+    "process": "输入指定横版平台游戏、黄昏森林、横向平铺和每层的透明属性。最后的双层合成给天空设 0.15 倍速，地面设 1 倍速。",
+    "model": "GPT Image 2.6 Flare · OpenRouter",
+    "cover": "@sim|Sunset forest|PARALLAX",
+    "prompts": [
+      [
+        "横向关卡背景提示词与分层要求",
+        "scripts/scenes-real.ts#L920-L939"
+      ],
+      [
+        "双层摄像机滚动参数",
+        "scripts/scenes-real.ts#L1138-L1146"
+      ]
+    ],
+    "results": [
+      [
+        "观看双层背景滚动动图",
+        "!docs/images/parallax.gif"
+      ],
+      [
+        "查看摄像机与接缝的测试记录",
+        "MODELS.md#L184-L198"
+      ]
+    ]
+  },
+  {
+    "id": "split-scrapyard-robot",
+    "project": "mcpbytes--mcpbytes-pixel-sprite",
+    "category": "游戏素材与系统",
+    "title": "废铁场机器人：把油桶和履带塞进 32 像素",
+    "deck": "一段机器人描述对应四个朝向的行走素材和四个独立姿势。",
+    "evidence": "原始 128×128 精灵图划成十六格。橙色油桶躯干、顶部红灯和绿色机械臂在朝向变化时依然清楚。向下行走动图可与第一行核对。",
+    "process": "作者在示例表里同时给出完整造型描述与结果，记录种子 42 和单变体。导出约定为每格 32×32，左三列排步态，右列排独立姿势。",
+    "model": "FLUX.2 klein base 4B · sprite LoRA",
+    "cover": "@sim|Scrapyard Robot|GAME ASSET",
+    "prompts": [
+      [
+        "作者的机器人提示词与种子",
+        "README.md#L13-L20"
+      ],
+      [
+        "工作流与成品的许可说明",
+        "NOTICE"
+      ]
+    ],
+    "results": [
+      [
+        "查看原始精灵图",
+        "!docs/examples/robot.png"
+      ],
+      [
+        "观看朝下行走动图",
+        "!docs/examples/robot-walk-down.gif"
+      ]
+    ]
   },
   {
     "id": "cad-04-honeycomb-bracket",
@@ -1087,7 +1796,7 @@ const works = [
   {
     "id": "gamebonus-origin",
     "project": "dfarm6--origin-16bit-arpg",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "《起源》从职业选择走进翡翠镇",
     "deck": "一份中文制作要求交付单文件 RPG，作者又修复了进城后的黑屏问题。",
     "evidence": "实测固定版本时，新游戏先呈现战士、法师和游侠三张职业卡。选择法师后，蓝袍角色出现在翡翠镇，画面同时显示小地图、生命与法力条以及技能栏。",
@@ -1118,7 +1827,7 @@ const works = [
   {
     "id": "fable-littlecity",
     "project": "yaoderek--littlecity.io",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "Little City：把积木拼成一座手绘小城",
     "deck": "一份写给多个智能体的分工计划，留下了一座能亲手搭建的小城。",
     "evidence": "成品图中，港池、灯塔和沿街房屋都能单独辨认。在线版允许摆放积木，作者还公开了夜景和雪景，便于比较同一套画法如何适应不同环境。",
@@ -1172,7 +1881,7 @@ const works = [
   {
     "id": "game-neon-nights",
     "project": "opengameapp--opengame-showcases",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "霓虹夜城的横版平台关卡",
     "deck": "一份设计原稿同时规定技能、关卡递进和夜城美术。",
     "evidence": "实测进入第一关后，界面显示生命、分数和当前形态。前景平台与亮窗楼群清楚分层，冲刺和二段跳各有操作提示。",
@@ -1253,7 +1962,7 @@ const works = [
   {
     "id": "game-outage-three-am",
     "project": "mumit--in-browser-model",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "凌晨三点，把手电带进故障机房",
     "deck": "文字冒险让模型理解自由输入、改写旁白，物品与房间则交由规则引擎管理。",
     "evidence": "实录里，玩家输入自由指令后打开值班台抽屉，找到手电，带着它进入走廊。地图标记从大厅移到走廊，口袋里多出手电；画面还把黑色电影风格的旁白与引擎事实并排显示。",
@@ -1342,7 +2051,7 @@ const works = [
   {
     "id": "game-neon-runner",
     "project": "hanifwdyt--claude-code-game-toolkit",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "Neon Runner：二段跳越过霓虹跑道",
     "deck": "一道不断加速的跑道把二段跳、下滑和宝石收集连成一个循环。",
     "evidence": "在浏览器按空格开跑后再跳跃，霓虹角色离开地面，分数和速度同步增长。实测一帧可见 30 分、234 像素/秒及前方绿色宝石。",
@@ -1373,7 +2082,7 @@ const works = [
   {
     "id": "game-skysprout",
     "project": "dubsopenhub--skysprout",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "SkySprout：在三个世界里收集太阳碎片",
     "deck": "一个头上长叶的角色在草地、洞窟和树冠间跑跳，到各关终点点亮灯笼。",
     "evidence": "洞窟关的截图显示金币轨迹、分层平台和角色状态栏。三个关卡有各自的跳跃路线与配色。",
@@ -1697,7 +2406,7 @@ const works = [
   {
     "id": "gamebonus-beacon",
     "project": "ethannyakabuski--beacon-breakwater",
-    "category": "游戏设计与实现",
+    "category": "游戏素材与系统",
     "title": "灯塔救援的第一分钟应该有多少船？",
     "deck": "第五轮迭代把无尽模式的开头改成浅滩与小船，再逐步增加船型和交通压力。",
     "evidence": "发布的规则表和游戏逻辑都给出分钟边界。首分钟只出小艇，60 秒加入帆船，120 秒开始加入货船。作者保留的第五轮无界面测试记录含关卡与界面输入检查结果。",
@@ -1794,7 +2503,7 @@ const works = [
   {
     "id": "game-neon-merge",
     "project": "lings520--ai-html-games",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "给霓虹 2048 设计三次撤销机会",
     "deck": "一条指令要求保留合并规则、制作动态教程，并限制撤销次数。",
     "evidence": "审阅时用方向键移动，盘面出现 16 和 8 两种方块，得分达到 64。重开和剩余撤销次数一直显示在侧栏。",
@@ -1879,7 +2588,7 @@ const works = [
   {
     "id": "game-levelproof-forest",
     "project": "fexx301--levelproof",
-    "category": "游戏设计与实现",
+    "category": "游戏素材与系统",
     "title": "过河先取火把：森林谜题的一次关卡改造",
     "deck": "同一份简报生成两版关卡，要求玩家穿越河流，取得火把后才能接近宝藏。",
     "evidence": "早期成品是空白底上的浅色通道。改进后的俯视图保留了可走路线，在桥下加了蓝色河水，路旁是夜色里的树木。作者说明真正检查火把的是门锁，龙是提示玩家的场景道具。",
@@ -1964,7 +2673,7 @@ const works = [
   {
     "id": "game-single-html-game-bench",
     "project": "chojondocho--single-html-game-bench",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "Sunken Vigil：提灯进入七层疗养院",
     "deck": "同一条单文件游戏要求，在这一版里变成了带提灯的第一人称地牢。",
     "evidence": "游戏保存了七层场景、不同房间布局，以及灯油、体力等状态显示。WebGL2 渲染器、贴图和音频在一个文件内实现。",
@@ -2265,7 +2974,7 @@ const works = [
   {
     "id": "fable-kuzushi",
     "project": "pixijs--open-games",
-    "category": "游戏设计与实现",
+    "category": "游戏素材与系统",
     "title": "KUZUSHI：一帧看懂七连击",
     "deck": "作者留下了智能体修改游戏时要读的规则、设计说明和逐帧截图流程。",
     "evidence": "在灰色庭院的成品截图中，白色箭头、红色弧线、径向速度线与七连击计数同时可见。试玩与截图都来自发布游戏的项目。",
@@ -2296,7 +3005,7 @@ const works = [
   {
     "id": "gamebonus-neuro",
     "project": "romangalaxys10-spec--neuro-quest",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "把五种小测验装进一个 HTML 文件",
     "deck": "给儿童设计的单页脑力游戏，结合本地存档、星级奖励和按表现调节的难度。",
     "evidence": "实测固定版本，从游戏卡进入 Pattern Pulse 后，页面显示第 1/5 轮、图案序列和四个备选答案。主页将得分、连续天数、已玩局数分别统计。",
@@ -2377,7 +3086,7 @@ const works = [
   {
     "id": "game-monochrome-snake",
     "project": "lings520--ai-html-games",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "给黑白像素贪吃蛇做一块手机方向盘",
     "deck": "原始提示词指定灰阶画面，后续迭代解决窄屏方向键挤出的问题。",
     "evidence": "点击开始后，24 × 24 棋盘进入游戏状态。黑白网格上能辨认蛇与食物，旁边保留计分、暂停和四向操作。",
@@ -2431,7 +3140,7 @@ const works = [
     "title": "线稿里的山谷日出",
     "deck": "一张儿童画般的线稿，如何定住一幅写实风景的透视。",
     "evidence": "对照河流的弯道、地平线和右侧树冠的位置。材质与光照变成照片质感，几处最容易走样的空间关系仍能辨认。",
-    "process": "作者把草图作为编辑输入，明确要求守住布局、比例、透视，再由模型决定合理的光照与材质。首页可直接拖动查看两图。",
+    "process": "作者把草图作为编辑输入，明确要求守住布局、比例、透视，再由模型决定合理的光照与材质。拖动档案中的分界线即可对照两图。",
     "model": "GPT Image 1.5",
     "prompts": [
       [
@@ -2454,7 +3163,7 @@ const works = [
   {
     "id": "game-local-llm",
     "project": "christiantracy--local-llm",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "本地模型搭起的三维打砖块球场",
     "deck": "用一个球场检验球拍移动、碰撞和计分能否联动。",
     "evidence": "作者的三维测试给此版本 9.6 分（满分 10）。报告公开逐项核对结果，可与原始游戏、指令要求直接比较。",
@@ -2747,7 +3456,7 @@ const works = [
   {
     "id": "ink",
     "project": "ink",
-    "category": "游戏设计与实现",
+    "category": "游戏素材与系统",
     "title": "让盲测玩家走出 Ink and Echo",
     "deck": "AI 玩家读界面、记笔记、下指令，公开记录可逐回合回放。",
     "evidence": "这局记录了 18 个回合、5 个里程碑和 4 个房间。逐回合可以看到玩家根据哪条信息采取下一步。",
@@ -2774,7 +3483,7 @@ const works = [
   {
     "id": "game-godot-pixel-fx",
     "project": "kasperzackgames--chatgpt-pixel-effects",
-    "category": "游戏设计与实现",
+    "category": "游戏素材与系统",
     "title": "在 Godot 中触发逐帧像素特效",
     "deck": "把生成的动图对齐、减色和切图，做成按空格就能触发的场景。",
     "evidence": "明黄的中心和红色外沿组成上升的火云，地面留下灰色烟尘。精灵图集给出各帧，示例场景再加入照明和相机震动。",
@@ -2863,7 +3572,7 @@ const works = [
   {
     "id": "game-summer-festival",
     "project": "starknightt--summer-festival",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "夏日祭：把捞金鱼做成街边小游戏",
     "deck": "在海滨小镇逛摊、和摊主交谈，再进入摊位各自的小游戏。",
     "evidence": "捞金鱼时视角切到水池上方，可以看到鱼、纸网和盛放金鱼的碗。回到街上又切回角色视角。作者另有街头对话和烟花的实机图。",
@@ -3535,7 +4244,7 @@ const works = [
   {
     "id": "game-quasar-saz",
     "project": "cleak--quasar-saz",
-    "category": "游戏设计与实现",
+    "category": "完整游戏制作",
     "title": "Quasar Saz：把一串乱键译成音乐街机",
     "deck": "让模型把一只狗按出的字母、数字和重复符号解释成角色、节奏和关卡。",
     "evidence": "实机图中，主角、音符和红色首领的血条处在同一个可读的战斗界面。作者保留最初的 v1.0，以及后续由人修复操作问题的 v1.1。",
@@ -4505,5 +5214,25 @@ const promptSamples = {
   "comfy-glass-garden": [
     "工作流节点中的原始提示词",
     "A girl is dancing in a sea of flowers, slowly moving her hands, stretching her arms. There is a super close - up and a close - up of the upper body. The character is surrounded by other transparent glass flowers in the style of Nicoletta Ceccoli, creating a beautiful, surreal, and emotionally expressive movie scene. It has a white and transparent feeling, is dreamy, and in close range. "
+  ],
+  "split-cook-props": [
+    "作者公开的原稿",
+    "Top-down roguelike dungeon pack: treasure chest, barrel, torch, crate, urn, door, sword, shield, slime, skeleton, gold, and loot. One cohesive set in a single style."
+  ],
+  "split-cook-buildings": [
+    "作者公开的原稿",
+    "Rpg buildings"
+  ],
+  "split-cook-icons": [
+    "作者公开的原稿",
+    "Magical spells"
+  ],
+  "split-cook-logo": [
+    "作者公开的原稿",
+    "game name: \"Loot Goblins\"\n\nDescription:\nGame about a dungeon crawler goblins 'rat race'"
+  ],
+  "split-nova-blitz": [
+    "游戏状态文件里的原始提示词",
+    "Neon arcade space shooter — blast waves of alien fighters in a glowing cyberpunk cosmos"
   ]
 };

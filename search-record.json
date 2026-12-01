@@ -949,7 +949,7 @@
       {
         "repository": "google-gemini/cookbook",
         "default_branch": "main",
-        "last_commit": "https://github.com/google-gemini/cookbook/commit/e3162f215d01a6fffed68bc4cf499e533c18da7d",
+        "last_commit": "https://github.com/google-gemini/cookbook/commit/ceba71ca56b89f998e76bb54bc67dcf35d064dc7",
         "last_commit_date_shanghai": "2026-12-01",
         "included": true
       },
@@ -1203,6 +1203,76 @@
         "default_branch": "main",
         "last_commit": "https://github.com/hanifwdyt/claude-code-game-toolkit/commit/e002fdf2aaf16c0d84762b632ec8c2526399b532",
         "last_commit_date_shanghai": "2026-03-12",
+        "included": true
+      },
+      {
+        "repository": "Ar9av/game-exa",
+        "default_branch": "main",
+        "last_commit": "https://github.com/Ar9av/game-exa/commit/d3ded23bc60c99e4ff5c5a6de1e5daa569035266",
+        "last_commit_date_shanghai": "2026-09-23",
+        "included": true
+      },
+      {
+        "repository": "MCPBytes/mcpbytes-pixel-sprite",
+        "default_branch": "main",
+        "last_commit": "https://github.com/MCPBytes/mcpbytes-pixel-sprite/commit/f3b87ff289ffe19c1c43f483ba5370b94257a8a9",
+        "last_commit_date_shanghai": "2026-10-21",
+        "included": true
+      },
+      {
+        "repository": "SpriteCook/spritecook-free-game-assets",
+        "default_branch": "master",
+        "last_commit": "https://github.com/SpriteCook/spritecook-free-game-assets/commit/cd0db67d6f849c8d84e406a436aac76b733a7dba",
+        "last_commit_date_shanghai": "2026-05-23",
+        "included": true
+      },
+      {
+        "repository": "StarKnightt/redrock",
+        "default_branch": "main",
+        "last_commit": "https://github.com/StarKnightt/redrock/commit/028846ab4adf44358ce389f7f3a48738fc574f0b",
+        "last_commit_date_shanghai": "2026-11-03",
+        "included": true
+      },
+      {
+        "repository": "alanfrigo/pixel-studio",
+        "default_branch": "main",
+        "last_commit": "https://github.com/alanfrigo/pixel-studio/commit/cd5a9ca4e07669ab8090c396f50ce6d1d9761a95",
+        "last_commit_date_shanghai": "2026-11-20",
+        "included": true
+      },
+      {
+        "repository": "brunocpf/spritekiln",
+        "default_branch": "main",
+        "last_commit": "https://github.com/brunocpf/spritekiln/commit/864d188071ed45e6f673029d2bc7eb918e17edd7",
+        "last_commit_date_shanghai": "2026-10-22",
+        "included": true
+      },
+      {
+        "repository": "ghostmmmm/comfyui-pixel-art-workflow",
+        "default_branch": "main",
+        "last_commit": "https://github.com/ghostmmmm/comfyui-pixel-art-workflow/commit/31cb2995fc90b25178875275673850e8ffb1e2a0",
+        "last_commit_date_shanghai": "2026-09-03",
+        "included": true
+      },
+      {
+        "repository": "ginderjeremiah/GameServer",
+        "default_branch": "main",
+        "last_commit": "https://github.com/ginderjeremiah/GameServer/commit/55021270f19e53ed7f55d0df5ea4f463c4081266",
+        "last_commit_date_shanghai": "2026-07-30",
+        "included": true
+      },
+      {
+        "repository": "hongyuanc/loom",
+        "default_branch": "main",
+        "last_commit": "https://github.com/hongyuanc/loom/commit/dce5a64893ac0b9dafbbf2ac32a41fb3c3672bb9",
+        "last_commit_date_shanghai": "2026-06-26",
+        "included": true
+      },
+      {
+        "repository": "pickbitsai/sprite-generator",
+        "default_branch": "main",
+        "last_commit": "https://github.com/pickbitsai/sprite-generator/commit/50361cc547e893bd2203c552721402122b580ada",
+        "last_commit_date_shanghai": "2026-10-14",
         "included": true
       }
     ]

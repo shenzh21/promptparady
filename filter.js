@@ -7,7 +7,6 @@ const license = select("#license");
 const categories = select("#categories");
 const dialog = select("#reader");
 const body = select("#reader-body");
-const range = select("#compare-range");
 const groups = new Map();
 for (const item of works) groups.set(item.category, (groups.get(item.category) || 0) + 1);
 
@@ -20,11 +19,12 @@ function initialLanguage() {
 }
 let language = initialLanguage();
 const categorySlugs = {
-  "游戏设计与实现":"games","工程制造":"engineering","图像设计":"image","动态影像":"motion",
+  "完整游戏制作":"full-games","游戏素材与系统":"game-assets","工程制造":"engineering","图像设计":"image","动态影像":"motion",
   "音乐声音":"audio","三维空间":"spatial","文字出版":"publishing","科学数据":"science"
 };
 const initialCategory=new URL(location.href).searchParams.get("category");
-let selected=Object.keys(categorySlugs).find(group=>categorySlugs[group]===initialCategory)||"";
+const gameGroups = ["完整游戏制作","游戏素材与系统"];
+let selected = initialCategory === "games" ? "games" : Object.keys(categorySlugs).find(group=>categorySlugs[group]===initialCategory)||"";
 function chooseCategory(group){
   selected=group;
   const url=new URL(location.href);
@@ -138,11 +138,15 @@ function renderGrid() {
     const fields = [item.title, item.category, englishCategories[item.category], item.model, project.repo, project.author,
       englishAuthors[item.project] || "", item.deck, item.evidence, item.process, project.license,
       ...englishWorks[item.id].slice(0,4)].join(" ").toLocaleLowerCase();
-    return (!selected || item.category === selected) && (!license.value || project.license === license.value) && words.every(word => fields.includes(word));
+    const inCategory = selected === "games" ? gameGroups.includes(item.category) : !selected || item.category === selected;
+    return inCategory && (!license.value || project.license === license.value) && words.every(word => fields.includes(word));
   });
   for (const tab of categories.children) tab.setAttribute("aria-pressed", String(tab.dataset.group === selected));
   grid.replaceChildren(...visible.map(card));
-  select("#catalog-title").replaceChildren(document.createTextNode(selected?categoryName(selected):ui().index),element("span","",String(selected?groups.get(selected):works.length)));
+  const allGames = selected === "games";
+  const title = allGames ? ui().games : selected ? categoryName(selected) : ui().index;
+  const count = allGames ? gameGroups.reduce((sum,g)=>sum+groups.get(g),0) : selected ? groups.get(selected) : works.length;
+  select("#catalog-title").replaceChildren(document.createTextNode(title),element("span","",String(count)));
   select("#empty").hidden = visible.length > 0;
   select("#status").textContent = visible.length === works.length ? ui().stats(works.length, projectCount) : ui().matches(visible.length, works.length);
 }
@@ -154,7 +158,7 @@ function renderStatic() {
   select('meta[name="description"]').content = t.description;
   const labels = {
     ".skip":t.skip, ".brand-cn":t.name, "#catalog-nav":t.index, "#game-nav":isEnglish()?"Games":"游戏", ".mainnav [data-about]":t.notes, "#shuffle span":t.shuffle,
-    ".feature-text>p":t.heroDescription, ".feature-open":t.readCase, ".before":t.before, ".after":t.after,
+    "#games-heading":t.games, ".game-full p":t.fullGameIntro, ".game-assets p":t.gameAssetIntro,
     "#pool-entry":isEnglish()?"Browse the candidate pool":"打开候选池", "#empty h3":t.empty, "#empty p":t.emptyHelp, "#reset":t.reset,
     ".end>span":t.footer, ".end button":t.aboutButton
   };
@@ -162,20 +166,16 @@ function renderStatic() {
   select("#pool-entry").href="pool.html?lang="+language;
   select("#catalog-nav").href="?lang="+language+"#catalog";
   select("#game-nav").href="?lang="+language+"&category=games#catalog";
-  select("#game-nav").setAttribute("aria-label",categoryName("游戏设计与实现"));
-  const landmarkLabels = {".bar .brand":t.home, ".mainnav":t.navigation, "#shuffle":t.shuffle, "#search":t.searchLabel,
-    "#license":t.licenseLabel, "#categories":t.groupLabel, "#compare-range":t.range, ".close":t.close};
-  for (const [selector,value] of Object.entries(landmarkLabels)) select(selector).setAttribute("aria-label",value);
-  select(".feature-label").replaceChildren(element("span","line"), document.createTextNode(t.pick));
-  if (!isEnglish()) {
-    const english = element("span","","/ EDITOR’S PICK"); english.lang="en"; select(".feature-label").append(english);
+  select("#game-nav").setAttribute("aria-label",t.games);
+  for (const [index,link] of [...document.querySelectorAll(".game-path")].entries()) {
+    const group = gameGroups[index];
+    link.href = "?lang="+language+"&category="+categorySlugs[group]+"#catalog";
+    link.querySelector("h2").replaceChildren(document.createTextNode(categoryName(group)),element("span","path-count",String(groups.get(group))));
   }
-  select("#feature-title").replaceChildren(document.createTextNode(t.hero[0]), element("br"), element("em","",t.hero[1]));
-  select("#catalog-title").replaceChildren(document.createTextNode(t.index),element("span","",String(works.length)));
-  select("#catalog-title span").id="work-count";
-  select(".compare img:not(.sketch)").alt=t.valleyAlt; select(".sketch").alt=t.sketchAlt;
+  const landmarkLabels = {".bar .brand":t.home, ".mainnav":t.navigation, "#shuffle":t.shuffle, "#search":t.searchLabel,
+    "#license":t.licenseLabel, "#categories":t.groupLabel, ".close":t.close};
+  for (const [selector,value] of Object.entries(landmarkLabels)) select(selector).setAttribute("aria-label",value);
   search.placeholder=t.search;
-  range.setAttribute("aria-valuetext",t.rangeValue+" "+range.value+"%");
   for (const toggle of document.querySelectorAll("[data-language]")) {
     toggle.textContent = isEnglish() ? "中文" : "EN";
     toggle.lang = isEnglish() ? "zh-CN" : "en";
@@ -189,10 +189,6 @@ search.addEventListener("input",renderGrid);
 license.addEventListener("change",renderGrid);
 select("#reset").addEventListener("click",()=>{
   search.value = ""; license.value = ""; chooseCategory(""); search.focus();
-});
-range.addEventListener("input",()=>{
-  range.parentElement.style.setProperty("--reveal",range.value+"%");
-  range.setAttribute("aria-valuetext",ui().rangeValue+" "+range.value+"%");
 });
 
 function showReader(label, heading) {
@@ -210,7 +206,23 @@ const comparisons = {
   coffee:[["coffee.webp","英文原图","English original"],["coffee-es.webp","西文译图","Spanish edit"]]
 };
 function showMedia(item) {
-  if (comparisons[item.id]) {
+  if (item.id === "valley") {
+    const comparison = select("#valley-comparison").content.firstElementChild.cloneNode(true);
+    const range = comparison.querySelector("input");
+    const t = ui();
+    comparison.querySelector("img:not(.sketch)").alt = t.valleyAlt;
+    comparison.querySelector(".sketch").alt = t.sketchAlt;
+    comparison.querySelector(".before").textContent = t.before;
+    comparison.querySelector(".after").textContent = t.after;
+    range.setAttribute("aria-label",t.range);
+    function updateComparison() {
+      comparison.style.setProperty("--reveal",range.value+"%");
+      range.setAttribute("aria-valuetext",t.rangeValue+" "+range.value+"%");
+    }
+    range.addEventListener("input",updateComparison);
+    updateComparison();
+    body.append(comparison);
+  } else if (comparisons[item.id]) {
     const pair = element("div","detail-pair");
     for (const [path,zh,en] of comparisons[item.id]) {
       const figure=element("figure"); const image=element("img");
