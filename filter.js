@@ -73,6 +73,17 @@ function anchor(title, href) {
   return a;
 }
 
+function sourcePreview(item, inCard) {
+  const image = element("img", inCard ? "" : "detail-media");
+  image.alt = inCard ? "" : item.title;
+  image.loading = inCard ? "lazy" : "eager";
+  image.decoding = "async";
+  if (inCard) image.addEventListener("load",()=>image.classList.add("ready"),{once:true});
+  image.addEventListener("error",()=>image.remove(),{once:true});
+  image.src = sourceUrl(item,inCard && item.thumbnail ? item.thumbnail : item.preview);
+  return image;
+}
+
 function cover(item) {
   const art = element("div", "art");
   if (item.cover.startsWith("@")) {
@@ -81,6 +92,10 @@ function cover(item) {
     const plate = element("div", "plate " + style);
     plate.append(element("strong", "", title), element("small", "", caption));
     art.append(plate);
+    if (item.preview) {
+      art.classList.add("source-art");
+      art.append(sourcePreview(item,true));
+    }
   } else {
     const image = element("img");
     image.src = "assets/" + item.cover;
@@ -230,6 +245,13 @@ function showMedia(item) {
       figure.append(image,element("figcaption","",image.alt)); pair.append(figure);
     }
     body.append(pair);
+  } else if (item.preview) {
+    const figure=element("figure","source-figure");
+    const page=item.preview.startsWith("!") ? item.preview.slice(1) : item.preview;
+    const caption=element("figcaption");
+    caption.append(anchor((isEnglish() ? "Original media · " : "作者原件 · ")+authorName(item),sourceUrl(item,page)));
+    figure.append(sourcePreview(item,false),caption);
+    body.append(figure);
   } else if (!item.cover.startsWith("@")) {
     const img=element("img","detail-media");
     img.alt=item.title+" · "+ui().modalArt; img.src="assets/"+item.cover;

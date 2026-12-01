@@ -2207,7 +2207,7 @@ const interfaceText = {
       "质量有依据：成品完成了明确任务，条目能指出可亲自检查的细节，例如改图前后的构图、整篇漫画的角色连续性或曲谱与录音的对应关系。"
     ],
     assessment:"完整游戏制作收录原稿或制作工作流能对应到一款可玩游戏的案例。游戏素材与系统收录独立可核对的角色动作、地块、界面、关卡、玩法或试玩工具。每组作品只在一栏计数。入选依据是公开作品和创作记录的编辑审阅。星数仅用于发现候选。目前没有统一数值评分，也没有逐项重新运行模型。",
-    previews:"作品按钮通往原版文件、试听或演示。索引中的文字题签由本站排版。图片预览可能缩放、转码或取自单帧。多视角定位、舱位存活率、知识图节点、摘要长度、小费金额和音乐波形均按来源数据重绘。CADAM 封面取自作者发布的环绕动图，详情提供上游原件。原稿摘段保留原语言，完整版本见固定提交。",
+    previews:"作品按钮通往原版文件、试听或演示。部分预览直接加载作者维护的原图或动图，详情中可打开作者原件。缺少独立预览图或原站暂时无法加载时，卡片显示文字题签。图片预览可能缩放、转码或取自单帧。多视角定位、舱位存活率、知识图节点、摘要长度、小费金额和音乐波形均按来源数据重绘。CADAM 封面取自作者发布的环绕动图，详情提供上游原件。原稿摘段保留原语言，完整版本见固定提交。",
     fable:"例如，Fable 仓库将 CC0 用于清单；链接的作品仍要追到作者授权。没有找到提示词授权或找不到对应成品的案例，均留在候选阶段。",fableLink:"查看清单原声明",
     extra:"论文延伸阅读",poem:"用押韵诗证明质数无穷",extraNote:"（独立论文案例，未计入 GitHub 作品统计）。",
     nojs:"请启用 JavaScript 查看分类作品档案。", dataLink:"读取完整目录数据"
@@ -2230,7 +2230,7 @@ const interfaceText = {
       "Observable quality: the work meets a clear objective and the entry identifies a detail to inspect, such as preserved composition, character continuity across a comic or correspondence between a score and a recording."
     ],
     assessment:"Full game creation pairs a brief or workflow with a playable game. Game assets and systems covers individually verifiable animations, tiles, interfaces, levels, mechanics and playtesting tools. Each case counts once. Selections reflect editorial review of published works and process records. Stars help discover candidates. There is no numerical quality score, and the model runs have not all been independently reproduced.",
-    previews:"Output links open the original files, recordings or demos. Typographic covers are our own layouts. Image previews may be resized, transcoded or extracted from a frame. Multiview, Titanic, knowledge-graph, summary-length, receipt and audio graphics are redrawn from the published data. The CADAM covers use stills from the original orbit animations. Case links open the originals. Quoted prompts stay in the language in which they were written.",
+    previews:"Output links open the original files, recordings or demos. Some previews load original images and animations directly from the creator. The case links to the source. A title card appears when a separate preview is unavailable or the original fails to load. Image previews may be resized, transcoded or extracted from a frame. Multiview, Titanic, knowledge-graph, summary-length, receipt and audio graphics are redrawn from the published data. The CADAM covers use stills from the original orbit animations. Case links open the originals. Quoted prompts stay in the language in which they were written.",
     fable:"For example, the Fable repository applies CC0 to its list. Works linked from the list require their own licensing evidence. Candidates lacking prompt reuse terms or a matched output stay outside the collection.",fableLink:"Read the list's license statement",
     extra:"Related paper",poem:"A rhyming proof of the infinitude of primes",extraNote:" (a separate paper example, excluded from the GitHub totals).",
     nojs:"Enable JavaScript to browse the collection. ",dataLink:"Read the catalog data"

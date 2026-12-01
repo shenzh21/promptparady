@@ -582,7 +582,8 @@ const works = [
         "作者的实机演示",
         "README.md#L15-L19"
       ]
-    ]
+    ],
+    "preview": "!media/shot_combo.jpg"
   },
   {
     "id": "gamebonus-cloudkeep",
@@ -899,7 +900,9 @@ const works = [
       ]
     ],
     "cover": "@reading|Blue Hour|BRIA FIBO",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/api_bria_image_edit.png",
+    "thumbnail": "!templates/api_bria_image_edit-1.webp"
   },
   {
     "id": "split-match-pieces",
@@ -949,7 +952,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Four Labels|INFOGRAPHIC",
-    "project": "nano"
+    "project": "nano",
+    "preview": "!assets/gallery/graphic-infographic.jpg"
   },
   {
     "id": "split-nova-blitz",
@@ -1042,7 +1046,8 @@ const works = [
       ]
     ],
     "cover": "@sim|Prompt Golf|WORD PUZZLE",
-    "model": "SmolLM2-135M-Instruct"
+    "model": "SmolLM2-135M-Instruct",
+    "preview": "!demos/prompt-golf/accepted/takes/demo.evidence/sink.png"
   },
   {
     "id": "split-cutout-rig",
@@ -1069,7 +1074,8 @@ const works = [
         "查看角色原画",
         "!examples/spritekiln_example_hd_character.png"
       ]
-    ]
+    ],
+    "preview": "!docs/rig_parts.png"
   },
   {
     "id": "pancake",
@@ -1193,7 +1199,8 @@ const works = [
         "查看生命回复绿心",
         "!UI/static/img/Health Regen Per Second.png"
       ]
-    ]
+    ],
+    "preview": "!UI/static/img/Agility.png"
   },
   {
     "id": "game-last-light-arcade",
@@ -1274,7 +1281,8 @@ const works = [
         "比较原图、法线图与光照",
         "!docs/normal_maps.png"
       ]
-    ]
+    ],
+    "preview": "!docs/normal_maps.png"
   },
   {
     "id": "split-cook-icons",
@@ -1363,7 +1371,9 @@ const works = [
       ]
     ],
     "cover": "@math|Label to Shelf|SEEDREAM 5.0 FLASH",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/api_bytedance_seedream_5_0_flash_image_edit.png",
+    "thumbnail": "!templates/api_bytedance_seedream_5_0_flash_image_edit-1.webp"
   },
   {
     "id": "game-dungeon-hearts",
@@ -1421,7 +1431,8 @@ const works = [
         "查看门与平面图的试验记录",
         "MODELS.md#L184-L196"
       ]
-    ]
+    ],
+    "preview": "!docs/images/rooms.png"
   },
   {
     "id": "cad-06-threaded-jar-and-lid",
@@ -1506,7 +1517,8 @@ const works = [
         "赛道设计与操作",
         "README.md#what-is-in-the-game"
       ]
-    ]
+    ],
+    "preview": "!social.png"
   },
   {
     "id": "banana-travel-poster",
@@ -1529,7 +1541,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Banana Island|TRAVEL POSTER",
-    "project": "nano"
+    "project": "nano",
+    "preview": "!assets/gallery/graphic-poster.jpg"
   },
   {
     "id": "flux-arrow",
@@ -1606,7 +1619,8 @@ const works = [
       ]
     ],
     "cover": "@sim|Stone Golem|TEXTURED GLB",
-    "model": "Hunyuan3D 3.6"
+    "model": "Hunyuan3D 3.6",
+    "preview": "!templates/api_hunyuan3d_3_6_image_to_model-1.webp"
   },
   {
     "id": "split-sunset-parallax",
@@ -1637,7 +1651,8 @@ const works = [
         "查看摄像机与接缝的测试记录",
         "MODELS.md#L184-L198"
       ]
-    ]
+    ],
+    "preview": "!docs/images/parallax.gif"
   },
   {
     "id": "split-scrapyard-robot",
@@ -1668,7 +1683,8 @@ const works = [
         "观看朝下行走动图",
         "!docs/examples/robot-walk-down.gif"
       ]
-    ]
+    ],
+    "preview": "!docs/examples/robot.png"
   },
   {
     "id": "cad-04-honeycomb-bracket",
@@ -1768,7 +1784,9 @@ const works = [
       ]
     ],
     "cover": "@reading|Eternal Muse|IDEOGRAM 4.5",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/api_ideogram_v4_5_t2i.png",
+    "thumbnail": "!templates/api_ideogram_v4_5_t2i-1.webp"
   },
   {
     "id": "banana-cart",
@@ -1791,7 +1809,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Buckle Up|STAGED SNAPSHOT",
-    "project": "nano"
+    "project": "nano",
+    "preview": "!assets/gallery/photo-shopping-cart.jpg"
   },
   {
     "id": "gamebonus-origin",
@@ -1957,7 +1976,9 @@ const works = [
       ]
     ],
     "cover": "@math|Graphite Grip|IDEOGRAM 4.6",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/api_ideogram_v4_6_precise_image_edit.png",
+    "thumbnail": "!templates/api_ideogram_v4_6_precise_image_edit-1.webp"
   },
   {
     "id": "game-outage-three-am",
@@ -1988,7 +2009,8 @@ const works = [
       ]
     ],
     "cover": "@reading|Outage at 3 A.M.|TEXT ADVENTURE",
-    "model": "MiniLM · 0.5B browser narrator"
+    "model": "MiniLM · 0.5B browser narrator",
+    "preview": "!demos/outage-adventure/accepted/takes/demo.evidence/hallway.png"
   },
   {
     "id": "portrait-style-edit",
@@ -2015,7 +2037,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Turned Head|STYLE TRANSFER",
-    "project": "stepfun-ai--step1x-edit"
+    "project": "stepfun-ai--step1x-edit",
+    "preview": "!assets/outputs_en_1024/0003.png"
   },
   {
     "id": "fugue",
@@ -2212,7 +2235,9 @@ const works = [
       ]
     ],
     "cover": "@sim|Cloud Hat|KLING V3",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/api_kling_v3_t2i.png",
+    "thumbnail": "!templates/api_kling_v3_t2i-1.webp"
   },
   {
     "id": "train-to-plane-poster",
@@ -2239,7 +2264,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Train / Plane|LETTERING EDIT",
-    "project": "stepfun-ai--step1x-edit"
+    "project": "stepfun-ai--step1x-edit",
+    "preview": "!assets/outputs_en_1024/0004.jpg"
   },
   {
     "id": "spatial-cloaked-owl",
@@ -2266,7 +2292,8 @@ const works = [
       ]
     ],
     "cover": "@sim|Cloaked Owl|TEXTURED GLB",
-    "model": "Tripo 3.5"
+    "model": "Tripo 3.5",
+    "preview": "!templates/api_tripo3_5_image_to_model-1.webp"
   },
   {
     "id": "ruby-pendant",
@@ -2293,7 +2320,8 @@ const works = [
       ]
     ],
     "cover": "@reading|Ruby Pendant|LOCAL EDIT",
-    "project": "stepfun-ai--step1x-edit"
+    "project": "stepfun-ai--step1x-edit",
+    "preview": "!assets/v1p2_vis.jpeg"
   },
   {
     "id": "music-postmodern",
@@ -2401,7 +2429,8 @@ const works = [
       ]
     ],
     "cover": "@sim|Desert Hovercar|KREA 3",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/api_krea3_image_edit.png"
   },
   {
     "id": "gamebonus-beacon",
@@ -2463,7 +2492,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Pool of Light|REFERENCE COMPOSITE",
-    "project": "gem"
+    "project": "gem",
+    "preview": "!docs/notebooks/gens/6HC-aLCQKc3Vz7IP9eeDyAI@0.5x.webp"
   },
   {
     "id": "fable-rain-dock",
@@ -2583,7 +2613,9 @@ const works = [
       ]
     ],
     "cover": "@paper|Sky Whale|MUSE IMAGE 1.0",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/api_meta_muse_image_image_edit.png",
+    "thumbnail": "!templates/api_meta_muse_image_image_edit-1.webp"
   },
   {
     "id": "game-levelproof-forest",
@@ -2614,7 +2646,8 @@ const works = [
       ]
     ],
     "cover": "@sim|The Torch Gate|LEVEL DESIGN",
-    "model": "LevelProof · typed level compiler"
+    "model": "LevelProof · typed level compiler",
+    "preview": "!assets/after-forest.jpg"
   },
   {
     "id": "cherry-four-media",
@@ -2637,7 +2670,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Four Trees / Two Trees|MATERIAL STUDY",
-    "project": "gem"
+    "project": "gem",
+    "preview": "!docs/notebooks/gens/9sQnabOuMbyeqtsP7_LXEA.webp"
   },
   {
     "id": "sunlight",
@@ -2668,7 +2702,8 @@ const works = [
         "samples/sunlight-courier/exports/sunlight-courier.pdf"
       ]
     ],
-    "cover": "@paper|Sunlight Courier|COMIC SOL  /  4 PANELS"
+    "cover": "@paper|Sunlight Courier|COMIC SOL  /  4 PANELS",
+    "preview": "!samples/sunlight-courier/pages/page-001.png"
   },
   {
     "id": "game-single-html-game-bench",
@@ -2749,7 +2784,9 @@ const works = [
       ]
     ],
     "cover": "@math|Lunar Flow|GPT IMAGE 2",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/api_openai_gpt_image_2_image_edit.png",
+    "thumbnail": "!templates/api_openai_gpt_image_2_image_edit-1.webp"
   },
   {
     "id": "cad-13-v8-engine",
@@ -2799,7 +2836,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Left / Centre / Right|ATTRIBUTE BINDING",
-    "project": "gem"
+    "project": "gem",
+    "preview": "!docs/notebooks/gens/s57haPv7FsOumtkP1e_mqQM.webp"
   },
   {
     "id": "mix-controlnets",
@@ -2830,7 +2868,8 @@ const works = [
       ]
     ],
     "cover": "@sim|Two Controls|POSE + SCRIBBLE",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!archived/mixing_controlnets-1.webp"
   },
   {
     "id": "spatial-masked-armour",
@@ -2869,7 +2908,8 @@ const works = [
       ]
     ],
     "cover": "@sim|Four Views / One Figure|TEXTURED GLB",
-    "model": "Tripo 3.5"
+    "model": "Tripo 3.5",
+    "preview": "!templates/api_tripo3_5_multiview_to_model-1.webp"
   },
   {
     "id": "docs-funding-table",
@@ -2923,7 +2963,8 @@ const works = [
       ]
     ],
     "cover": "@math|Mortar Study|PATINA",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/api_patina_material_i2m.png"
   },
   {
     "id": "sound-afterhours",
@@ -2969,7 +3010,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Inception|PROMPT UPSAMPLING",
-    "project": "black-forest-labs--flux2"
+    "project": "black-forest-labs--flux2",
+    "preview": "!assets/t2i_upsample_example.png"
   },
   {
     "id": "fable-kuzushi",
@@ -3081,7 +3123,9 @@ const works = [
       ]
     ],
     "cover": "@math|Cosmos at Dusk|LENS",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/image_lens_t2i.png",
+    "thumbnail": "!templates/image_lens_t2i-1.webp"
   },
   {
     "id": "game-monochrome-snake",
@@ -3131,7 +3175,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Net Work|PORTRAIT",
-    "project": "cookbook"
+    "project": "cookbook",
+    "preview": "!images/photorealism.png"
   },
   {
     "id": "valley",
@@ -3235,7 +3280,9 @@ const works = [
       ]
     ],
     "cover": "@reading|Two-Colour Light|LONGCAT IMAGE",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/image_longcat_text_to_image.png",
+    "thumbnail": "!templates/image_longcat_text_to_image-1.webp"
   },
   {
     "id": "kicad-audio-remote",
@@ -3285,7 +3332,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Click|FOUR-PANEL COMIC",
-    "project": "cookbook"
+    "project": "cookbook",
+    "preview": "!images/comic-reel.png"
   },
   {
     "id": "depth-tigers",
@@ -3339,7 +3387,8 @@ const works = [
       ]
     ],
     "cover": "@sim|Lucky Cat / Reverse View|TEXTURED GLB",
-    "model": "Qwen Image Edit · Hunyuan3D"
+    "model": "Qwen Image Edit · Hunyuan3D",
+    "preview": "!templates/templates_shane_single_image_to_3d_model-1.webp"
   },
   {
     "id": "docs-summary-lengths",
@@ -3389,7 +3438,9 @@ const works = [
       ]
     ],
     "cover": "@reading|Timeless Vintage|MING IMAGE 0.2 DESIGN",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/image_ming_image_01_design_t2i.png",
+    "thumbnail": "!templates/image_ming_image_01_design_t2i-1.webp"
   },
   {
     "id": "sound-greensleeves-europa",
@@ -3451,7 +3502,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Today’s Market|MOBILE UI",
-    "project": "cookbook"
+    "project": "cookbook",
+    "preview": "!images/ui_farmers_market.png"
   },
   {
     "id": "ink",
@@ -3567,7 +3619,8 @@ const works = [
       ]
     ],
     "cover": "@reading|The Ice-Cream Van|MINIMAX H3",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/image_minimax_h3_image_edit.png"
   },
   {
     "id": "game-summer-festival",
@@ -3594,7 +3647,8 @@ const works = [
       ]
     ],
     "cover": "@sim|Summer Festival|GAME DESIGN",
-    "model": "Claude Code · Three.js"
+    "model": "Claude Code · Three.js",
+    "preview": "!media/02-goldfish.jpg"
   },
   {
     "id": "arcade-motorcycle",
@@ -3621,7 +3675,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Arcade Rider|STYLE REFERENCE",
-    "project": "cookbook"
+    "project": "cookbook",
+    "preview": "!images/motorcycle.png"
   },
   {
     "id": "instrument-multiview",
@@ -3729,7 +3784,9 @@ const works = [
       ]
     ],
     "cover": "@math|Plush Meadow|MINIMAX H3 IMAGE",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/image_minimax_h3_image_t2i.png",
+    "thumbnail": "!templates/image_minimax_h3_image_t2i-1.webp"
   },
   {
     "id": "spatial-hk-wok",
@@ -3764,7 +3821,8 @@ const works = [
       ]
     ],
     "cover": "@film|Hong Kong / After Rain|BLENDER SCENE",
-    "model": "Claude Code · Blender"
+    "model": "Claude Code · Blender",
+    "preview": "!docs/media/hk.jpg"
   },
   {
     "id": "museum-try-on",
@@ -3803,7 +3861,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Museum Fitting|FOUR INPUTS",
-    "project": "cookbook"
+    "project": "cookbook",
+    "preview": "!images/outfit.png"
   },
   {
     "id": "estate",
@@ -3911,7 +3970,9 @@ const works = [
       ]
     ],
     "cover": "@math|Through the Wheel|MINIMAX H3",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/image_p_h3_t2i.png",
+    "thumbnail": "!templates/image_p_h3_t2i-1.webp"
   },
   {
     "id": "mechanism-delta-robot",
@@ -3973,7 +4034,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Fresh and Clean|OUTDOOR AD",
-    "project": "cookbook"
+    "project": "cookbook",
+    "preview": "!images/billboard.png"
   },
   {
     "id": "cat-dog-story",
@@ -4031,7 +4093,8 @@ const works = [
       ]
     ],
     "cover": "@film|Mission Control / Night Shift|BLENDER SCENE",
-    "model": "Claude Code · Blender"
+    "model": "Claude Code · Blender",
+    "preview": "!docs/media/mc.jpg"
   },
   {
     "id": "docs-tip-ledger",
@@ -4081,7 +4144,9 @@ const works = [
       ]
     ],
     "cover": "@sim|Sandstone Passage|PIXELDIT",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/image_pixeldit_t2i.png",
+    "thumbnail": "!templates/image_pixeldit_t2i-1.webp"
   },
   {
     "id": "game-summer-cycle-vr",
@@ -4131,7 +4196,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Christmas Memories|TOY PACKAGING",
-    "project": "cookbook"
+    "project": "cookbook",
+    "preview": "!images/christmas_collectible_toy_airplane.png"
   },
   {
     "id": "coffee",
@@ -4181,7 +4247,8 @@ const works = [
       ]
     ],
     "cover": "@film|Snake Detective|MOVING IMAGE",
-    "model": "FLUX.3"
+    "model": "FLUX.3",
+    "preview": "!templates/api_bfl_flux3_t2v-1.webp"
   },
   {
     "id": "docs-harp-descent",
@@ -4239,7 +4306,9 @@ const works = [
       ]
     ],
     "cover": "@math|Moonlit Oculus|QWEN IMAGE 2.1 TURBO",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/image_qwen_image_2_1_turbo_image_edit.png",
+    "thumbnail": "!templates/image_qwen_image_2_1_turbo_image_edit-1.webp"
   },
   {
     "id": "game-quasar-saz",
@@ -4270,7 +4339,8 @@ const works = [
       ]
     ],
     "cover": "@sim|Quasar Saz|GAME DESIGN",
-    "model": "Claude Code · Godot"
+    "model": "Claude Code · Godot",
+    "preview": "!docs/screenshot_20260219_154704.png"
   },
   {
     "id": "forest-book-continuation",
@@ -4301,7 +4371,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Forest Friend|TWO ILLUSTRATIONS",
-    "project": "cookbook"
+    "project": "cookbook",
+    "preview": "!images/childrens_book_illustration_2.png"
   },
   {
     "id": "orthocenter",
@@ -4351,7 +4422,8 @@ const works = [
       ]
     ],
     "cover": "@film|Cloud on a String|MOVING IMAGE",
-    "model": "FLUX.3 Max"
+    "model": "FLUX.3 Max",
+    "preview": "!templates/api_flux3_max_t2v-1.webp"
   },
   {
     "id": "docs-quartet-hour",
@@ -4405,7 +4477,9 @@ const works = [
       ]
     ],
     "cover": "@sim|Still in the Crowd|SENSENOVA U1.6",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/image_sensenova_u16_t2i.png",
+    "thumbnail": "!templates/image_sensenova_u16_t2i-1.webp"
   },
   {
     "id": "motion-ink-on-traffic",
@@ -4428,7 +4502,8 @@ const works = [
       ]
     ],
     "cover": "@film|Ink in Traffic|MOVING IMAGE",
-    "model": "Magi 2"
+    "model": "Magi 2",
+    "preview": "!templates/api_magi2_t2v-1.webp"
   },
   {
     "id": "kitchen-wood-chairs",
@@ -4455,7 +4530,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Wood for White|INTERIOR EDIT",
-    "project": "cookbook"
+    "project": "cookbook",
+    "preview": "!images/kitchen-chairs.png"
   },
   {
     "id": "mascot",
@@ -4517,7 +4593,9 @@ const works = [
       ]
     ],
     "cover": "@reading|Floral Silhouette|Z-IMAGE INT8",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/image_z_image_int8.png",
+    "thumbnail": "!templates/image_z_image_int8-1.webp"
   },
   {
     "id": "openevolve-circles",
@@ -4575,7 +4653,8 @@ const works = [
       ]
     ],
     "cover": "@film|Across the Meadow|CAPYBARA V0.1",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!templates/video_capybara_v0_1_video_edit-1.webp"
   },
   {
     "id": "poster",
@@ -4629,7 +4708,8 @@ const works = [
       ]
     ],
     "cover": "@film|Paper Flight|HUNYUANVIDEO 1.5",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!templates/video_hunyuan_video_1.5_720p_t2v-1.webp"
   },
   {
     "id": "deer-titanic",
@@ -4683,7 +4763,8 @@ const works = [
       ]
     ],
     "cover": "@film|Machine Assembly|LTX-2.3",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!templates/video_ltx2_3_t2v-1.webp"
   },
   {
     "id": "waterfall",
@@ -4710,7 +4791,8 @@ const works = [
         "https://raw.githubusercontent.com/hpcaitech/Open-Sora-Demo/6b1804c76e68e1ffbadc97ddc5db8c9d08e13ee7/demo/v1.0/sample_2.gif"
       ]
     ],
-    "cover": "@film|Waterfall|OPEN-SORA  /  20 FRAMES"
+    "cover": "@film|Waterfall|OPEN-SORA  /  20 FRAMES",
+    "preview": "https://raw.githubusercontent.com/hpcaitech/Open-Sora-Demo/6b1804c76e68e1ffbadc97ddc5db8c9d08e13ee7/demo/v1.0/sample_2.gif"
   },
   {
     "id": "comfy-glass-garden",
@@ -4741,7 +4823,8 @@ const works = [
       ]
     ],
     "cover": "@film|Glass Garden|WAN 2.1 VACE",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!templates/video_wan_vace_flf2v-1.webp"
   },
   {
     "id": "paperbanana-self",
@@ -4772,7 +4855,8 @@ const works = [
       ]
     ],
     "cover": "@paper|PaperBanana|5 AGENTS  /  METHOD FIGURE",
-    "project": "dwzhu-pku--paperbanana"
+    "project": "dwzhu-pku--paperbanana",
+    "preview": "!static/images/method_diagram.png"
   },
   {
     "id": "qwen",
@@ -4795,7 +4879,8 @@ const works = [
         "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen-Image/image2512/%E5%B9%BB%E7%81%AF%E7%89%879.JPG"
       ]
     ],
-    "cover": "@paper|生图  ·  编辑|QWEN  /  7 MILESTONES"
+    "cover": "@paper|生图  ·  编辑|QWEN  /  7 MILESTONES",
+    "preview": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen-Image/image2512/%E5%B9%BB%E7%81%AF%E7%89%879.JPG"
   },
   {
     "id": "mistral-paper-annotations",
@@ -4965,7 +5050,8 @@ const works = [
       ]
     ],
     "cover": "@film|Fridge Creature|SHOT / REMIX",
-    "project": "cookbook"
+    "project": "cookbook",
+    "preview": "https://cdn.openai.com/API/docs/images/sora/sora_monster_orange.gif"
   },
   {
     "id": "sofa-three-refs",
@@ -4996,7 +5082,9 @@ const works = [
       ]
     ],
     "cover": "@paper|Three References|ROOM / SOFA / PERSON",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!output/api_bfl_flux2_max_sofa_swap.png",
+    "thumbnail": "!templates/api_bfl_flux2_max_sofa_swap-1.webp"
   },
   {
     "id": "japanese-bento-labels",
@@ -5050,7 +5138,8 @@ const works = [
       ]
     ],
     "cover": "@paper|Felt Expedition|REFERENCE GRAPH",
-    "project": "googlecloudplatform--generative-ai"
+    "project": "googlecloudplatform--generative-ai",
+    "preview": "https://storage.googleapis.com/github-repo/generative-ai/gemini/use-cases/media-generation/consistent_imagery_generation/cover_graph_animated.gif"
   },
   {
     "id": "diving-helmet",
@@ -5073,7 +5162,8 @@ const works = [
       ]
     ],
     "cover": "@math|Brass & Glass|3D / GLB",
-    "project": "comfy-org--workflow_templates"
+    "project": "comfy-org--workflow_templates",
+    "preview": "!templates/api_hunyuan3d_3_6_text_to_model-1.webp"
   }
 ];
 
