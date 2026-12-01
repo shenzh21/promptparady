@@ -252,6 +252,213 @@ const projects = {
     "author": "Adam CAD",
     "lastCommitDate": "2026-11-27",
     "lastCommitUrl": "https://github.com/Adam-CAD/CADAM/commit/03323af4a2b7bad6cd460fd4193a4ce5a8654ffd"
+  },
+  "0xmariowu--cloudkeep": {
+    "repo": "0xmariowu/cloudkeep",
+    "sha": "b28406d581bfbc3c905c200e552b669f4dd02a15",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-09-15",
+    "lastCommitUrl": "https://github.com/0xmariowu/cloudkeep/commit/b28406d581bfbc3c905c200e552b669f4dd02a15",
+    "author": "0xmariowu"
+  },
+  "dfarm6--origin-16bit-arpg": {
+    "repo": "DFarm6/origin-16bit-arpg",
+    "sha": "1e11bd3faee664160faa6b2e6bd440fa7304b603",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-08-13",
+    "lastCommitUrl": "https://github.com/DFarm6/origin-16bit-arpg/commit/1e11bd3faee664160faa6b2e6bd440fa7304b603",
+    "author": "DFarm6"
+  },
+  "ethannyakabuski--beacon-breakwater": {
+    "repo": "EthannYakabuski/beacon-breakwater",
+    "sha": "ce6db099d272620d3e9399058991a0fe64a347f5",
+    "license": "Apache-2.0",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-11-15",
+    "lastCommitUrl": "https://github.com/EthannYakabuski/beacon-breakwater/commit/ce6db099d272620d3e9399058991a0fe64a347f5",
+    "author": "EthannYakabuski"
+  },
+  "romangalaxys10-spec--neuro-quest": {
+    "repo": "romangalaxys10-spec/neuro-quest",
+    "sha": "a8135823000e86870ba16d073763933529d4f746",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-08-12",
+    "lastCommitUrl": "https://github.com/romangalaxys10-spec/neuro-quest/commit/a8135823000e86870ba16d073763933529d4f746",
+    "author": "RyzenCode"
+  },
+  "emollick--brush-and-blade": {
+    "repo": "emollick/brush-and-blade",
+    "sha": "24b9cbc5262511f22b39951e438f1f445fcd4db3",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-09-16",
+    "lastCommitUrl": "https://github.com/emollick/brush-and-blade/commit/24b9cbc5262511f22b39951e438f1f445fcd4db3",
+    "author": "emollick"
+  },
+  "opengameapp--opengame-showcases": {
+    "repo": "opengameapp/OpenGame-showcases",
+    "sha": "149bee0f2eb27f2434616780d1a80b2cad82c54d",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-10-18",
+    "lastCommitUrl": "https://github.com/opengameapp/OpenGame-showcases/commit/149bee0f2eb27f2434616780d1a80b2cad82c54d",
+    "author": "opengameapp"
+  },
+  "lings520--ai-html-games": {
+    "repo": "lings520/ai-html-games",
+    "sha": "26ea7682deaf451eebd9c7e937eb7609f2a4c14d",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-11-29",
+    "lastCommitUrl": "https://github.com/lings520/ai-html-games/commit/26ea7682deaf451eebd9c7e937eb7609f2a4c14d",
+    "author": "lings520"
+  },
+  "kasperzackgames--chatgpt-pixel-effects": {
+    "repo": "kasperzackgames/chatgpt-pixel-effects",
+    "sha": "fafc131a74cfe1bdf5e37a1d6332006234424963",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-11-23",
+    "lastCommitUrl": "https://github.com/kasperzackgames/chatgpt-pixel-effects/commit/fafc131a74cfe1bdf5e37a1d6332006234424963",
+    "author": "kasperzackgames"
+  },
+  "mumit--in-browser-model": {
+    "repo": "mumit/in-browser-model",
+    "sha": "0715150a4d645895276dc717315aa9ce2b7e842d",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-12-01",
+    "lastCommitUrl": "https://github.com/mumit/in-browser-model/commit/0715150a4d645895276dc717315aa9ce2b7e842d",
+    "author": "Mumit Khan"
+  },
+  "fexx301--levelproof": {
+    "repo": "fexx301/levelproof",
+    "sha": "f40b7574c6c9f988cdc0e064660ab06c35f790da",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-11-05",
+    "lastCommitUrl": "https://github.com/fexx301/levelproof/commit/f40b7574c6c9f988cdc0e064660ab06c35f790da",
+    "author": "fexx301"
+  },
+  "leehongji--last-light-arcade": {
+    "repo": "LeeHongji/last-light-arcade",
+    "sha": "2ad9ac50341ee8f0bf1e1ab7b77e2bf4d0cda32d",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-11-21",
+    "lastCommitUrl": "https://github.com/LeeHongji/last-light-arcade/commit/2ad9ac50341ee8f0bf1e1ab7b77e2bf4d0cda32d",
+    "author": "LeeHongji"
+  },
+  "dubsopenhub--skysprout": {
+    "repo": "DUBSOpenHub/skysprout",
+    "sha": "8c0484fc4243cc98507173d4b49a5658ff8b960f",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-09-10",
+    "lastCommitUrl": "https://github.com/DUBSOpenHub/skysprout/commit/8c0484fc4243cc98507173d4b49a5658ff8b960f",
+    "author": "DUBSOpenHub"
+  },
+  "chojondocho--single-html-game-bench": {
+    "repo": "chojondocho/single-html-game-bench",
+    "sha": "8aa57810d450bfda5c7e42124256f21c2d371372",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-11-25",
+    "lastCommitUrl": "https://github.com/chojondocho/single-html-game-bench/commit/8aa57810d450bfda5c7e42124256f21c2d371372",
+    "author": "chojondocho"
+  },
+  "christiantracy--local-llm": {
+    "repo": "ChristianTracy/local-llm",
+    "sha": "3f7c51ce36f7a7431d413032440fd3bb2e210ebe",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-09-21",
+    "lastCommitUrl": "https://github.com/ChristianTracy/local-llm/commit/3f7c51ce36f7a7431d413032440fd3bb2e210ebe",
+    "author": "ChristianTracy"
+  },
+  "starknightt--summer-festival": {
+    "repo": "StarKnightt/summer-festival",
+    "sha": "2a19a0224e3b01e576572fbe0feba8c2b492faf1",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-11-19",
+    "lastCommitUrl": "https://github.com/StarKnightt/summer-festival/commit/2a19a0224e3b01e576572fbe0feba8c2b492faf1",
+    "author": "StarKnightt"
+  },
+  "starknightt--tiny-planet": {
+    "repo": "StarKnightt/tiny-planet",
+    "sha": "31eca584960dc11a26e4f297756eae30c139788f",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-11-14",
+    "lastCommitUrl": "https://github.com/StarKnightt/tiny-planet/commit/31eca584960dc11a26e4f297756eae30c139788f",
+    "author": "StarKnightt"
+  },
+  "starknightt--summer-cycle-vr": {
+    "repo": "StarKnightt/summer-cycle-vr",
+    "sha": "eece93a6fb0f1f21fa874d722ed840aaa65159c0",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-11-18",
+    "lastCommitUrl": "https://github.com/StarKnightt/summer-cycle-vr/commit/eece93a6fb0f1f21fa874d722ed840aaa65159c0",
+    "author": "StarKnightt"
+  },
+  "cleak--quasar-saz": {
+    "repo": "cleak/quasar-saz",
+    "sha": "e56e93ea8c72cbe2ff9f1e754eb68f6829e6ae43",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-02-24",
+    "lastCommitUrl": "https://github.com/cleak/quasar-saz/commit/e56e93ea8c72cbe2ff9f1e754eb68f6829e6ae43",
+    "author": "cleak"
+  },
+  "blwfish--kicad-mcp": {
+    "repo": "blwfish/kicad-mcp",
+    "sha": "0b1a3b76d6653205f9176184b05d56adbcd932b0",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-11-19",
+    "lastCommitUrl": "https://github.com/blwfish/kicad-mcp/commit/0b1a3b76d6653205f9176184b05d56adbcd932b0",
+    "author": "blwfish"
+  },
+  "jonfermin--cadsmith": {
+    "repo": "JonFermin/cadsmith",
+    "sha": "00c334dd4202116091e2cca75296333757947366",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-10-03",
+    "lastCommitUrl": "https://github.com/JonFermin/cadsmith/commit/00c334dd4202116091e2cca75296333757947366",
+    "author": "JonFermin"
+  },
+  "apekshik--anyscene": {
+    "repo": "apekshik/anyscene",
+    "sha": "88c1daf0b47b122359c357eb502cfc1b960609a5",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-11-04",
+    "lastCommitUrl": "https://github.com/apekshik/anyscene/commit/88c1daf0b47b122359c357eb502cfc1b960609a5",
+    "author": "Apekshik Panigrahi"
+  },
+  "joaocarvalho1000--audio-as-code": {
+    "repo": "joaoCarvalho1000/audio-as-code",
+    "sha": "72d0b8e33c804f9155777a63c4215fcb8e242da5",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "lastCommitDate": "2026-10-31",
+    "lastCommitUrl": "https://github.com/joaoCarvalho1000/audio-as-code/commit/72d0b8e33c804f9155777a63c4215fcb8e242da5",
+    "author": "João Carvalho · Audio as Code"
+  },
+  "hanifwdyt--claude-code-game-toolkit": {
+    "repo": "hanifwdyt/claude-code-game-toolkit",
+    "sha": "e002fdf2aaf16c0d84762b632ec8c2526399b532",
+    "author": "hanifwdyt",
+    "lastCommitDate": "2026-03-12",
+    "lastCommitUrl": "https://github.com/hanifwdyt/claude-code-game-toolkit/commit/e002fdf2aaf16c0d84762b632ec8c2526399b532",
+    "license": "MIT",
+    "licenseFile": "LICENSE"
   }
 };
 
@@ -259,7 +466,7 @@ const works = [
   {
     "id": "fable-mist",
     "project": "op7418--guizang-game-skill",
-    "category": "游戏模拟",
+    "category": "游戏设计与实现",
     "title": "雾锁山门：从分层山雾到可玩的仙侠场景",
     "deck": "作者把六小时制作和七轮试玩中留下的方法写成了一份 Skill。",
     "evidence": "实机演示中，草地、山石和雾层有明显的远近关系。游戏可在网页中操作；作者明确保留游戏美术、音频和文字的权利，本站提供原站入口。",
@@ -286,6 +493,41 @@ const works = [
         "README.md#L15-L19"
       ]
     ]
+  },
+  {
+    "id": "gamebonus-cloudkeep",
+    "project": "0xmariowu--cloudkeep",
+    "category": "游戏设计与实现",
+    "title": "Cloudkeep 的空艇与云中生物",
+    "deck": "从给云中生物喂食的初稿，追到带捕捉与金币反馈的三维飞行游戏。",
+    "evidence": "作者的 44 秒实机导出能直接核对镜头、浮岛间的转向和收集反馈。约第 8、22、36 秒的画面里，右上角金币分别是 77、101 和 118。",
+    "process": "作者从原对话恢复出最初的英文提示词，并单独记录后续迭代加入的捕捉、金币与云层效果。演示由游戏引擎按固定步长离线导出。",
+    "prompts": [
+      [
+        "最初的英文提示词",
+        "prompts/original.txt"
+      ],
+      [
+        "作者区分初稿与后续修改的说明",
+        "prompts/README.md"
+      ]
+    ],
+    "results": [
+      [
+        "播放 1080p 游戏演示",
+        "https://github.com/0xmariowu/cloudkeep/releases/download/v1.0.0/Cloudkeep-1080p60-Share.mp4"
+      ],
+      [
+        "打开固定版本的游戏画面",
+        "!art/showcase/Cloudkeep-4K60-Cover.jpg"
+      ],
+      [
+        "核对录像分镜",
+        "art/showcase/README-4K60.md"
+      ]
+    ],
+    "cover": "gamebonus-cloudkeep.webp",
+    "model": "Codex · Three.js · Blender"
   },
   {
     "id": "cad-01-twisted-hex-vase",
@@ -342,6 +584,33 @@ const works = [
     "project": "google-gemini--cookbook"
   },
   {
+    "id": "game-brush-blade",
+    "project": "emollick--brush-and-blade",
+    "category": "游戏设计与实现",
+    "title": "《Brush & Blade》的八套骑士动作表",
+    "deck": "从角色参考图到十六格动作表，再把姿势接进可玩的画廊对战。",
+    "evidence": "金色骑士和蓝白骑士在同一场景中仍有不同轮廓。可以逐帧对照作者生成的八套图集和游戏里跑动、出招时使用的姿势。",
+    "process": "原稿针对每个角色指定朝向、构图和排格。作者在接入对战前修正裁切框与落脚点。",
+    "prompts": [
+      [
+        "动作表原稿",
+        "tools/generation-prompts.json"
+      ]
+    ],
+    "results": [
+      [
+        "试玩画廊对战",
+        "https://brush-and-blade.netlify.app/"
+      ],
+      [
+        "作者的角色动画",
+        "!media/Artist-Knights.gif"
+      ]
+    ],
+    "cover": "game-brush-blade.webp",
+    "model": "Built-in image generation"
+  },
+  {
     "id": "comfy-blue-hour",
     "category": "图像设计",
     "title": "露台入夜，厨房的灯亮了",
@@ -390,6 +659,37 @@ const works = [
     ],
     "cover": "@paper|Four Labels|INFOGRAPHIC",
     "project": "nano"
+  },
+  {
+    "id": "game-prompt-golf",
+    "project": "mumit--in-browser-model",
+    "category": "游戏设计与实现",
+    "title": "提示词高尔夫：17 个字符打进第一洞",
+    "deck": "每个字符算一杆，成功条件是小模型必须只回出目标句。",
+    "evidence": "作者实录的两次击球可以并排核对。第一次输入 13 个字符，模型继续解释，判为失手；加上“Say ”后正好回出目标句。17 杆比本洞标准少 3 杆，计分卡随即更新。",
+    "process": "作者发布了重建整款游戏的说明、九洞规则和可直接玩的 HTML。每洞有单独的判定条件与提示惩罚；首洞录像保留了实际输入和模型回答。",
+    "prompts": [
+      [
+        "完整游戏重建提示词",
+        "prompt-golf/PROMPT.md"
+      ],
+      [
+        "首洞验收规则",
+        "prompt-golf/prompt-golf.html#L533-L537"
+      ]
+    ],
+    "results": [
+      [
+        "玩提示词高尔夫",
+        "https://mumit.github.io/in-browser-model/prompt-golf/prompt-golf.html"
+      ],
+      [
+        "核对实录中的两次击球",
+        "!docs/demo/prompt-golf/demo-final.mp4"
+      ]
+    ],
+    "cover": "@sim|Prompt Golf|WORD PUZZLE",
+    "model": "SmolLM2-135M-Instruct"
   },
   {
     "id": "pancake",
@@ -446,6 +746,33 @@ const works = [
     "project": "adam-cad--cadam"
   },
   {
+    "id": "game-last-light-arcade",
+    "project": "leehongji--last-light-arcade",
+    "category": "游戏设计与实现",
+    "title": "Knee Down：五盏灯后的海岸公路",
+    "deck": "像素风摩托赛把计时、集体出发和沙漠极速赛分成三条赛道。",
+    "evidence": "起跑动图中可辨认前排骑手、发车灯、赛道小地图和速度表。源码包含可离线打开的完整游戏。",
+    "process": "作者逐字记录最初的 WebGL2 游戏要求，再在文件末尾单列后续调整。",
+    "prompts": [
+      [
+        "制作原稿与要求",
+        "prompts/02-knee-down.md"
+      ]
+    ],
+    "results": [
+      [
+        "观看实机起跑动图",
+        "!docs/media/knee-down.gif"
+      ],
+      [
+        "完整可玩 HTML",
+        "knee-down/index.html"
+      ]
+    ],
+    "cover": "game-last-light-arcade.webp",
+    "model": "Claude Fable 5.2"
+  },
+  {
     "id": "docs-dress-invoice",
     "category": "科学数据",
     "title": "一张服装发票拆成逐件明细",
@@ -500,6 +827,64 @@ const works = [
     "project": "comfy-org--workflow_templates"
   },
   {
+    "id": "game-dungeon-hearts",
+    "project": "hanifwdyt--claude-code-game-toolkit",
+    "category": "游戏设计与实现",
+    "title": "Dungeon Hearts：把手牌放进回合制地牢",
+    "deck": "探索程序生成的格子地牢，同时把攻击、防御和治疗分配给手中的卡牌。",
+    "evidence": "在浏览器启动样例后，角色会随方向键在第一层逐格移动。实机界面同时显示 5/5 生命、只揭开一角的小地图，以及斩击、护盾和治疗三张初始手牌。",
+    "process": "作者把这款游戏列为 Claude Code 游戏工具包制作的成品样例。工作流指令依次收集游戏概念、约定核心玩法、生成结构并试玩。游戏通过本地静态服务器运行。",
+    "model": "Claude Code Game Toolkit",
+    "prompts": [
+      [
+        "游戏制作工作流",
+        ".claude/commands/game.md"
+      ],
+      [
+        "游戏设计 Skill",
+        ".claude/skills/game-design/SKILL.md"
+      ]
+    ],
+    "results": [
+      [
+        "成品实现与运行方式",
+        "~examples/dungeon-hearts"
+      ],
+      [
+        "固定版本的游戏入口",
+        "examples/dungeon-hearts/index.html"
+      ]
+    ],
+    "cover": "game-dungeon-hearts.webp"
+  },
+  {
+    "id": "cad-06-threaded-jar-and-lid",
+    "project": "adam-cad--cadam",
+    "category": "工程制造",
+    "title": "把旋盖拆开，查看罐口的螺纹",
+    "deck": "罐身和盖子分开放置，让内外螺纹都可见。",
+    "evidence": "蓝色罐口有多圈外螺纹，前方盖子的内壁也有螺纹，盖子外缘带竖向握纹。动图可以绕两件零件看一整圈。",
+    "process": "作者归档了设计原文、参数化 OpenSCAD 和由渲染脚本生成的环绕图。",
+    "prompts": [
+      [
+        "完整设计要求",
+        "benchmarks/06-threaded-jar-and-lid.md#L3-L7"
+      ]
+    ],
+    "results": [
+      [
+        "环绕成品",
+        "!benchmarks/06-threaded-jar-and-lid.gif"
+      ],
+      [
+        "可编辑模型",
+        "benchmarks/06-threaded-jar-and-lid.scad"
+      ]
+    ],
+    "cover": "review-cad-06-threaded-jar-and-lid.webp",
+    "model": "CADAM · OpenSCAD"
+  },
+  {
     "id": "banana-travel-poster",
     "category": "图像设计",
     "title": "把弯月形小岛画成旅行海报",
@@ -548,6 +933,33 @@ const works = [
     ],
     "cover": "new-flux-arrow.webp",
     "project": "black-forest-labs--flux2"
+  },
+  {
+    "id": "spatial-moss-golem",
+    "project": "comfy-org--workflow_templates",
+    "category": "三维空间",
+    "title": "把岩石巨人的正面图立起来",
+    "deck": "一张图给出石块、关节和长臂的外形，模型补全侧面与后背。",
+    "evidence": "41.5 万个三角面的 GLB 里，两臂和躯干之间保留了空隙。转到侧面，头部向前探出，拳头垂到膝盖附近；原图里拼接石块的轮廓仍可辨认。",
+    "process": "视觉输入是工作流里的 LoadImage 节点。它连到 Hunyuan 单图建模节点，设置 50 万面目标，再把带纹理的几何体保存为 GLB。",
+    "prompts": [
+      [
+        "完整建模工作流",
+        "templates/api_hunyuan3d_3_6_image_to_model.json"
+      ],
+      [
+        "输入图 · 参考",
+        "!input/api_hunyuan3d_3_6_image_to_model_input.png"
+      ]
+    ],
+    "results": [
+      [
+        "下载成品网格（GLB）",
+        "output/api_hunyuan3d_3_6_image_to_model.glb"
+      ]
+    ],
+    "cover": "@sim|Stone Golem|TEXTURED GLB",
+    "model": "Hunyuan3D 3.6"
   },
   {
     "id": "cad-04-honeycomb-bracket",
@@ -604,6 +1016,29 @@ const works = [
     "project": "google-gemini--cookbook"
   },
   {
+    "id": "sound-oak-latch",
+    "project": "comfy-org--workflow_templates",
+    "category": "音乐声音",
+    "title": "木门合拢前后的五秒",
+    "deck": "用一段指令，为铰链、落闩和最后的室内底噪排出出场顺序。",
+    "evidence": "音轨前段有间歇性的短响，约 2.5 秒后又出现一组较强的瞬态；最后半秒明显收静。同一段录音既能听动作，也能在时间轴上核对收尾是否留白。",
+    "process": "Pika 的音效节点设定近距离、干声、五秒，并明确排除音乐和人声。",
+    "prompts": [
+      [
+        "查看带参数的提示词节点",
+        "templates/api_pika_sfx.json#L37-L45"
+      ]
+    ],
+    "results": [
+      [
+        "播放发布的录音",
+        "!output/api_pika_sfx.mp3"
+      ]
+    ],
+    "cover": "sound-oak-latch.webp",
+    "model": "Pika SFX"
+  },
+  {
     "id": "comfy-eternal-muse",
     "category": "文字出版",
     "title": "把古典雕像排成一张杂志封面",
@@ -650,9 +1085,40 @@ const works = [
     "project": "nano"
   },
   {
+    "id": "gamebonus-origin",
+    "project": "dfarm6--origin-16bit-arpg",
+    "category": "游戏设计与实现",
+    "title": "《起源》从职业选择走进翡翠镇",
+    "deck": "一份中文制作要求交付单文件 RPG，作者又修复了进城后的黑屏问题。",
+    "evidence": "实测固定版本时，新游戏先呈现战士、法师和游侠三张职业卡。选择法师后，蓝袍角色出现在翡翠镇，画面同时显示小地图、生命与法力条以及技能栏。",
+    "process": "作者在 README 中整理了制作提示词、选职到进城的验收路径，以及像素缓冲区没有合成到主画布所导致的显示问题。成品是单机浏览器原型。",
+    "prompts": [
+      [
+        "作者整理的中文制作提示词",
+        "README.md#L61-L77"
+      ],
+      [
+        "制作与测试说明",
+        "README.md#L79-L88"
+      ]
+    ],
+    "results": [
+      [
+        "试玩《起源》",
+        "https://dfarm6.github.io/origin-16bit-arpg/"
+      ],
+      [
+        "打开单文件游戏源码",
+        "index.html"
+      ]
+    ],
+    "cover": "gamebonus-origin.webp",
+    "model": "Fable5 · HTML Canvas"
+  },
+  {
     "id": "fable-littlecity",
     "project": "yaoderek--littlecity.io",
-    "category": "游戏模拟",
+    "category": "游戏设计与实现",
     "title": "Little City：把积木拼成一座手绘小城",
     "deck": "一份写给多个智能体的分工计划，留下了一座能亲手搭建的小城。",
     "evidence": "成品图中，港池、灯塔和沿街房屋都能单独辨认。在线版允许摆放积木，作者还公开了夜景和雪景，便于比较同一套画法如何适应不同环境。",
@@ -702,6 +1168,33 @@ const works = [
     ],
     "cover": "cad-09-herringbone-planetary-gearbox.webp",
     "project": "adam-cad--cadam"
+  },
+  {
+    "id": "game-neon-nights",
+    "project": "opengameapp--opengame-showcases",
+    "category": "游戏设计与实现",
+    "title": "霓虹夜城的横版平台关卡",
+    "deck": "一份设计原稿同时规定技能、关卡递进和夜城美术。",
+    "evidence": "实测进入第一关后，界面显示生命、分数和当前形态。前景平台与亮窗楼群清楚分层，冲刺和二段跳各有操作提示。",
+    "process": "作者将关卡、美术、变身与首领战分别写成小节，同时公开单文件游戏。",
+    "prompts": [
+      [
+        "关卡设计原稿",
+        "prompts/vaporwave-platformer.md"
+      ]
+    ],
+    "results": [
+      [
+        "开始游戏",
+        "https://opengame.app/games/vaporwave-platformer.html"
+      ],
+      [
+        "固定版本游戏文件",
+        "showcases/vaporwave-platformer/index.html"
+      ]
+    ],
+    "cover": "game-neon-nights.webp",
+    "model": "OpenGame"
   },
   {
     "id": "docs-apollo-graph",
@@ -756,6 +1249,37 @@ const works = [
     ],
     "cover": "@math|Graphite Grip|IDEOGRAM 4.6",
     "project": "comfy-org--workflow_templates"
+  },
+  {
+    "id": "game-outage-three-am",
+    "project": "mumit--in-browser-model",
+    "category": "游戏设计与实现",
+    "title": "凌晨三点，把手电带进故障机房",
+    "deck": "文字冒险让模型理解自由输入、改写旁白，物品与房间则交由规则引擎管理。",
+    "evidence": "实录里，玩家输入自由指令后打开值班台抽屉，找到手电，带着它进入走廊。地图标记从大厅移到走廊，口袋里多出手电；画面还把黑色电影风格的旁白与引擎事实并排显示。",
+    "process": "作者公开整款游戏的重建提示和实际运行的旁白指令。模型只能改写引擎给出的事实，程序核查生成文案；移动、拿取和开门都由游戏状态决定。",
+    "prompts": [
+      [
+        "游戏重建提示词",
+        "outage-adventure/PROMPT.md"
+      ],
+      [
+        "实际运行的旁白指令",
+        "outage-adventure/outage-adventure.html#L605-L618"
+      ]
+    ],
+    "results": [
+      [
+        "玩凌晨值班冒险",
+        "https://mumit.github.io/in-browser-model/outage-adventure/outage-adventure.html"
+      ],
+      [
+        "从大厅走到走廊的实录",
+        "!docs/demo/outage-adventure/demo-final.mp4"
+      ]
+    ],
+    "cover": "@reading|Outage at 3 A.M.|TEXT ADVENTURE",
+    "model": "MiniLM · 0.5B browser narrator"
   },
   {
     "id": "portrait-style-edit",
@@ -816,6 +1340,64 @@ const works = [
     "cover": "@reading|Fugue in D minor|FLUTE  ·  OBOE  ·  BASSOON"
   },
   {
+    "id": "game-neon-runner",
+    "project": "hanifwdyt--claude-code-game-toolkit",
+    "category": "游戏设计与实现",
+    "title": "Neon Runner：二段跳越过霓虹跑道",
+    "deck": "一道不断加速的跑道把二段跳、下滑和宝石收集连成一个循环。",
+    "evidence": "在浏览器按空格开跑后再跳跃，霓虹角色离开地面，分数和速度同步增长。实测一帧可见 30 分、234 像素/秒及前方绿色宝石。",
+    "process": "作者把这款游戏列为 Claude Code 游戏工具包制作的成品样例。工作流指令依次收集游戏概念、约定核心玩法、生成结构并试玩。游戏通过本地静态服务器运行。",
+    "model": "Claude Code Game Toolkit",
+    "prompts": [
+      [
+        "游戏制作工作流",
+        ".claude/commands/game.md"
+      ],
+      [
+        "游戏设计 Skill",
+        ".claude/skills/game-design/SKILL.md"
+      ]
+    ],
+    "results": [
+      [
+        "成品实现与运行方式",
+        "~examples/neon-runner"
+      ],
+      [
+        "固定版本的游戏入口",
+        "examples/neon-runner/index.html"
+      ]
+    ],
+    "cover": "game-neon-runner.webp"
+  },
+  {
+    "id": "game-skysprout",
+    "project": "dubsopenhub--skysprout",
+    "category": "游戏设计与实现",
+    "title": "SkySprout：在三个世界里收集太阳碎片",
+    "deck": "一个头上长叶的角色在草地、洞窟和树冠间跑跳，到各关终点点亮灯笼。",
+    "evidence": "洞窟关的截图显示金币轨迹、分层平台和角色状态栏。三个关卡有各自的跳跃路线与配色。",
+    "process": "README 保留最初要求，并说明模型在同一会话中用浏览器自检。成品角色和关卡均为项目原创。",
+    "prompts": [
+      [
+        "制作原稿与要求",
+        "README.md#one-shot-prompt-game"
+      ]
+    ],
+    "results": [
+      [
+        "打开游戏",
+        "https://dubsopenhub.github.io/skysprout/"
+      ],
+      [
+        "洞窟关实机截图",
+        "!docs/images/skysprout-grotto.png"
+      ]
+    ],
+    "cover": "game-skysprout.webp",
+    "model": "GPT-6 Astra · GitHub Copilot CLI"
+  },
+  {
     "id": "music-orchestral",
     "category": "音乐声音",
     "title": "《山与潮之间》的十五行管弦乐谱",
@@ -874,6 +1456,33 @@ const works = [
     "project": "anthropics--claude-cookbooks"
   },
   {
+    "id": "cad-08-centrifugal-impeller",
+    "project": "adam-cad--cadam",
+    "category": "工程制造",
+    "title": "七片弧形叶片的离心叶轮",
+    "deck": "从盘面中央抬高的轮毂，追到外缘的七片叶片。",
+    "evidence": "旋转预览能看清轮毂通孔和向外弯曲的叶片。可编辑源文件中的叶片数量与盘径，可以和提示词要求的七片、90 毫米逐项对照。",
+    "process": "作者归档了设计原文、参数化 OpenSCAD 和由渲染脚本生成的环绕图。",
+    "prompts": [
+      [
+        "完整设计要求",
+        "benchmarks/08-centrifugal-impeller.md#L3-L7"
+      ]
+    ],
+    "results": [
+      [
+        "环绕成品",
+        "!benchmarks/08-centrifugal-impeller.gif"
+      ],
+      [
+        "可编辑模型",
+        "benchmarks/08-centrifugal-impeller.scad"
+      ]
+    ],
+    "cover": "review-cad-08-centrifugal-impeller.webp",
+    "model": "CADAM · OpenSCAD"
+  },
+  {
     "id": "comfy-cloud-hat",
     "category": "图像设计",
     "title": "云雾里的一顶礼帽",
@@ -922,6 +1531,33 @@ const works = [
     ],
     "cover": "@paper|Train / Plane|LETTERING EDIT",
     "project": "stepfun-ai--step1x-edit"
+  },
+  {
+    "id": "spatial-cloaked-owl",
+    "project": "comfy-org--workflow_templates",
+    "category": "三维空间",
+    "title": "绕到披风后面，看猫头鹰如何迈步",
+    "deck": "一幅拟人猫头鹰的参考图，变成了跨步姿态的立体角色。",
+    "evidence": "模型侧面能分清向后扬起的披风和抬起的爪。绕到正面，鸟喙、胸前交叠的手和露在衣摆下的羽毛仍清晰；侧后方还可以看到挎包。",
+    "process": "Tripo 节点使用工作流随附的猫头鹰图作为视觉原稿。发布的 GLB 含约 192 万个三角面，可以从输入图以外的角度检查角色轮廓。",
+    "prompts": [
+      [
+        "完整建模工作流",
+        "templates/api_tripo3_5_image_to_model.json"
+      ],
+      [
+        "输入图 · 参考",
+        "!input/api_tripo3_5_image_to_model_input.png"
+      ]
+    ],
+    "results": [
+      [
+        "下载成品网格（GLB）",
+        "output/api_tripo3_5_image_to_model.glb"
+      ]
+    ],
+    "cover": "@sim|Cloaked Owl|TEXTURED GLB",
+    "model": "Tripo 3.5"
   },
   {
     "id": "ruby-pendant",
@@ -982,6 +1618,29 @@ const works = [
     "project": "fugue"
   },
   {
+    "id": "sound-highway-horns",
+    "project": "comfy-org--workflow_templates",
+    "category": "音乐声音",
+    "title": "车流底噪之上的喇叭声",
+    "deck": "一个很短的环境音提示词，将持续车流与突出的鸣笛放到同一声场。",
+    "evidence": "五秒立体声录音开头就有持续底噪，约一秒后出现明显更响的峰群。频谱图能看出持续的背景能量和叠在上面的音调。",
+    "process": "工作流指定繁忙公路、车流与喇叭声，并给 ElevenLabs 音效节点设置了五秒时长。",
+    "prompts": [
+      [
+        "查看带参数的提示词节点",
+        "templates/api_elevenlabs_text_to_sound_effects.json#L37-L47"
+      ]
+    ],
+    "results": [
+      [
+        "播放发布的录音",
+        "!output/api_elevenlabs_text_to_sound_effects.mp3"
+      ]
+    ],
+    "cover": "sound-highway-horns.webp",
+    "model": "ElevenLabs Sound Effects v2"
+  },
+  {
     "id": "docs-org-chart",
     "category": "文字出版",
     "title": "让组织结构图保留汇报层级",
@@ -1034,6 +1693,41 @@ const works = [
     ],
     "cover": "@sim|Desert Hovercar|KREA 3",
     "project": "comfy-org--workflow_templates"
+  },
+  {
+    "id": "gamebonus-beacon",
+    "project": "ethannyakabuski--beacon-breakwater",
+    "category": "游戏设计与实现",
+    "title": "灯塔救援的第一分钟应该有多少船？",
+    "deck": "第五轮迭代把无尽模式的开头改成浅滩与小船，再逐步增加船型和交通压力。",
+    "evidence": "发布的规则表和游戏逻辑都给出分钟边界。首分钟只出小艇，60 秒加入帆船，120 秒开始加入货船。作者保留的第五轮无界面测试记录含关卡与界面输入检查结果。",
+    "process": "项目给 Codex 的指令限定了本轮要改的三件事：机会图标、直接开始值守和逐渐展开的无尽模式。档案引用玩法规则、实现和验收记录，封面按时间表重绘。",
+    "prompts": [
+      [
+        "给 Codex 的第五轮修改要求",
+        "AGENTS.md#L1-L7"
+      ],
+      [
+        "明确各阶段玩法的规则表",
+        "docs/ROUND_FIVE.md"
+      ]
+    ],
+    "results": [
+      [
+        "打开发布版游戏",
+        "https://ethannyakabuski.github.io/beacon-breakwater/"
+      ],
+      [
+        "核对无尽模式的时间分段",
+        "game/watch.gd#L68-L84"
+      ],
+      [
+        "查看第五轮实际测试结果",
+        "docs/ROUND_FIVE_VALIDATION.json"
+      ]
+    ],
+    "cover": "gamebonus-beacon.webp",
+    "model": "Codex · Godot 4.5.1"
   },
   {
     "id": "lava-two-references",
@@ -1098,6 +1792,33 @@ const works = [
     ]
   },
   {
+    "id": "game-neon-merge",
+    "project": "lings520--ai-html-games",
+    "category": "游戏设计与实现",
+    "title": "给霓虹 2048 设计三次撤销机会",
+    "deck": "一条指令要求保留合并规则、制作动态教程，并限制撤销次数。",
+    "evidence": "审阅时用方向键移动，盘面出现 16 和 8 两种方块，得分达到 64。重开和剩余撤销次数一直显示在侧栏。",
+    "process": "作者记录了一次生成的提示词、模型设置和规则测试。下载 HTML 即可离线操作。",
+    "prompts": [
+      [
+        "原始制作提示词",
+        "neon_2048/README.md#L28-L36"
+      ]
+    ],
+    "results": [
+      [
+        "下载离线游戏 HTML",
+        "!neon_2048/index.html"
+      ],
+      [
+        "合并与撤销的测试",
+        "neon_2048/test-game.cjs"
+      ]
+    ],
+    "cover": "game-neon-merge.webp",
+    "model": "GPT-6 Astra High"
+  },
+  {
     "id": "docs-meeting-backlog",
     "category": "文字出版",
     "title": "把一次产品会议整理成 23 张工单",
@@ -1156,6 +1877,37 @@ const works = [
     "project": "comfy-org--workflow_templates"
   },
   {
+    "id": "game-levelproof-forest",
+    "project": "fexx301--levelproof",
+    "category": "游戏设计与实现",
+    "title": "过河先取火把：森林谜题的一次关卡改造",
+    "deck": "同一份简报生成两版关卡，要求玩家穿越河流，取得火把后才能接近宝藏。",
+    "evidence": "早期成品是空白底上的浅色通道。改进后的俯视图保留了可走路线，在桥下加了蓝色河水，路旁是夜色里的树木。作者说明真正检查火把的是门锁，龙是提示玩家的场景道具。",
+    "process": "作者公开了这道题的逐字原稿、两次成品截图和把自然语言转换为房间、钥匙与门的系统指令。确定性试玩器搜索可达状态，检查出口与卡死情况。",
+    "prompts": [
+      [
+        "森林谜题的文字原稿",
+        "README.md#L29-L35"
+      ],
+      [
+        "关卡编译器系统提示词",
+        "api/_lib/prompt.ts#L69-L101"
+      ]
+    ],
+    "results": [
+      [
+        "对照两版成品",
+        "README.md#L29-L35"
+      ],
+      [
+        "查看改进后的森林场景",
+        "!assets/after-forest.jpg"
+      ]
+    ],
+    "cover": "@sim|The Torch Gate|LEVEL DESIGN",
+    "model": "LevelProof · typed level compiler"
+  },
+  {
     "id": "cherry-four-media",
     "category": "图像设计",
     "title": "让两棵樱花树跨越四种画材",
@@ -1208,6 +1960,33 @@ const works = [
       ]
     ],
     "cover": "@paper|Sunlight Courier|COMIC SOL  /  4 PANELS"
+  },
+  {
+    "id": "game-single-html-game-bench",
+    "project": "chojondocho--single-html-game-bench",
+    "category": "游戏设计与实现",
+    "title": "Sunken Vigil：提灯进入七层疗养院",
+    "deck": "同一条单文件游戏要求，在这一版里变成了带提灯的第一人称地牢。",
+    "evidence": "游戏保存了七层场景、不同房间布局，以及灯油、体力等状态显示。WebGL2 渲染器、贴图和音频在一个文件内实现。",
+    "process": "作者将相同原稿交给多种模型，把每个模型的第一版公开保存。本条审阅的是 Fable 5.2 XHigh 的版本。",
+    "prompts": [
+      [
+        "制作原稿与要求",
+        "README.md#prompt-used"
+      ]
+    ],
+    "results": [
+      [
+        "打开游戏",
+        "https://chojondocho.github.io/single-html-game-bench/claudechat-fable-5-2-xhigh.html"
+      ],
+      [
+        "核对固定版本游戏",
+        "claudechat-fable-5-2-xhigh.html"
+      ]
+    ],
+    "cover": "@sim|Sunken Vigil|GAME DESIGN",
+    "model": "Claude Fable 5.2 XHigh"
   },
   {
     "id": "docs-cell-datasheet",
@@ -1264,6 +2043,33 @@ const works = [
     "project": "comfy-org--workflow_templates"
   },
   {
+    "id": "cad-13-v8-engine",
+    "project": "adam-cad--cadam",
+    "category": "工程制造",
+    "title": "把 V8 发动机的两列气缸装进同一模型",
+    "deck": "将曲轴、气缸盖、歧管和皮带轮组装为可编辑的分色模型。",
+    "evidence": "红色盖罩、银灰色机体及侧面的管路在环绕图中保持可辨。源文件把曲轴、两排气缸和外围部件拆成可检查的几何模块。",
+    "process": "作者归档了设计原文、参数化 OpenSCAD 和由渲染脚本生成的环绕图。",
+    "prompts": [
+      [
+        "完整设计要求",
+        "benchmarks/13-v8-engine.md#L3-L7"
+      ]
+    ],
+    "results": [
+      [
+        "环绕成品",
+        "!benchmarks/13-v8-engine.gif"
+      ],
+      [
+        "可编辑模型",
+        "benchmarks/13-v8-engine.scad"
+      ]
+    ],
+    "cover": "review-cad-13-v8-engine.webp",
+    "model": "CADAM · OpenSCAD"
+  },
+  {
     "id": "kitten-wardrobe",
     "category": "图像设计",
     "title": "让三只猫各自领到指定的服装",
@@ -1316,6 +2122,45 @@ const works = [
     ],
     "cover": "@sim|Two Controls|POSE + SCRIBBLE",
     "project": "comfy-org--workflow_templates"
+  },
+  {
+    "id": "spatial-masked-armour",
+    "project": "comfy-org--workflow_templates",
+    "category": "三维空间",
+    "title": "用四个方向拼出覆面的甲士",
+    "deck": "把正面、左右侧和背面各放进独立输入节点。",
+    "evidence": "约 191 万个三角面的成品中，浅色面具与深色层甲保持分明。侧面可见肩甲的厚度，腰下分片与双腿之间保留空隙。可以把模型转到任意一个参考视角并排核对。",
+    "process": "工作流把四张不同方向的图送进 Tripo 多视图建模节点，再保存 GLB。原仓库同时提供这四份视觉输入。",
+    "prompts": [
+      [
+        "完整建模工作流",
+        "templates/api_tripo3_5_multiview_to_model.json"
+      ],
+      [
+        "输入图 · 正面",
+        "!input/api_tripo3_5_multiview_to_model_front.png"
+      ],
+      [
+        "输入图 · 左",
+        "!input/api_tripo3_5_multiview_to_model_left.png"
+      ],
+      [
+        "输入图 · 背面",
+        "!input/api_tripo3_5_multiview_to_model_back.png"
+      ],
+      [
+        "输入图 · 右",
+        "!input/api_tripo3_5_multiview_to_model_right.png"
+      ]
+    ],
+    "results": [
+      [
+        "下载成品网格（GLB）",
+        "output/api_tripo3_5_multiview_to_model.glb"
+      ]
+    ],
+    "cover": "@sim|Four Views / One Figure|TEXTURED GLB",
+    "model": "Tripo 3.5"
   },
   {
     "id": "docs-funding-table",
@@ -1372,6 +2217,29 @@ const works = [
     "project": "comfy-org--workflow_templates"
   },
   {
+    "id": "sound-afterhours",
+    "project": "comfy-org--workflow_templates",
+    "category": "音乐声音",
+    "title": "深夜街灯下的三十秒灵魂乐",
+    "deck": "把 72 BPM、Rhodes 电钢琴、鼓刷与四行英文歌词交给同一个音乐节点。",
+    "evidence": "成品是一段 48 kHz 双声道录音，长 30 秒。左右声道并非重复声轨；可把段落的强弱变化与作者标出的主歌、副歌歌词并排检查。",
+    "process": "Pika 音乐节点把风格描述和歌词分成两个输入。工作流固定种子 42，并关闭纯器乐选项。",
+    "prompts": [
+      [
+        "查看带参数的提示词节点",
+        "templates/api_pika_music.json#L37-L49"
+      ]
+    ],
+    "results": [
+      [
+        "播放发布的录音",
+        "!output/api_pika_music.mp3"
+      ]
+    ],
+    "cover": "sound-afterhours.webp",
+    "model": "Pika Music"
+  },
+  {
     "id": "flux-recursive-meme",
     "category": "图像设计",
     "title": "一台机器人在给自己画梗图",
@@ -1397,7 +2265,7 @@ const works = [
   {
     "id": "fable-kuzushi",
     "project": "pixijs--open-games",
-    "category": "游戏模拟",
+    "category": "游戏设计与实现",
     "title": "KUZUSHI：一帧看懂七连击",
     "deck": "作者留下了智能体修改游戏时要读的规则、设计说明和逐帧截图流程。",
     "evidence": "在灰色庭院的成品截图中，白色箭头、红色弧线、径向速度线与七连击计数同时可见。试玩与截图都来自发布游戏的项目。",
@@ -1424,6 +2292,37 @@ const works = [
         "!kuzushi/screenshot.webp"
       ]
     ]
+  },
+  {
+    "id": "gamebonus-neuro",
+    "project": "romangalaxys10-spec--neuro-quest",
+    "category": "游戏设计与实现",
+    "title": "把五种小测验装进一个 HTML 文件",
+    "deck": "给儿童设计的单页脑力游戏，结合本地存档、星级奖励和按表现调节的难度。",
+    "evidence": "实测固定版本，从游戏卡进入 Pattern Pulse 后，页面显示第 1/5 轮、图案序列和四个备选答案。主页将得分、连续天数、已玩局数分别统计。",
+    "process": "制作手记摘录了最初的需求，并逐项解释单文件、面向儿童和长期保存等约束。作品同时公开了实现和原版主页截图。",
+    "prompts": [
+      [
+        "制作手记中的提示词摘录与约束",
+        "MAKING_OF.md#L18-L32"
+      ]
+    ],
+    "results": [
+      [
+        "试玩 Neuro Quest",
+        "https://claw.rommark.dev/blog/neuro-quest/"
+      ],
+      [
+        "对照作者的主页截图",
+        "!img/screenshot-home.png"
+      ],
+      [
+        "检查单文件实现",
+        "index.html"
+      ]
+    ],
+    "cover": "gamebonus-neuro.webp",
+    "model": "GLM-5.2"
   },
   {
     "id": "docs-geometry-translation",
@@ -1476,6 +2375,33 @@ const works = [
     "project": "comfy-org--workflow_templates"
   },
   {
+    "id": "game-monochrome-snake",
+    "project": "lings520--ai-html-games",
+    "category": "游戏设计与实现",
+    "title": "给黑白像素贪吃蛇做一块手机方向盘",
+    "deck": "原始提示词指定灰阶画面，后续迭代解决窄屏方向键挤出的问题。",
+    "evidence": "点击开始后，24 × 24 棋盘进入游戏状态。黑白网格上能辨认蛇与食物，旁边保留计分、暂停和四向操作。",
+    "process": "原稿与后续布局修正记录一同公开，还可以查看作者对转向、碰撞和输入缓冲的测试。",
+    "prompts": [
+      [
+        "初始游戏提示词",
+        "pixel_snake/README.md#L25-L31"
+      ]
+    ],
+    "results": [
+      [
+        "下载离线游戏 HTML",
+        "!pixel_snake/index.html"
+      ],
+      [
+        "查看移动规则测试",
+        "pixel_snake/test-game.cjs"
+      ]
+    ],
+    "cover": "game-monochrome-snake.webp",
+    "model": "OpenAI Codex · GPT-6"
+  },
+  {
     "id": "sailor-net",
     "category": "图像设计",
     "title": "自然光下给渔网打结的人",
@@ -1524,6 +2450,33 @@ const works = [
       ]
     ],
     "cover": "valley.webp"
+  },
+  {
+    "id": "game-local-llm",
+    "project": "christiantracy--local-llm",
+    "category": "游戏设计与实现",
+    "title": "本地模型搭起的三维打砖块球场",
+    "deck": "用一个球场检验球拍移动、碰撞和计分能否联动。",
+    "evidence": "作者的三维测试给此版本 9.6 分（满分 10）。报告公开逐项核对结果，可与原始游戏、指令要求直接比较。",
+    "process": "本地模型按照 Three.js 版本及游戏规格输出单个 HTML。测试台以代码审查及浏览器探针检查实现。",
+    "prompts": [
+      [
+        "制作原稿与要求",
+        "breakout-3d/prompt.md"
+      ]
+    ],
+    "results": [
+      [
+        "打开游戏",
+        "https://christiantracy.github.io/local-llm/breakout-3d/models/qwen3-8-RIDGE/"
+      ],
+      [
+        "逐项浏览评审结果",
+        "breakout-3d/report.md"
+      ]
+    ],
+    "cover": "@sim|Brick Court|GAME DESIGN",
+    "model": "qwen3-8-RIDGE · Three.js"
   },
   {
     "id": "docs-bison-narration",
@@ -1576,6 +2529,33 @@ const works = [
     "project": "comfy-org--workflow_templates"
   },
   {
+    "id": "kicad-audio-remote",
+    "project": "blwfish--kicad-mcp",
+    "category": "工程制造",
+    "title": "从音频遥控器固件到双层布线图",
+    "deck": "把软件接口落实为原理图和一块 80 × 65 毫米的控制板。",
+    "evidence": "原理图与 PCB 视图成对发布。可以对照电路分组、集中的布线区与四角安装孔；作者标注双层、29 个元件。",
+    "process": "提示词要求读取本地固件并设计对应 PCB。公开记录保留了指令和两张成品图，固件路径以占位符表示。",
+    "prompts": [
+      [
+        "作者的制板请求",
+        "docs/examples/audio-remote/README.md#L3-L5"
+      ]
+    ],
+    "results": [
+      [
+        "原理图",
+        "!docs/examples/audio-remote/schematic.png"
+      ],
+      [
+        "PCB 布线图",
+        "!docs/examples/audio-remote/pcb.png"
+      ]
+    ],
+    "cover": "review-kicad-audio-remote.webp",
+    "model": "KiCad MCP"
+  },
+  {
     "id": "cat-home-comic",
     "category": "文字出版",
     "title": "主人出门后，猫的四格小剧场",
@@ -1624,6 +2604,33 @@ const works = [
     ],
     "cover": "@paper|Two Tigers|DEPTH-GUIDED EDIT",
     "project": "huggingface--diffusers"
+  },
+  {
+    "id": "spatial-lucky-cat",
+    "project": "comfy-org--workflow_templates",
+    "category": "三维空间",
+    "title": "给举着糖串的招财猫补一个背面",
+    "deck": "工作流先生成相反视角，再从二维照片建立雕像。",
+    "evidence": "橙色猫爪捧着横向的红色糖串。转动 50 万三角面的成品，可检查猫耳、肚皮和从背面伸出的尾巴；这些轮廓使侧视图也能读出姿势。",
+    "process": "作者把前视图传入 Qwen 多角度图像编辑，摄像机方位设为 180 度，然后接入混元建模节点。生成的背面来自模型推断。",
+    "prompts": [
+      [
+        "完整建模工作流",
+        "templates/templates_shane_single_image_to_3d_model.json"
+      ],
+      [
+        "输入图 · 正面",
+        "!input/lucky_cat_sculpture_front.png"
+      ]
+    ],
+    "results": [
+      [
+        "下载成品网格（GLB）",
+        "output/templates_shane_single_image_to_3d_model.glb"
+      ]
+    ],
+    "cover": "@sim|Lucky Cat / Reverse View|TEXTURED GLB",
+    "model": "Qwen Image Edit · Hunyuan3D"
   },
   {
     "id": "docs-summary-lengths",
@@ -1676,6 +2683,45 @@ const works = [
     "project": "comfy-org--workflow_templates"
   },
   {
+    "id": "sound-greensleeves-europa",
+    "project": "joaocarvalho1000--audio-as-code",
+    "category": "音乐声音",
+    "title": "在木卫二听《绿袖子》",
+    "deck": "冰月天文台的一句编曲设想，让特雷门琴和高八度竖笛接过古曲旋律。",
+    "evidence": "对照版约 59 秒，改编版约 73 秒。成品谱的两条旋律轨各有 36 个音符，另有竖琴、低音吉他和钟琴，共五轨 151 个音符。",
+    "process": "作者公开了给智能体的工作流，以及该作品的具体 brief、配器和 82 BPM 设置。项目将传统旋律的公版谱源与新合成的录音单独署名。",
+    "prompts": [
+      [
+        "改编 brief 与配器配置",
+        "examples/classic_reimaginations.py#L69-L79"
+      ],
+      [
+        "给作曲智能体的工作流",
+        "skills/audio-as-code/SKILL.md"
+      ],
+      [
+        "作者的制作与谱源说明",
+        "README.md#L59-L65"
+      ]
+    ],
+    "results": [
+      [
+        "试听五轨改编",
+        "https://audioascode.com/music/classic-greensleeves-reimagined/classic-greensleeves-reimagined-preview.mp3"
+      ],
+      [
+        "对照原编曲录音",
+        "https://audioascode.com/music/classic-greensleeves/classic-greensleeves-preview.mp3"
+      ],
+      [
+        "打开可编辑五轨乐谱",
+        "https://audioascode.com/music/classic-greensleeves-reimagined/classic-greensleeves-reimagined.json"
+      ]
+    ],
+    "cover": "sound-greensleeves-europa.webp",
+    "model": "Audio as Code · AI arrangement"
+  },
+  {
     "id": "market-ui",
     "category": "图像设计",
     "title": "把农贸市场装进一张手机界面图",
@@ -1701,7 +2747,7 @@ const works = [
   {
     "id": "ink",
     "project": "ink",
-    "category": "游戏模拟",
+    "category": "游戏设计与实现",
     "title": "让盲测玩家走出 Ink and Echo",
     "deck": "AI 玩家读界面、记笔记、下指令，公开记录可逐回合回放。",
     "evidence": "这局记录了 18 个回合、5 个里程碑和 4 个房间。逐回合可以看到玩家根据哪条信息采取下一步。",
@@ -1724,6 +2770,41 @@ const works = [
       ]
     ],
     "cover": "@reading|Ink & Echo|PLAYTHROUGH  /  18 TURNS"
+  },
+  {
+    "id": "game-godot-pixel-fx",
+    "project": "kasperzackgames--chatgpt-pixel-effects",
+    "category": "游戏设计与实现",
+    "title": "在 Godot 中触发逐帧像素特效",
+    "deck": "把生成的动图对齐、减色和切图，做成按空格就能触发的场景。",
+    "evidence": "明黄的中心和红色外沿组成上升的火云，地面留下灰色烟尘。精灵图集给出各帧，示例场景再加入照明和相机震动。",
+    "process": "作者公开了动图和重打光的两份提示词，并说明如何把生成帧对齐到同一地面基线。",
+    "prompts": [
+      [
+        "生成动图的原稿",
+        "PROMPT.md"
+      ],
+      [
+        "场景重打光原稿",
+        "RELIGHT-PROMPT.md"
+      ]
+    ],
+    "results": [
+      [
+        "查看特效预览",
+        "!example/preview.gif"
+      ],
+      [
+        "逐帧图集",
+        "!example/explosion_sheet.png"
+      ],
+      [
+        "Godot 示例工程",
+        "~godot"
+      ]
+    ],
+    "cover": "game-godot-pixel-fx.webp",
+    "model": "ChatGPT · Godot 4"
   },
   {
     "id": "docs-bottle-copy",
@@ -1780,6 +2861,33 @@ const works = [
     "project": "comfy-org--workflow_templates"
   },
   {
+    "id": "game-summer-festival",
+    "project": "starknightt--summer-festival",
+    "category": "游戏设计与实现",
+    "title": "夏日祭：把捞金鱼做成街边小游戏",
+    "deck": "在海滨小镇逛摊、和摊主交谈，再进入摊位各自的小游戏。",
+    "evidence": "捞金鱼时视角切到水池上方，可以看到鱼、纸网和盛放金鱼的碗。回到街上又切回角色视角。作者另有街头对话和烟花的实机图。",
+    "process": "作者依次公开了交给 Claude Code 的原稿。角色和摊位用 Blender 脚本制作，运行中的画面和自动玩家用于检查任务。",
+    "prompts": [
+      [
+        "制作原稿与要求",
+        "PROMPTS.md"
+      ]
+    ],
+    "results": [
+      [
+        "打开游戏",
+        "https://starknightt.github.io/summer-festival/"
+      ],
+      [
+        "捞金鱼实机画面",
+        "!media/02-goldfish.jpg"
+      ]
+    ],
+    "cover": "@sim|Summer Festival|GAME DESIGN",
+    "model": "Claude Code · Three.js"
+  },
+  {
     "id": "arcade-motorcycle",
     "category": "图像设计",
     "title": "从街机标题页借来一辆像素摩托",
@@ -1830,6 +2938,41 @@ const works = [
     "project": "google-gemini--cookbook"
   },
   {
+    "id": "mechanism-strandbeest",
+    "project": "jonfermin--cadsmith",
+    "category": "工程制造",
+    "title": "一根曲轴驱动六条连杆腿",
+    "deck": "六条腿共用一根三拐曲轴，分别在不同相位落脚。",
+    "evidence": "彩色连杆构成三对可区分的腿。作者把步幅和抬脚高度分别与 67.8 毫米和 22.5 毫米的独立校验值比较，测试源码可查。",
+    "process": "项目的智能体指令将这份装配脚本列作对应机构的工作流范例。作品提交署有 Claude 协作，作者另行给出运动学测试。",
+    "prompts": [
+      [
+        "机构工作流与范例入口",
+        ".claude/skills/make-mechanism/SKILL.md#L46"
+      ],
+      [
+        "原始作品提交",
+        "https://github.com/JonFermin/cadsmith/commit/e4b3e9ddfb2581b88dea12aefc8ccaadc1de2637"
+      ]
+    ],
+    "results": [
+      [
+        "装配渲染",
+        "!docs/img/strandbeest.png"
+      ],
+      [
+        "参数化装配",
+        "examples/showcase/strandbeest.py"
+      ],
+      [
+        "运动学检验",
+        "tests/test_showcase.py#L69"
+      ]
+    ],
+    "cover": "review-mechanism-strandbeest.webp",
+    "model": "Claude Opus 5.5 · cadsmith"
+  },
+  {
     "id": "docs-paper-registers",
     "category": "文字出版",
     "title": "把一篇研究论文写成童读摘要、食谱和诗",
@@ -1878,6 +3021,41 @@ const works = [
     ],
     "cover": "@math|Plush Meadow|MINIMAX H3 IMAGE",
     "project": "comfy-org--workflow_templates"
+  },
+  {
+    "id": "spatial-hk-wok",
+    "project": "apekshik--anyscene",
+    "category": "三维空间",
+    "title": "把香港大排档的炉火装进三维场景",
+    "deck": "从雨后街边摊的说明，一直追到每一口炒锅的道具提示词。",
+    "evidence": "作者的渲染特写里，两只锅嵌在金属炉灶上。左边锅铲向上翘起，锅底火焰照亮侧沿；右边锅口半隐在蒸汽中。道具清单分别描述锅体、炒饭和工具的形状与材质。",
+    "process": "开放工作流先规划摊位与照明，为道具生成参考图并转为模型，再由 Blender 脚本放置并取景。仓库保留场景说明、道具指令、摄影机路径和最终渲染图。",
+    "prompts": [
+      [
+        "作者的场景简报",
+        "scenes/hk-dai-pai-dong/brief.md"
+      ],
+      [
+        "逐件道具的提示词",
+        "scenes/hk-dai-pai-dong/assets.json"
+      ],
+      [
+        "制作工作流",
+        "SKILL.md"
+      ]
+    ],
+    "results": [
+      [
+        "查看场景渲染",
+        "!docs/media/hk.jpg"
+      ],
+      [
+        "核对摄影机路径",
+        "scenes/hk-dai-pai-dong/shots.json"
+      ]
+    ],
+    "cover": "@film|Hong Kong / After Rain|BLENDER SCENE",
+    "model": "Claude Code · Blender"
   },
   {
     "id": "museum-try-on",
@@ -1950,6 +3128,33 @@ const works = [
     "cover": "estate.webp"
   },
   {
+    "id": "game-tiny-planet",
+    "project": "starknightt--tiny-planet",
+    "category": "三维空间",
+    "title": "Tiny Planet：沿着昼夜交界步行",
+    "deck": "在同一个小行星上切换步行和飞行，寻找村庄与灯塔。",
+    "evidence": "太空视角里，海岸、云团和入夜的半球处在同一个球面上。从地面走向昼夜交界，光照会逐渐变化。",
+    "process": "原稿指定步行与飞行、球面世界和并行分工。作者记录了 Fable 集成各系统、Opus 分别制作地形和森林的过程。",
+    "prompts": [
+      [
+        "制作原稿与要求",
+        "PROMPT.md"
+      ]
+    ],
+    "results": [
+      [
+        "打开游戏",
+        "https://starknightt.github.io/tiny-planet/"
+      ],
+      [
+        "太空视角截图",
+        "!media/from-space.jpg"
+      ]
+    ],
+    "cover": "game-tiny-planet.webp",
+    "model": "Claude Fable 5.2 · Opus 5.5"
+  },
+  {
     "id": "docs-minstack-revision",
     "category": "科学数据",
     "title": "在代码审稿后修好最小值栈的空栈行为",
@@ -1998,6 +3203,41 @@ const works = [
     ],
     "cover": "@math|Through the Wheel|MINIMAX H3",
     "project": "comfy-org--workflow_templates"
+  },
+  {
+    "id": "mechanism-delta-robot",
+    "project": "jonfermin--cadsmith",
+    "category": "工程制造",
+    "title": "让三角并联机器人的平台保持水平",
+    "deck": "三组上臂通过六根连杆共同定位末端平台。",
+    "evidence": "成品图里，三角顶架、对称的细连杆和底部平台能逐件辨认。作者的运动测试单独检查最大电机载荷，报告 0.233 N·m。",
+    "process": "项目的智能体指令将这份装配脚本列作对应机构的工作流范例。作品提交署有 Claude 协作，作者另行给出运动学测试。",
+    "prompts": [
+      [
+        "机构工作流与范例入口",
+        ".claude/skills/make-mechanism/SKILL.md#L51"
+      ],
+      [
+        "原始作品提交",
+        "https://github.com/JonFermin/cadsmith/commit/e4b3e9ddfb2581b88dea12aefc8ccaadc1de2637"
+      ]
+    ],
+    "results": [
+      [
+        "装配渲染",
+        "!docs/img/delta_robot.png"
+      ],
+      [
+        "参数化装配",
+        "examples/showcase/delta_robot.py"
+      ],
+      [
+        "运动学检验",
+        "tests/test_showcase.py#L103"
+      ]
+    ],
+    "cover": "review-mechanism-delta-robot.webp",
+    "model": "Claude Opus 5.5 · cadsmith"
   },
   {
     "id": "sunset-billboard",
@@ -2050,6 +3290,41 @@ const works = [
     "project": "google-gemini--cookbook"
   },
   {
+    "id": "spatial-night-console",
+    "project": "apekshik--anyscene",
+    "category": "三维空间",
+    "title": "在夜班任务控制室点亮一排绿屏",
+    "deck": "虚构航天机构的场景简报写明层级地面、示波器和发光按键。",
+    "evidence": "渲染图中，中央显示器周围分布实体仪表、旋钮和方形按键，后排屏幕在暗处发绿。道具原稿分别指定单屏、双屏和示波器控制台，空间清单保留三层地台的高度。",
+    "process": "作者按工作流为道具生成图像和三维模型，再用 Blender 搭建房间、放置控制台、处理光源。发布材料含场景简报、逐件道具指令与摄影机配置。",
+    "prompts": [
+      [
+        "作者的场景简报",
+        "scenes/mission-control-1970s/brief.md"
+      ],
+      [
+        "逐件道具的提示词",
+        "scenes/mission-control-1970s/assets.json"
+      ],
+      [
+        "制作工作流",
+        "SKILL.md"
+      ]
+    ],
+    "results": [
+      [
+        "查看场景渲染",
+        "!docs/media/mc.jpg"
+      ],
+      [
+        "核对摄影机路径",
+        "scenes/mission-control-1970s/shots.json"
+      ]
+    ],
+    "cover": "@film|Mission Control / Night Shift|BLENDER SCENE",
+    "model": "Claude Code · Blender"
+  },
+  {
     "id": "docs-tip-ledger",
     "category": "科学数据",
     "title": "哪位服务员收的小费最多？",
@@ -2100,6 +3375,33 @@ const works = [
     "project": "comfy-org--workflow_templates"
   },
   {
+    "id": "game-summer-cycle-vr",
+    "project": "starknightt--summer-cycle-vr",
+    "category": "三维空间",
+    "title": "夏日骑行：坐着控制一辆 VR 自行车",
+    "deck": "车把、花篮、车铃和手势控制出现在同一个第一人称视野。",
+    "evidence": "骑行图中双手扶住车把，花篮与前轮对准乡间道路。仓库还保存了下车步行的机位、入夜前后的街景。",
+    "process": "公开稿保留原骑行游戏的要求，同时标注风格引用做过编辑，列出后续追加的玩法。VR 版针对坐姿与手部追踪。",
+    "prompts": [
+      [
+        "制作原稿与要求",
+        "PROMPT.md"
+      ]
+    ],
+    "results": [
+      [
+        "打开游戏",
+        "https://starknightt.github.io/summer-cycle-vr/"
+      ],
+      [
+        "第一人称实机截图",
+        "!media/05-first-person.jpg"
+      ]
+    ],
+    "cover": "game-summer-cycle-vr.webp",
+    "model": "Three.js · WebXR"
+  },
+  {
     "id": "toy-plane-pack",
     "category": "图像设计",
     "title": "给一架玩具螺旋桨飞机做吸塑包装",
@@ -2148,6 +3450,29 @@ const works = [
       ]
     ],
     "cover": "coffee.webp"
+  },
+  {
+    "id": "motion-snake-detective",
+    "project": "comfy-org--workflow_templates",
+    "category": "动态影像",
+    "title": "给蛇侦探剪一段八十年代片头",
+    "deck": "风衣和软呢帽贯穿街头、办公室和片名卡三个镜头。",
+    "evidence": "约十秒的成片先在街上交代盘起的蛇身，再切到办公桌旁的半身特写。末尾的日落剪影和英文片名把角色介绍收成一段完整的片头。",
+    "process": "节点中的文字要求拍一部八十年代侦探剧，由穿风衣的巨蛇破案。工作流把文本交给 FLUX 视频节点，再将结果保存为 MP4。",
+    "prompts": [
+      [
+        "节点里的原始提示词",
+        "templates/api_bfl_flux3_t2v.json#L70"
+      ]
+    ],
+    "results": [
+      [
+        "播放作者成片",
+        "!output/api_bfl_flux3_t2v.mp4"
+      ]
+    ],
+    "cover": "@film|Snake Detective|MOVING IMAGE",
+    "model": "FLUX.3"
   },
   {
     "id": "docs-harp-descent",
@@ -2208,6 +3533,37 @@ const works = [
     "project": "comfy-org--workflow_templates"
   },
   {
+    "id": "game-quasar-saz",
+    "project": "cleak--quasar-saz",
+    "category": "游戏设计与实现",
+    "title": "Quasar Saz：把一串乱键译成音乐街机",
+    "deck": "让模型把一只狗按出的字母、数字和重复符号解释成角色、节奏和关卡。",
+    "evidence": "实机图中，主角、音符和红色首领的血条处在同一个可读的战斗界面。作者保留最初的 v1.0，以及后续由人修复操作问题的 v1.1。",
+    "process": "作者公开了原始字符、逐项解释、约束提示词的节选与项目给 Claude 的实施规则。完整系统提示词未逐字公布。",
+    "prompts": [
+      [
+        "制作原稿与要求",
+        "README.md#the-concept"
+      ],
+      [
+        "给 Claude 的实施与测试指令",
+        "CLAUDE.md"
+      ]
+    ],
+    "results": [
+      [
+        "下载作者的修订版",
+        "https://github.com/cleak/quasar-saz/releases/tag/v1.1"
+      ],
+      [
+        "首领关的实机截图",
+        "!docs/screenshot_20260219_154704.png"
+      ]
+    ],
+    "cover": "@sim|Quasar Saz|GAME DESIGN",
+    "model": "Claude Code · Godot"
+  },
+  {
     "id": "forest-book-continuation",
     "category": "文字出版",
     "title": "绿兜帽小英雄的第二幅插画",
@@ -2266,6 +3622,29 @@ const works = [
     "project": "google-deepmind--alphageometry"
   },
   {
+    "id": "motion-cloud-on-a-string",
+    "project": "comfy-org--workflow_templates",
+    "category": "动态影像",
+    "title": "牵一朵会让天色变暗的云",
+    "deck": "粉色旅馆的对称庭院保持不动，让云的形状和光线承担叙事。",
+    "evidence": "开头白云跟着小人物横穿庭院；约三秒处，云团变成深灰，整座庭院也暗下来。结尾云恢复白色，前后色温的变化可在同一机位比较。",
+    "process": "节点提示词规定红线、漂浮高度、云的连续状态以及院子的光照变化。工作流使用单个文生视频节点，作者随库发布约五秒的成片。",
+    "prompts": [
+      [
+        "节点里的原始提示词",
+        "templates/api_flux3_max_t2v.json#L35"
+      ]
+    ],
+    "results": [
+      [
+        "播放作者成片",
+        "!output/api_flux3_max_t2v.mp4"
+      ]
+    ],
+    "cover": "@film|Cloud on a String|MOVING IMAGE",
+    "model": "FLUX.3 Max"
+  },
+  {
     "id": "docs-quartet-hour",
     "category": "音乐声音",
     "title": "《Liminal Hour》：四件弦乐器的进入顺序",
@@ -2318,6 +3697,29 @@ const works = [
     ],
     "cover": "@sim|Still in the Crowd|SENSENOVA U1.6",
     "project": "comfy-org--workflow_templates"
+  },
+  {
+    "id": "motion-ink-on-traffic",
+    "project": "comfy-org--workflow_templates",
+    "category": "动态影像",
+    "title": "让二维人物走进实拍车流",
+    "deck": "粗墨线画的小工人和交通锥，与摄影质感的街道处在同一镜头。",
+    "evidence": "前段卡车和摩托车经过时，橙色交通锥角色仍保持平涂轮廓，巨大手掌落在白色车顶附近。镜头向上跟到戴橙帽的人脸，再回到街面，二维角色始终容易区分。",
+    "process": "长提示词按秒描述运镜，并分别规定卡通角色的线条、遮挡和背景车流。作者用 Magi 2 节点生成约五秒的视频。",
+    "prompts": [
+      [
+        "节点里的原始提示词",
+        "templates/api_magi2_t2v.json#L77"
+      ]
+    ],
+    "results": [
+      [
+        "播放作者成片",
+        "!output/api_magi2_t2v.mp4"
+      ]
+    ],
+    "cover": "@film|Ink in Traffic|MOVING IMAGE",
+    "model": "Magi 2"
   },
   {
     "id": "kitchen-wood-chairs",

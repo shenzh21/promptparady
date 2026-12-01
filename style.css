@@ -32,6 +32,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible {o
 .mainnav .shuffle {display:flex;align-items:center;gap:.45rem;border:1px solid var(--ink);padding:.4rem .83rem;border-radius:4px}
 .dice {font:1.45rem/1 Georgia,serif}
 .mainnav a:hover,.mainnav button:hover,.end button:hover {color:var(--accent)}
+@media (min-width:671px) and (max-width:875px){.mast .brand-cn,.mast .shuffle span{display:none}.mast .mainnav{gap:.8rem}}
 .feature {margin:1.9rem auto 3.4rem;display:grid;grid-template-columns:0.87fr 1.35fr;background:#222c28;color:white;border-radius:.65rem;overflow:hidden}
 .feature-text {position:relative;display:flex;align-items:flex-start;justify-content:center;flex-direction:column;padding:clamp(1.55rem,3.8vw,4rem);background:radial-gradient(ellipse at 120% 108%,#36493b 0%,transparent 59%),#212923}
 .feature-label,.kicker,.tag,.feature-by,.reader-head>span {font-size:.8rem;letter-spacing:.085em;font-weight:700}

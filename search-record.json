@@ -1043,6 +1043,167 @@
         "last_commit": "https://github.com/Adam-CAD/CADAM/commit/03323af4a2b7bad6cd460fd4193a4ce5a8654ffd",
         "last_commit_date_shanghai": "2026-11-27",
         "included": true
+      },
+      {
+        "repository": "0xmariowu/cloudkeep",
+        "default_branch": "main",
+        "last_commit": "https://github.com/0xmariowu/cloudkeep/commit/b28406d581bfbc3c905c200e552b669f4dd02a15",
+        "last_commit_date_shanghai": "2026-09-15",
+        "included": true
+      },
+      {
+        "repository": "DFarm6/origin-16bit-arpg",
+        "default_branch": "main",
+        "last_commit": "https://github.com/DFarm6/origin-16bit-arpg/commit/1e11bd3faee664160faa6b2e6bd440fa7304b603",
+        "last_commit_date_shanghai": "2026-08-13",
+        "included": true
+      },
+      {
+        "repository": "EthannYakabuski/beacon-breakwater",
+        "default_branch": "main",
+        "last_commit": "https://github.com/EthannYakabuski/beacon-breakwater/commit/ce6db099d272620d3e9399058991a0fe64a347f5",
+        "last_commit_date_shanghai": "2026-11-15",
+        "included": true
+      },
+      {
+        "repository": "romangalaxys10-spec/neuro-quest",
+        "default_branch": "main",
+        "last_commit": "https://github.com/romangalaxys10-spec/neuro-quest/commit/a8135823000e86870ba16d073763933529d4f746",
+        "last_commit_date_shanghai": "2026-08-12",
+        "included": true
+      },
+      {
+        "repository": "emollick/brush-and-blade",
+        "default_branch": "main",
+        "last_commit": "https://github.com/emollick/brush-and-blade/commit/24b9cbc5262511f22b39951e438f1f445fcd4db3",
+        "last_commit_date_shanghai": "2026-09-16",
+        "included": true
+      },
+      {
+        "repository": "opengameapp/OpenGame-showcases",
+        "default_branch": "main",
+        "last_commit": "https://github.com/opengameapp/OpenGame-showcases/commit/149bee0f2eb27f2434616780d1a80b2cad82c54d",
+        "last_commit_date_shanghai": "2026-10-18",
+        "included": true
+      },
+      {
+        "repository": "lings520/ai-html-games",
+        "default_branch": "main",
+        "last_commit": "https://github.com/lings520/ai-html-games/commit/26ea7682deaf451eebd9c7e937eb7609f2a4c14d",
+        "last_commit_date_shanghai": "2026-11-29",
+        "included": true
+      },
+      {
+        "repository": "kasperzackgames/chatgpt-pixel-effects",
+        "default_branch": "main",
+        "last_commit": "https://github.com/kasperzackgames/chatgpt-pixel-effects/commit/fafc131a74cfe1bdf5e37a1d6332006234424963",
+        "last_commit_date_shanghai": "2026-11-23",
+        "included": true
+      },
+      {
+        "repository": "mumit/in-browser-model",
+        "default_branch": "main",
+        "last_commit": "https://github.com/mumit/in-browser-model/commit/0715150a4d645895276dc717315aa9ce2b7e842d",
+        "last_commit_date_shanghai": "2026-12-01",
+        "included": true
+      },
+      {
+        "repository": "fexx301/levelproof",
+        "default_branch": "main",
+        "last_commit": "https://github.com/fexx301/levelproof/commit/f40b7574c6c9f988cdc0e064660ab06c35f790da",
+        "last_commit_date_shanghai": "2026-11-05",
+        "included": true
+      },
+      {
+        "repository": "LeeHongji/last-light-arcade",
+        "default_branch": "main",
+        "last_commit": "https://github.com/LeeHongji/last-light-arcade/commit/2ad9ac50341ee8f0bf1e1ab7b77e2bf4d0cda32d",
+        "last_commit_date_shanghai": "2026-11-21",
+        "included": true
+      },
+      {
+        "repository": "DUBSOpenHub/skysprout",
+        "default_branch": "main",
+        "last_commit": "https://github.com/DUBSOpenHub/skysprout/commit/8c0484fc4243cc98507173d4b49a5658ff8b960f",
+        "last_commit_date_shanghai": "2026-09-10",
+        "included": true
+      },
+      {
+        "repository": "chojondocho/single-html-game-bench",
+        "default_branch": "main",
+        "last_commit": "https://github.com/chojondocho/single-html-game-bench/commit/8aa57810d450bfda5c7e42124256f21c2d371372",
+        "last_commit_date_shanghai": "2026-11-25",
+        "included": true
+      },
+      {
+        "repository": "ChristianTracy/local-llm",
+        "default_branch": "main",
+        "last_commit": "https://github.com/ChristianTracy/local-llm/commit/3f7c51ce36f7a7431d413032440fd3bb2e210ebe",
+        "last_commit_date_shanghai": "2026-09-21",
+        "included": true
+      },
+      {
+        "repository": "StarKnightt/summer-festival",
+        "default_branch": "main",
+        "last_commit": "https://github.com/StarKnightt/summer-festival/commit/2a19a0224e3b01e576572fbe0feba8c2b492faf1",
+        "last_commit_date_shanghai": "2026-11-19",
+        "included": true
+      },
+      {
+        "repository": "StarKnightt/tiny-planet",
+        "default_branch": "main",
+        "last_commit": "https://github.com/StarKnightt/tiny-planet/commit/31eca584960dc11a26e4f297756eae30c139788f",
+        "last_commit_date_shanghai": "2026-11-14",
+        "included": true
+      },
+      {
+        "repository": "StarKnightt/summer-cycle-vr",
+        "default_branch": "main",
+        "last_commit": "https://github.com/StarKnightt/summer-cycle-vr/commit/eece93a6fb0f1f21fa874d722ed840aaa65159c0",
+        "last_commit_date_shanghai": "2026-11-18",
+        "included": true
+      },
+      {
+        "repository": "cleak/quasar-saz",
+        "default_branch": "master",
+        "last_commit": "https://github.com/cleak/quasar-saz/commit/e56e93ea8c72cbe2ff9f1e754eb68f6829e6ae43",
+        "last_commit_date_shanghai": "2026-02-24",
+        "included": true
+      },
+      {
+        "repository": "blwfish/kicad-mcp",
+        "default_branch": "main",
+        "last_commit": "https://github.com/blwfish/kicad-mcp/commit/0b1a3b76d6653205f9176184b05d56adbcd932b0",
+        "last_commit_date_shanghai": "2026-11-19",
+        "included": true
+      },
+      {
+        "repository": "JonFermin/cadsmith",
+        "default_branch": "main",
+        "last_commit": "https://github.com/JonFermin/cadsmith/commit/00c334dd4202116091e2cca75296333757947366",
+        "last_commit_date_shanghai": "2026-10-03",
+        "included": true
+      },
+      {
+        "repository": "apekshik/anyscene",
+        "default_branch": "main",
+        "last_commit": "https://github.com/apekshik/anyscene/commit/88c1daf0b47b122359c357eb502cfc1b960609a5",
+        "last_commit_date_shanghai": "2026-11-04",
+        "included": true
+      },
+      {
+        "repository": "joaoCarvalho1000/audio-as-code",
+        "default_branch": "main",
+        "last_commit": "https://github.com/joaoCarvalho1000/audio-as-code/commit/72d0b8e33c804f9155777a63c4215fcb8e242da5",
+        "last_commit_date_shanghai": "2026-10-31",
+        "included": true
+      },
+      {
+        "repository": "hanifwdyt/claude-code-game-toolkit",
+        "default_branch": "main",
+        "last_commit": "https://github.com/hanifwdyt/claude-code-game-toolkit/commit/e002fdf2aaf16c0d84762b632ec8c2526399b532",
+        "last_commit_date_shanghai": "2026-03-12",
+        "included": true
       }
     ]
   }

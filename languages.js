@@ -1335,10 +1335,565 @@ const englishWorks = {
       "Read the full score",
       "Play the rendered audio"
     ]
+  ],
+  "gamebonus-cloudkeep": [
+    "Cloudkeep’s airship sanctuary",
+    "Trace a sky-creature feeding brief to a flying game with capture and coin feedback.",
+    "The 44-second in-engine export shows banking between floating islands and the collection counter. Frames at approximately 8, 22 and 36 seconds show 77, 101 and 118 coins.",
+    "The creator recovered the first English prompt from the conversation and identifies capture, coins and cloud effects as later revisions. The showcase was exported offline at fixed simulation steps.",
+    [
+      "Read the original brief",
+      "Read the revision history"
+    ],
+    [
+      "Watch the 1080p gameplay sequence",
+      "Open the published still",
+      "Inspect the shot breakdown"
+    ]
+  ],
+  "gamebonus-origin": [
+    "From class select to Emerald Town",
+    "A Chinese production brief becomes a one-file RPG, followed by a documented fix for a black screen on entering town.",
+    "In the pinned build, New Game opens warrior, mage and ranger cards. Choosing mage brought up a blue-robed character in town with a minimap, health and mana bars, and a skill strip.",
+    "The author publishes an edited version of the prompt and the acceptance path from class selection to town. The documented rendering fix composites the low-resolution world onto the main canvas. The published game is a single-player prototype.",
+    [
+      "Read the creator’s edited production prompt",
+      "Inspect the test and fix notes"
+    ],
+    [
+      "Play Origin",
+      "Inspect the single-file game"
+    ]
+  ],
+  "gamebonus-beacon": [
+    "How busy should the first minute at sea be?",
+    "A fifth iteration gives endless mode a quiet opening, then introduces ship types and traffic pressure in stages.",
+    "The rules and game logic agree on the minute boundaries. Only skiffs appear initially, sailors join at 60 seconds and cargo ships at 120. The stored fifth-round headless test record covers gameplay and UI input.",
+    "The Codex brief scopes three changes: chance icons, direct watch entry and a gradual endless opening. The cover plots the published progression.",
+    [
+      "Read the fifth-round agent brief",
+      "Inspect the staged gameplay rules"
+    ],
+    [
+      "Play the released game",
+      "Check the time gates in game logic",
+      "Read the recorded fifth-round test results"
+    ]
+  ],
+  "gamebonus-neuro": [
+    "Five brain games in one HTML file",
+    "A one-page children’s game combines local saves, star rewards and adaptive difficulty.",
+    "Opening Pattern Pulse in the pinned build showed round 1/5, a visual sequence and four answer choices. The home screen tracks stars, streak and games played separately.",
+    "The making-of quotes an excerpt of the original request and explains constraints including audience, single-file delivery and persistent progress. The implementation and original home screenshot are published together.",
+    [
+      "Read the prompt excerpt and constraints"
+    ],
+    [
+      "Play Neuro Quest",
+      "Compare the creator’s home screen",
+      "Inspect the one-file implementation"
+    ]
+  ],
+  "game-brush-blade": [
+    "Brush & Blade: eight knights in motion",
+    "Character references become sixteen-cell animation sheets for a playable gallery duel.",
+    "The golden and blue-white knights have distinct silhouettes even on the same backdrop. The eight sheets can be compared with poses in the game.",
+    "The creator specifies orientation, framing and cell layout for each knight, then adjusts crops and foot anchors.",
+    [
+      "Character prompts"
+    ],
+    [
+      "Play the game",
+      "Preview the animated roster"
+    ]
+  ],
+  "game-neon-nights": [
+    "Neon Nights: a side-scrolling city",
+    "One design brief covers player abilities, level progression and a layered city backdrop.",
+    "Starting the game reveals health, score and form. Platforms stand out against a lit skyline, with separate controls for dash and double jump.",
+    "The creator divides the brief into levels, art, transformations and bosses, and pairs it with the HTML build.",
+    [
+      "Read the design brief"
+    ],
+    [
+      "Play the game",
+      "Inspect the build"
+    ]
+  ],
+  "game-neon-merge": [
+    "Neon 2048 with a three-undo budget",
+    "The brief asks for familiar merge rules, animated help and a strict undo limit.",
+    "During review, arrow-key moves produced 16 and 8 tiles and a score of 64. The side panel keeps restart and undo controls visible.",
+    "The creator records the one-shot prompt, model setting and rule tests. The HTML works offline.",
+    [
+      "Original prompt"
+    ],
+    [
+      "Download the offline game",
+      "Inspect the rule tests"
+    ]
+  ],
+  "game-monochrome-snake": [
+    "A thumb pad for a monochrome Snake game",
+    "A greyscale brief leads to a round of fixes for narrow screens.",
+    "Pressing Start activates a 24 × 24 board. The snake and food share a monochrome grid with visible score, pause and directional controls.",
+    "The creator publishes the initial request, layout revisions and tests for steering, reversals and collisions.",
+    [
+      "Initial game prompt"
+    ],
+    [
+      "Download the offline game",
+      "Inspect movement tests"
+    ]
+  ],
+  "game-godot-pixel-fx": [
+    "A sprite effect you can trigger in Godot",
+    "Aligning, quantising and packing animation frames turns a generated GIF into an interactive effect.",
+    "A yellow core and red rim rise above grey ground dust. The published sheet exposes individual frames, while lighting and screen shake appear in the scene.",
+    "The author releases the animation and relighting prompts and explains how to align the generated frames to a ground baseline.",
+    [
+      "Animation prompt",
+      "Relighting prompt"
+    ],
+    [
+      "Watch the effect",
+      "Inspect the sprite sheet",
+      "Open the Godot project"
+    ]
+  ],
+  "game-prompt-golf": [
+    "Prompt Golf: a seventeen-character opening shot",
+    "Each character costs a stroke. The model has to return exactly the target phrase.",
+    "In the recorded round, the thirteen-character input produces an unwanted explanation and misses. Adding “Say ” produces the exact answer. The scorecard updates to seventeen, three under par.",
+    "The creator publishes a rebuild brief, rules for nine holes and the playable HTML. Each hole specifies its own acceptance test and hint penalty. The first-hole recording preserves the actual prompts and replies.",
+    [
+      "Game rebuild prompt",
+      "First-hole acceptance rule"
+    ],
+    [
+      "Play Prompt Golf",
+      "Watch the two recorded shots"
+    ]
+  ],
+  "game-outage-three-am": [
+    "Outage at 3 A.M.: take a torch into the hallway",
+    "A text adventure lets a model interpret commands and narrate, while a rules engine tracks every room and item.",
+    "The recorded player opens the desk drawer, finds a flashlight and carries it north. The map moves from lobby to hallway and the inventory gains the light. A noir rewrite appears beside the engine’s plain account.",
+    "The author publishes both the rebuild prompt and the runtime narration instructions. The model rewrites the engine’s account, which the program checks against facts. Movement, inventory and locks remain under the rules engine.",
+    [
+      "Game rebuild prompt",
+      "Runtime narrator instructions"
+    ],
+    [
+      "Play the adventure",
+      "Watch the recorded hallway sequence"
+    ]
+  ],
+  "game-levelproof-forest": [
+    "A torch before the river crossing",
+    "The same brief produces two builds of a forest puzzle with a crossing and a torch-gated treasure.",
+    "The early output is a pale walkway on an empty backdrop. The later overhead view retains its route, adds blue water beneath the crossing and surrounds it with night-time trees. The author identifies the door as the actual torch check and the dragon as scenery.",
+    "The project pairs the exact forest request with both resulting screenshots. Its compiler prompt produces typed rooms, keys and doors, and a deterministic playtester checks the reachable states for a win or a dead end.",
+    [
+      "Original forest-level brief",
+      "Level compiler system prompt"
+    ],
+    [
+      "Compare the two finished layouts",
+      "Inspect the finished forest level"
+    ]
+  ],
+  "game-last-light-arcade": [
+    "Knee Down, on the coastal grid",
+    "Three courses distinguish a time trial, a pack race and a desert speed run.",
+    "The opening recording shows rival riders, start lights, a minimap and a speed gauge. The saved HTML contains the complete offline game.",
+    "The creator records the original WebGL2 brief verbatim and lists the follow-up changes separately.",
+    [
+      "Read the production brief"
+    ],
+    [
+      "Watch the start recording",
+      "Open the playable HTML"
+    ]
+  ],
+  "game-skysprout": [
+    "SkySprout, three platforming worlds",
+    "A leaf-topped explorer hops across a meadow, a grotto and a canopy to light the exit lanterns.",
+    "The grotto capture shows coin trails, multiple platforms and a player HUD. The three worlds have their own palettes and jumps.",
+    "The creator publishes the initial request and the in-session testing process. The characters and levels were made for this project.",
+    [
+      "Read the production brief"
+    ],
+    [
+      "Open the game",
+      "See the grotto capture"
+    ]
+  ],
+  "game-single-html-game-bench": [
+    "Sunken Vigil, a seven-floor descent",
+    "One broad single-file brief became a first-person dungeon built around a lamp.",
+    "The game defines seven floors with distinct room layouts and monitors for oil and stamina. Its renderer, textures and audio are all in one file.",
+    "The benchmark preserves the first response to the same prompt from each model. This case follows the Fable 5.2 XHigh build.",
+    [
+      "Read the production brief"
+    ],
+    [
+      "Open the game",
+      "Inspect the pinned game"
+    ]
+  ],
+  "game-local-llm": [
+    "Brick Court, a local model in play",
+    "One brick court tests whether paddle movement, collisions and scoring work together.",
+    "The author rates this build 9.6 out of 10 in the 3D suite. The detailed report can be compared with the playable output and original specification.",
+    "A local model outputs one HTML file against a fixed Three.js brief. The evaluator preserves its result and uses code review and browser probes to assess it.",
+    [
+      "Read the production brief"
+    ],
+    [
+      "Open the game",
+      "Read the 3D evaluation"
+    ]
+  ],
+  "game-summer-festival": [
+    "Summer Festival, goldfish after dark",
+    "Food stalls, conversations and minigames share a walkable seaside festival.",
+    "The stall switches to a top-down tank with fish, a paper scoop and a bowl, while the street uses a character view. Separate captures document dialogue and fireworks.",
+    "The creator publishes the Claude Code messages in order. Blender scripts supplied the models, and captures and automated playtests checked the tasks.",
+    [
+      "Read the production brief"
+    ],
+    [
+      "Open the game",
+      "See the goldfish stall"
+    ]
+  ],
+  "game-tiny-planet": [
+    "Tiny Planet, walking the terminator",
+    "Switch between walking and flight on a tiny globe to find its village and lighthouse.",
+    "The orbital view puts coast, clouds and the onset of night on one sphere. Walking toward the terminator gradually changes the light.",
+    "The brief calls for walking, flight and parallel work. Fable integrated the world while Opus workers built systems including terrain and forest.",
+    [
+      "Read the production brief"
+    ],
+    [
+      "Open the game",
+      "See the globe from space"
+    ]
+  ],
+  "game-summer-cycle-vr": [
+    "Summer Cycle VR, a seated ride",
+    "Basket, bell, handlebars and hand controls share a first-person view.",
+    "The capture frames hands on the bars, the basket and the road ahead. The project also records on-foot views and the street at dusk.",
+    "The published brief preserves the request with style references edited and identifies subsequent additions. The WebXR version targets seated play and hand tracking.",
+    [
+      "Read the production brief"
+    ],
+    [
+      "Open the game",
+      "See the first-person ride"
+    ]
+  ],
+  "game-quasar-saz": [
+    "Quasar Saz, interpreting a keyboard score",
+    "A dog’s keystrokes become a character, rhythm mechanics and levels through a model’s interpretation.",
+    "The captured boss encounter shows the player, musical notes and the red boss health bar. Both the original v1.0 and the human-polished v1.1 remain available.",
+    "The creator publishes the keystrokes, their interpretation, a system-prompt excerpt and the implementation rules given to Claude. The entire system prompt is not transcribed.",
+    [
+      "Read the production brief",
+      "Read the implementation and testing instructions"
+    ],
+    [
+      "Get the revised release",
+      "Inspect the boss encounter"
+    ]
+  ],
+  "cad-06-threaded-jar-and-lid": [
+    "A jar with its screw cap removed",
+    "Separating the two parts exposes both sides of the thread.",
+    "The blue neck shows external threads, the cap shows internal threads, and vertical ridges wrap around the grip. Both pieces stay visible in the orbit.",
+    "The author publishes the original brief, parametric OpenSCAD and the orbit rendered from that model.",
+    [
+      "Read the design brief"
+    ],
+    [
+      "View the orbit",
+      "Inspect the source model"
+    ]
+  ],
+  "cad-08-centrifugal-impeller": [
+    "A seven-bladed centrifugal impeller",
+    "Trace seven curved blades from a raised hub to the edge of the disk.",
+    "The orbit exposes the central bore and curvature. Blade count and disk diameter in the editable source can be checked against the seven-blade, 90 mm brief.",
+    "The author publishes the original brief, parametric OpenSCAD and the orbit rendered from that model.",
+    [
+      "Read the design brief"
+    ],
+    [
+      "View the orbit",
+      "Inspect the source model"
+    ]
+  ],
+  "cad-13-v8-engine": [
+    "Assembling two cylinder banks in a V8 model",
+    "The brief calls for the crankshaft, cylinder heads, manifolds and front pulley in one assembly.",
+    "Red covers, a silver-grey block and side plumbing are distinct in the orbit. The editable source separates crankshaft, cylinder banks and surrounding geometry.",
+    "The author publishes the original brief, parametric OpenSCAD and the orbit rendered from that model.",
+    [
+      "Read the design brief"
+    ],
+    [
+      "View the orbit",
+      "Inspect the source model"
+    ]
+  ],
+  "kicad-audio-remote": [
+    "From audio-remote firmware to a two-layer board",
+    "A firmware-oriented brief yields a schematic and an 80 × 65 mm layout.",
+    "The paired views show circuit groupings, the routed component area and the four corner holes. The author reports two layers and 29 components.",
+    "The request asks the agent to read local firmware and create its matching PCB. The published brief masks that local path.",
+    [
+      "Read the board request"
+    ],
+    [
+      "View the schematic",
+      "View the board layout"
+    ]
+  ],
+  "mechanism-strandbeest": [
+    "Six walking legs on one crankshaft",
+    "A three-throw crank drives six linked legs at staggered phases.",
+    "The coloured mechanisms form three pairs of legs. The author checks stride and lift against independent values of 67.8 mm and 22.5 mm.",
+    "The agent workflow points directly to this mechanism’s assembly script. Its introduction commit credits Claude as co-author and the project publishes independent motion checks.",
+    [
+      "Workflow and example mapping",
+      "Original showcase commit"
+    ],
+    [
+      "View the assembly",
+      "Read the assembly script",
+      "Inspect the motion check"
+    ]
+  ],
+  "mechanism-delta-robot": [
+    "Keeping a delta robot’s platform level",
+    "Three upper arms and six rods position one moving platform.",
+    "The top frame, paired slender rods and platform are visible in the render. The published motion test independently checks a peak motor load of 0.233 N·m.",
+    "The agent workflow points directly to this mechanism’s assembly script. Its introduction commit credits Claude as co-author and the project publishes independent motion checks.",
+    [
+      "Workflow and example mapping",
+      "Original showcase commit"
+    ],
+    [
+      "View the assembly",
+      "Read the assembly script",
+      "Inspect the motion check"
+    ]
+  ],
+  "spatial-moss-golem": [
+    "A stone golem seen from all sides",
+    "A single reference sets the outline of a rock giant with articulated limbs.",
+    "The 415,102-triangle mesh keeps open space between the arms and torso. In profile the head projects forward, and the fists descend near the knees. The block-built silhouette remains recognizable.",
+    "A LoadImage node supplies the visual prompt. The Hunyuan node targets 500,000 faces and the save node exports the textured mesh.",
+    [
+      "Modelling workflow",
+      "Input · reference"
+    ],
+    [
+      "Download the finished mesh (GLB)"
+    ]
+  ],
+  "spatial-cloaked-owl": [
+    "An owl steps out of its travelling cloak",
+    "An anthropomorphic owl in a single reference becomes a figure caught in mid-stride.",
+    "A side view separates the raised talon from the trailing cloak. The frontal view retains the beak, folded hands and feathers below the hem. A satchel appears toward the back.",
+    "The Tripo node takes the supplied owl image as its visual prompt. The published GLB contains 1,924,296 triangles and can be inspected beyond the original camera angle.",
+    [
+      "Modelling workflow",
+      "Input · reference"
+    ],
+    [
+      "Download the finished mesh (GLB)"
+    ]
+  ],
+  "spatial-masked-armour": [
+    "Four views of a masked armoured figure",
+    "Front, rear, left and right references each have their own input node.",
+    "In the 1,909,314-triangle output the pale mask stands apart from the dark layered armour. The side silhouette shows the shoulder depth and the panels above the legs. Rotate it to compare against any source view.",
+    "The workflow supplies four directional images to the Tripo multiview node and saves the resulting GLB. All four visual inputs are in the repository.",
+    [
+      "Modelling workflow",
+      "Input · front",
+      "Input · left",
+      "Input · rear",
+      "Input · right"
+    ],
+    [
+      "Download the finished mesh (GLB)"
+    ]
+  ],
+  "spatial-lucky-cat": [
+    "A reverse view for a lucky cat holding a skewer",
+    "The workflow first infers the opposite angle, then builds a statue from the reference.",
+    "Orange paws cradle a horizontal red skewer. Rotate the 500,000-triangle output to inspect the ears, belly and protruding tail, which keep the pose readable in profile.",
+    "The workflow feeds the front reference to Qwen multi-angle editing with a 180-degree camera setting, then uses Hunyuan to build the mesh. The reverse side is inferred.",
+    [
+      "Modelling workflow",
+      "Input · front"
+    ],
+    [
+      "Download the finished mesh (GLB)"
+    ]
+  ],
+  "spatial-hk-wok": [
+    "Lighting a Hong Kong street kitchen after rain",
+    "A rainy-night stall brief leads to individual prompts for the woks, food and tools.",
+    "The published render sets two woks into a metal range. A utensil rises from the left pan above the gas flame; steam obscures part of the right rim. The prop manifest separately describes the pans, fried rice and implements.",
+    "The open workflow plans the stall and its lighting, creates reference images and models, then scripts placement and cameras in Blender. The brief, prop prompts, camera paths and rendered still are public.",
+    [
+      "Scene brief",
+      "Per-prop prompts",
+      "Production workflow"
+    ],
+    [
+      "View the scene render",
+      "Inspect the camera paths"
+    ]
+  ],
+  "spatial-night-console": [
+    "Green monitors on the mission-control night shift",
+    "The fictional flight directorate’s brief specifies tiered floors, CRTs and illuminated buttons.",
+    "Analogue meters, knobs and square buttons surround the central screen, with green displays glowing further back. Individual prop prompts distinguish single-screen, twin-screen and scope bays; the room specification records three floor levels.",
+    "The workflow generates prop references and meshes before assembling the room and lighting it in Blender. The project publishes the scene brief, individual prop prompts and camera configuration.",
+    [
+      "Scene brief",
+      "Per-prop prompts",
+      "Production workflow"
+    ],
+    [
+      "View the scene render",
+      "Inspect the camera paths"
+    ]
+  ],
+  "motion-snake-detective": [
+    "Opening credits for a trench-coated snake",
+    "A hat and coat keep the detective identifiable across a street, an office and a title card.",
+    "The ten-second clip first reveals the coiled body on the pavement, then cuts to a desk close-up. A sunset silhouette and English title close the opening sequence.",
+    "The text node asks for a 1980s detective show starring a giant snake in a trench coat. The workflow passes the brief to FLUX video and saves an MP4.",
+    [
+      "Original node prompt"
+    ],
+    [
+      "Play the finished clip"
+    ]
+  ],
+  "motion-cloud-on-a-string": [
+    "A cloud on a string changes the courtyard light",
+    "The fixed, symmetrical hotel courtyard lets a floating cloud tell the story through colour.",
+    "A white cloud follows a small figure across the courtyard. Around three seconds it turns charcoal and the entire set dims. It returns to white near the end, making the lighting change easy to compare from one viewpoint.",
+    "The prompt specifies the tether, cloud height, changing states and the courtyard lighting. The published five-second clip comes from the text-to-video workflow.",
+    [
+      "Original node prompt"
+    ],
+    [
+      "Play the finished clip"
+    ]
+  ],
+  "motion-ink-on-traffic": [
+    "Putting flat ink characters into live-action traffic",
+    "An outlined workman and walking cones share a photographic street with moving motorcycles.",
+    "The orange cones keep their flat outlines as a truck and motorcycles pass. A giant hand hovers at the roofline. The view rises to an orange-capped face and returns to the street without losing the distinction between drawing and footage.",
+    "The prompt times the camera moves in seconds and separately directs cartoon outlines, occlusion and background traffic. The Magi 2 workflow produces a five-second clip.",
+    [
+      "Original node prompt"
+    ],
+    [
+      "Play the finished clip"
+    ]
+  ],
+  "sound-oak-latch": [
+    "Five seconds at a timber door",
+    "A single cue sheet orders the hinge, latch and room-tone tail.",
+    "Short bursts interrupt the opening. A second cluster of stronger transients starts around 2.5 seconds, then the final half-second falls quiet. The gaps give the sound a readable sequence.",
+    "The Pika sound-effects node calls for a close, dry five-second take with no music or voices.",
+    [
+      "Inspect the prompt and node settings"
+    ],
+    [
+      "Play the published recording"
+    ]
+  ],
+  "sound-highway-horns": [
+    "Horns above the highway bed",
+    "A short field-recording brief layers calls above a continuous bed of traffic.",
+    "The five-second stereo track opens with a steady bed. A louder cluster enters after about one second. The spectrogram separates sustained background energy from the pitched foreground.",
+    "The workflow names busy traffic and honking horns and sets the ElevenLabs effects node to five seconds.",
+    [
+      "Inspect the prompt and node settings"
+    ],
+    [
+      "Play the published recording"
+    ]
+  ],
+  "sound-afterhours": [
+    "Thirty seconds under the streetlights",
+    "A 72 BPM soul brief pairs Rhodes piano and brushed drums with four lines of lyrics.",
+    "The result is thirty seconds of 48 kHz stereo, with distinct left and right channels. Its changing intensity can be compared with the separate verse and chorus in the workflow.",
+    "The Pika music node takes the arrangement and lyrics separately, turns instrumental mode off and fixes seed 42.",
+    [
+      "Inspect the prompt and node settings"
+    ],
+    [
+      "Play the published recording"
+    ]
+  ],
+  "sound-greensleeves-europa": [
+    "Greensleeves on Europa",
+    "An ice-moon observatory brief gives the old tune to a theremin and an octave-higher recorder.",
+    "Compare the 59-second reference arrangement with the 73-second reimagining. Its two melody tracks contain 36 notes each. Harp, bass guitar and glockenspiel complete a five-track, 151-note score.",
+    "The project publishes the agent workflow, the individual creative brief, instrumentation and 82 BPM setting. It credits the public-domain source edition separately from the newly synthesized performances.",
+    [
+      "Arrangement brief and instrumentation",
+      "Agent composition workflow",
+      "Production and score credits"
+    ],
+    [
+      "Play the five-track arrangement",
+      "Compare the reference arrangement",
+      "Open the editable five-track score"
+    ]
+  ],
+  "game-dungeon-hearts": [
+    "Dungeon Hearts, cards in the dungeon",
+    "Explore a procedural grid while assigning attack, defence and healing to the cards in hand.",
+    "Starting the sample and pressing the direction keys moves the player tile by tile. The first floor shows five hit points, a partially revealed minimap and initial Slash, Shield and Heal cards.",
+    "The creator identifies this game as a finished toolkit showcase. The published workflow elicits a concept, settles the core loop and scaffolds a playable build. The game runs on a local static server.",
+    [
+      "Read the game creation workflow",
+      "Read the game design skill"
+    ],
+    [
+      "Inspect the implementation and run instructions",
+      "Open the pinned game entry point"
+    ]
+  ],
+  "game-neon-runner": [
+    "Neon Runner, timing the second jump",
+    "A scrolling course ties double jumps, slides and gems to a rising speed.",
+    "Pressing Space starts the run and jumping lifts the neon character off the track. A captured frame shows 30 points, 234 pixels per second and a green gem ahead.",
+    "The creator identifies this game as a finished toolkit showcase. The published workflow elicits a concept, settles the core loop and scaffolds a playable build. The game runs on a local static server.",
+    [
+      "Read the game creation workflow",
+      "Read the game design skill"
+    ],
+    [
+      "Inspect the implementation and run instructions",
+      "Open the pinned game entry point"
+    ]
   ]
 };
 const englishCategories = {
-  "图像设计":"Image & design", "文字出版":"Writing & publishing", "音乐声音":"Sound & music", "游戏模拟":"Games & simulation",
+  "图像设计":"Image & design", "文字出版":"Writing & publishing", "音乐声音":"Sound & music", "游戏设计与实现":"Game design & development",
   "科学数据":"Science & data", "三维空间":"3D & space", "工程制造":"Engineering", "动态影像":"Motion"
 };
 const englishAuthors = {qwen:"Qwen team"};

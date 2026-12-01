@@ -19,7 +19,20 @@ function initialLanguage() {
   catch { return "zh"; }
 }
 let language = initialLanguage();
-let selected = "";
+const categorySlugs = {
+  "游戏设计与实现":"games","工程制造":"engineering","图像设计":"image","动态影像":"motion",
+  "音乐声音":"audio","三维空间":"spatial","文字出版":"publishing","科学数据":"science"
+};
+const initialCategory=new URL(location.href).searchParams.get("category");
+let selected=Object.keys(categorySlugs).find(group=>categorySlugs[group]===initialCategory)||"";
+function chooseCategory(group){
+  selected=group;
+  const url=new URL(location.href);
+  if(group) url.searchParams.set("category",categorySlugs[group]);
+  else url.searchParams.delete("category");
+  history.replaceState(null,"",url);
+  renderGrid();
+}
 let visible = works.slice();
 let activeReader = null;
 let lastRandom = "";
@@ -103,12 +116,12 @@ function card(original) {
 function renderFilters() {
   const currentLicense = license.value;
   categories.replaceChildren();
-  for (const [group,n] of [["", works.length], ...groups]) {
+  for (const [group,n] of [["", works.length], ...Object.keys(categorySlugs).filter(group=>groups.has(group)).map(group=>[group,groups.get(group)])]) {
     const button = element("button", "", group ? categoryName(group) : ui().all);
     button.type = "button";
     button.dataset.group = group;
     button.append(element("span", "", String(n)));
-    button.addEventListener("click", () => { selected = group; renderGrid(); });
+    button.addEventListener("click", () => chooseCategory(group));
     categories.append(button);
   }
   license.replaceChildren(new Option(ui().allLicenses, ""));
@@ -129,6 +142,7 @@ function renderGrid() {
   });
   for (const tab of categories.children) tab.setAttribute("aria-pressed", String(tab.dataset.group === selected));
   grid.replaceChildren(...visible.map(card));
+  select("#catalog-title").replaceChildren(document.createTextNode(selected?categoryName(selected):ui().index),element("span","",String(selected?groups.get(selected):works.length)));
   select("#empty").hidden = visible.length > 0;
   select("#status").textContent = visible.length === works.length ? ui().stats(works.length, projectCount) : ui().matches(visible.length, works.length);
 }
@@ -139,13 +153,16 @@ function renderStatic() {
   document.title = t.title;
   select('meta[name="description"]').content = t.description;
   const labels = {
-    ".skip":t.skip, ".brand-cn":t.name, ".mainnav>a":t.index, ".mainnav [data-about]":t.notes, "#shuffle span":t.shuffle,
+    ".skip":t.skip, ".brand-cn":t.name, "#catalog-nav":t.index, "#game-nav":isEnglish()?"Games":"游戏", ".mainnav [data-about]":t.notes, "#shuffle span":t.shuffle,
     ".feature-text>p":t.heroDescription, ".feature-open":t.readCase, ".before":t.before, ".after":t.after,
     "#pool-entry":isEnglish()?"Browse the candidate pool":"打开候选池", "#empty h3":t.empty, "#empty p":t.emptyHelp, "#reset":t.reset,
     ".end>span":t.footer, ".end button":t.aboutButton
   };
   for (const [selector,value] of Object.entries(labels)) select(selector).textContent = value;
   select("#pool-entry").href="pool.html?lang="+language;
+  select("#catalog-nav").href="?lang="+language+"#catalog";
+  select("#game-nav").href="?lang="+language+"&category=games#catalog";
+  select("#game-nav").setAttribute("aria-label",categoryName("游戏设计与实现"));
   const landmarkLabels = {".bar .brand":t.home, ".mainnav":t.navigation, "#shuffle":t.shuffle, "#search":t.searchLabel,
     "#license":t.licenseLabel, "#categories":t.groupLabel, "#compare-range":t.range, ".close":t.close};
   for (const [selector,value] of Object.entries(landmarkLabels)) select(selector).setAttribute("aria-label",value);
@@ -171,7 +188,7 @@ function renderStatic() {
 search.addEventListener("input",renderGrid);
 license.addEventListener("change",renderGrid);
 select("#reset").addEventListener("click",()=>{
-  search.value = ""; license.value = ""; selected = ""; renderGrid(); search.focus();
+  search.value = ""; license.value = ""; chooseCategory(""); search.focus();
 });
 range.addEventListener("input",()=>{
   range.parentElement.style.setProperty("--reveal",range.value+"%");
