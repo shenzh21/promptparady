@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f6f0"><meta name="description" content="通过可验证的作品，寻找 GitHub 上开放授权的提示词与创作工作流。">
-<title>promptparady · 提示词乐园</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=20261201sources">
-<script defer src="catalog.js?v=20261201sources"></script><script defer src="languages.js?v=20261201sources"></script><script defer src="filter.js?v=20261201sources"></script>
+<title>promptparady · 提示词乐园</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=20261201index">
+<script defer src="catalog.js?v=20261201sources"></script><script defer src="languages.js?v=20261201index"></script><script defer src="filter.js?v=20261201index"></script>
 </head>
 <body>
 <a href="#catalog" class="skip">跳到作品索引</a>
@@ -14,12 +14,6 @@
 <nav class="mainnav" aria-label="主导航"><a id="catalog-nav" href="#catalog">作品索引</a><a id="game-nav" href="?category=games#catalog">游戏</a><button type="button" data-about>收录手记</button><button class="lang-switch" type="button" data-language lang="en">EN</button><button class="shuffle" type="button" id="shuffle"><i class="dice" aria-hidden="true">⚄</i> <span>随机发现</span></button></nav>
 </div></header>
 <main class="shell">
-<section class="game-shelf" id="games" aria-labelledby="games-heading">
-<h1 id="games-heading">游戏制作</h1>
-<div class="game-paths">
-<a class="game-path game-full" href="?category=full-games#catalog"><img src="assets/game-last-light-arcade.webp" alt="" fetchpriority="high"><div><span class="path-caption" lang="en">Knee Down</span><h2>完整游戏制作</h2><p></p></div></a>
-<a class="game-path game-assets" href="?category=game-assets#catalog"><img src="assets/game-brush-blade.webp" alt=""><div><span class="path-caption" lang="en">Brush &amp; Blade</span><h2>游戏素材与系统</h2><p></p></div></a>
-</div></section>
 <template id="valley-comparison"><div class="compare" id="compare">
 <img src="assets/valley.webp" width="1250" height="833" alt="成图中的山间日出、蜿蜒的河流和右侧树木" fetchpriority="high">
 <img src="assets/sketch.webp" width="1250" height="833" class="sketch" alt="编辑前的山脉、河流、树木轮廓">
@@ -28,7 +22,7 @@
 <input id="compare-range" type="range" min="0" max="100" value="31" aria-label="调整线稿所占比例">
 </div></template>
 <section id="catalog" aria-labelledby="catalog-title">
-<div class="section-head"><div><p class="kicker" lang="en">THE COLLECTION</p><h2 id="catalog-title">作品索引<span id="work-count"></span></h2></div>
+<div class="section-head"><h1 id="catalog-title">作品索引</h1>
 <div class="tools"><label class="search"><i aria-hidden="true"></i><input id="search" type="search" placeholder="搜索作品、模型、作者…" aria-label="搜索作品、模型、作者或仓库"></label><label class="selectwrap"><select id="license" aria-label="按提示词许可筛选"><option value="">全部许可</option></select></label></div></div>
 <div id="categories" role="group" aria-label="按类别筛选"></div>
 <div class="list-top"><span id="status" role="status"></span><a id="pool-entry" href="pool.html">打开候选池</a></div>

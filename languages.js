@@ -2190,7 +2190,7 @@ const englishCategories = {
 const englishAuthors = {qwen:"Qwen team"};
 const interfaceText = {
   zh:{
-    games:"游戏制作", fullGameIntro:"从制作原稿到能上手玩的游戏。", gameAssetIntro:"拆看角色动作、界面、关卡和玩法系统。",
+    games:"游戏作品",
     name:"提示词乐园", title:"promptparady · 提示词乐园", description:"通过可验证的作品，寻找 GitHub 上开放授权的提示词与创作工作流。",
     skip:"跳到作品索引", home:"提示词乐园首页", navigation:"主导航", index:"作品索引", notes:"收录手记", shuffle:"随机发现", pick:"编辑选片", hero:["线稿里的","山谷日出。"], heroDescription:"同一条河、同一棵树。从几笔轮廓到山间晨光，拖动分界线，看模型怎样保住画面的构图。", readCase:"翻开创作档案", before:"输入线稿", after:"生成作品",
     sketchAlt:"编辑前的山脉、河流、树木轮廓", valleyAlt:"成图中的山间日出、蜿蜒的河流和右侧树木",range:"调整线稿所占比例", rangeValue:"线稿", search:"搜索作品、模型、作者…",searchLabel:"搜索作品、模型、作者或仓库",licenseLabel:"按提示词许可筛选", allLicenses:"全部许可", customLicense:"工作流专用许可", groupLabel:"按类别筛选",all:"全部",rank:"按编辑推荐排列",
@@ -2213,7 +2213,7 @@ const interfaceText = {
     nojs:"请启用 JavaScript 查看分类作品档案。", dataLink:"读取完整目录数据"
   },
   en:{
-    games:"Game development", fullGameIntro:"From the original brief to a playable game.", gameAssetIntro:"Explore character animation, interfaces, levels and mechanics.",
+    games:"Games",
     name:"Prompt Paradise", title:"promptparady · Prompt Paradise", description:"Discover openly licensed prompts and creative workflows on GitHub through the finished work they produced.",
     skip:"Skip to the collection",home:"Prompt Paradise home",navigation:"Main navigation",index:"Collection",notes:"Field notes",shuffle:"Surprise me",pick:"Editor's pick",hero:["A valley,","at sunrise."],heroDescription:"One river, one tree. Drag the divider to see which lines survived the journey from a rough sketch to a sunlit valley.",readCase:"Explore the case",before:"Input sketch",after:"Final image",
     sketchAlt:"Input line drawing of the mountains, river and tree",valleyAlt:"Finished image of sunrise over a winding river with a tree on the right",range:"Adjust the share of the input sketch",rangeValue:"Input sketch",search:"Search works, models, authors…",searchLabel:"Search by work, model, author or repository",licenseLabel:"Filter by prompt license",allLicenses:"All licenses",customLicense:"Workflow-specific terms",groupLabel:"Filter by category",all:"All",rank:"In editorial order",

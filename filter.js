@@ -173,7 +173,6 @@ function renderStatic() {
   select('meta[name="description"]').content = t.description;
   const labels = {
     ".skip":t.skip, ".brand-cn":t.name, "#catalog-nav":t.index, "#game-nav":isEnglish()?"Games":"游戏", ".mainnav [data-about]":t.notes, "#shuffle span":t.shuffle,
-    "#games-heading":t.games, ".game-full p":t.fullGameIntro, ".game-assets p":t.gameAssetIntro,
     "#pool-entry":isEnglish()?"Browse the candidate pool":"打开候选池", "#empty h3":t.empty, "#empty p":t.emptyHelp, "#reset":t.reset,
     ".end>span":t.footer, ".end button":t.aboutButton
   };
@@ -182,11 +181,6 @@ function renderStatic() {
   select("#catalog-nav").href="?lang="+language+"#catalog";
   select("#game-nav").href="?lang="+language+"&category=games#catalog";
   select("#game-nav").setAttribute("aria-label",t.games);
-  for (const [index,link] of [...document.querySelectorAll(".game-path")].entries()) {
-    const group = gameGroups[index];
-    link.href = "?lang="+language+"&category="+categorySlugs[group]+"#catalog";
-    link.querySelector("h2").replaceChildren(document.createTextNode(categoryName(group)),element("span","path-count",String(groups.get(group))));
-  }
   const landmarkLabels = {".bar .brand":t.home, ".mainnav":t.navigation, "#shuffle":t.shuffle, "#search":t.searchLabel,
     "#license":t.licenseLabel, "#categories":t.groupLabel, ".close":t.close};
   for (const [selector,value] of Object.entries(landmarkLabels)) select(selector).setAttribute("aria-label",value);
@@ -197,7 +191,6 @@ function renderStatic() {
     toggle.setAttribute("aria-label",isEnglish() ? "切换到中文" : "Switch to English");
     toggle.title = toggle.getAttribute("aria-label");
   }
-  select("#catalog .kicker").textContent = isEnglish() ? "THE ARCHIVE" : "THE COLLECTION";
 }
 
 search.addEventListener("input",renderGrid);
