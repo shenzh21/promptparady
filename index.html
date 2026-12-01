@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0"><meta name="description" content="通过可验证的作品，寻找 GitHub 上开放授权的提示词与创作工作流。">
+<title>promptparady · 提示词乐园</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script><script defer src="languages.js"></script><script defer src="filter.js"></script>
+</head>
+<body>
+<a href="#catalog" class="skip">跳到作品索引</a>
+<header class="mast"><div class="shell bar">
+<a class="brand" href="#" aria-label="promptparady 提示词乐园首页"><i aria-hidden="true" class="logo-mark"></i><b>promptparady<span>.</span></b></a>
+<span class="brand-cn">提示词乐园</span>
+<nav class="mainnav" aria-label="主导航"><a href="#catalog">作品索引</a><button type="button" data-about>收录手记</button><button class="lang-switch" type="button" data-language lang="en">EN</button><button class="shuffle" type="button" id="shuffle"><i class="dice" aria-hidden="true">⚄</i> <span>随机发现</span></button></nav>
+</div></header>
+<main class="shell">
+<section class="feature" aria-labelledby="feature-title">
+<div class="feature-text"><div class="feature-label"><span class="line"></span> 编辑选片 <span lang="en">/ EDITOR’S PICK</span></div>
+<h1 id="feature-title">线稿里的<br><em>山谷日出。</em></h1>
+<p>同一条河、同一棵树。从几笔轮廓到山间晨光，拖动分界线，看模型怎样保住画面的构图。</p>
+<button type="button" class="feature-open" data-case="valley">翻开创作档案</button>
+<div class="feature-by"><span class="mini-book" aria-hidden="true"></span> OpenAI Cookbook <span>·</span> GPT Image 1.5</div></div>
+<div class="compare" id="compare">
+<img src="assets/valley.webp" width="1250" height="833" alt="成图中的山间日出、蜿蜒的河流和右侧树木" fetchpriority="high">
+<img src="assets/sketch.webp" width="1250" height="833" class="sketch" alt="编辑前的山脉、河流、树木轮廓">
+<span class="tag before">输入线稿</span><span class="tag after">生成作品</span>
+<span class="split" aria-hidden="true"><span>‹ ›</span></span>
+<input id="compare-range" type="range" min="0" max="100" value="31" aria-label="调整线稿所占比例">
+</div></section>
+<section id="catalog" aria-labelledby="catalog-title">
+<div class="section-head"><div><p class="kicker" lang="en">THE COLLECTION</p><h2 id="catalog-title">作品索引<span id="work-count"></span></h2></div>
+<div class="tools"><label class="search"><i aria-hidden="true"></i><input id="search" type="search" placeholder="搜索作品、模型、作者…" aria-label="搜索作品、模型、作者或仓库"></label><label class="selectwrap"><select id="license" aria-label="按提示词许可筛选"><option value="">全部许可</option></select></label></div></div>
+<div id="categories" role="group" aria-label="按类别筛选"></div>
+<div class="list-top"><span id="status" role="status"></span><a id="pool-entry" href="pool.html">打开候选池</a></div>
+<div id="grid"></div><div id="empty" hidden><h3>没有匹配的作品</h3><p>试试作者、仓库名，或换一个类别。</p><button type="button" id="reset">清除筛选</button></div>
+<noscript>请启用 JavaScript 查看分类作品档案。<a href="catalog.js">读取完整目录数据</a></noscript>
+</section>
+<footer class="end"><a class="brand" href="#"><i aria-hidden="true" class="logo-mark"></i><b>promptparady<span>.</span></b></a><span>开放提示词作品索引</span><button data-about type="button">选录方法与来源</button></footer>
+</main>
+<dialog id="reader"><div class="reader-head"><span id="reader-label">创作档案</span><button class="lang-switch" type="button" data-language lang="en">EN</button><form method="dialog"><button class="close" aria-label="关闭" autofocus>×</button></form></div><div id="reader-body"></div></dialog>
+</body></html>

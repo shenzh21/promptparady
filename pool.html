@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>候选池 · promptparady</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="pool.css">
+<script defer src="catalog.js"></script><script defer src="pool.js"></script>
+</head>
+<body>
+<header class="mast"><div class="shell bar"><a class="brand" id="home" href="index.html"><i aria-hidden="true" class="logo-mark"></i><b>promptparady<span>.</span></b></a><nav class="mainnav"><a id="catalog-back" href="index.html#catalog">作品索引</a><button class="lang-switch" id="language" type="button">EN</button></nav></div></header>
+<main class="shell pool">
+<h1 id="heading">候选池</h1><p id="summary" role="status">正在载入仓库快照…</p>
+<details class="method" id="fable"><summary id="fable-title">Fable List 游戏审阅</summary>
+<p id="fable-intro"></p><label for="fable-filter" id="fable-label">审阅结论</label> <select id="fable-filter"></select>
+<p class="subtle" id="fable-count" role="status"></p><ol id="fable-rows"></ol>
+<div class="pager"><button type="button" id="fable-prev"></button><span id="fable-page"></span><button type="button" id="fable-next"></button></div>
+<p class="pool-links"><a id="fable-source" href="https://fablelist.000ooo.ooo/zh/games/">原始目录</a><a id="fable-data" href="fable-review.json" download>下载审阅记录</a></p></details>
+<details class="method"><summary id="method-title">怎样排序</summary><p id="method-copy"></p><a id="download" href="candidate-pool.json" download>下载完整快照</a></details>
+<details class="method"><summary id="lists-title">参考的精选清单</summary><ul id="directories"></ul></details>
+<details class="method" id="pairs"><summary id="pairs-title">工作流与成品配对队列</summary>
+<p id="pairs-how"></p><label for="pair-q" id="pairs-label">按模型、工作流名或格式查找</label>
+<input type="search" id="pair-q"><div id="pair-count" role="status"></div><ol id="pair-rows"></ol>
+<div class="pager"><button type="button" id="pair-prev"></button><span id="pair-page"></span><button type="button" id="pair-next"></button></div>
+<a id="pair-download" href="workflow-pairs.json" download>下载作品级线索</a></details>
+<div class="pool-controls">
+<label><span id="ql">查找</span><input type="search" id="q"></label>
+<label><span id="gl">发现方向</span><select id="group"></select></label>
+<label><span id="el">证据线索</span><select id="signals"></select></label>
+<label><span id="rl">审阅状态</span><select id="review-filter"></select></label>
+</div>
+<p class="subtle" id="personal"></p>
+<div class="pool-count"><span id="matches" role="status"></span><button type="button" id="export">导出我的标记</button></div>
+<section id="rows" aria-label="候选仓库"></section>
+<div class="pager"><button type="button" id="prev">上一页</button><span id="page"></span><button type="button" id="next">下一页</button></div>
+<noscript>请启用 JavaScript 浏览候选池，或 <a href="candidate-pool.json">下载快照 / Download snapshot</a>。</noscript>
+</main></body></html>

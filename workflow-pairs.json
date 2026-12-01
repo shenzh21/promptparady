@@ -1,0 +1,2395 @@
+{
+  "repository": "Comfy-Org/workflow_templates",
+  "commit": "62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2",
+  "match_rule": "Exact filename stem shared by a workflow JSON under templates/ and media under output/. A discovery signal; individual contents, quality and licensing still require review.",
+  "pairs": [
+    {
+      "name": "Image_capybara_v0_1_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/Image_capybara_v0_1_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/Image_capybara_v0_1_image_edit.png"
+      ]
+    },
+    {
+      "name": "Image_capybara_v0_1_text_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/Image_capybara_v0_1_text_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/Image_capybara_v0_1_text_to_image.png"
+      ]
+    },
+    {
+      "name": "api_bfl_flux1_expand_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bfl_flux1_expand_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bfl_flux1_expand_image.png"
+      ]
+    },
+    {
+      "name": "api_bfl_flux2_max_sofa_swap",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bfl_flux2_max_sofa_swap.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bfl_flux2_max_sofa_swap.png"
+      ]
+    },
+    {
+      "name": "api_bfl_flux3_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bfl_flux3_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bfl_flux3_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_bfl_flux3_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bfl_flux3_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bfl_flux3_t2i.png"
+      ]
+    },
+    {
+      "name": "api_bfl_flux3_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bfl_flux3_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bfl_flux3_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_bfl_flux_1_kontext_pro_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bfl_flux_1_kontext_pro_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bfl_flux_1_kontext_pro_image.png"
+      ]
+    },
+    {
+      "name": "api_bfl_flux_pro_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bfl_flux_pro_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bfl_flux_pro_t2i.png"
+      ]
+    },
+    {
+      "name": "api_bria_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bria_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bria_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_bytedance_seedance2_5_flash_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bytedance_seedance2_5_flash_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bytedance_seedance2_5_flash_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_bytedance_seedance2_5_flash_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bytedance_seedance2_5_flash_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bytedance_seedance2_5_flash_r2v.mp4"
+      ]
+    },
+    {
+      "name": "api_bytedance_seedance2_5_flash_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bytedance_seedance2_5_flash_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bytedance_seedance2_5_flash_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_bytedance_seedream4",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bytedance_seedream4.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bytedance_seedream4.png"
+      ]
+    },
+    {
+      "name": "api_bytedance_seedream_5_0_flash_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bytedance_seedream_5_0_flash_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bytedance_seedream_5_0_flash_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_bytedance_seedream_5_0_flash_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bytedance_seedream_5_0_flash_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bytedance_seedream_5_0_flash_t2i.png"
+      ]
+    },
+    {
+      "name": "api_bytedance_seedream_5_0_lite_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bytedance_seedream_5_0_lite_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bytedance_seedream_5_0_lite_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_bytedance_seedream_5_0_lite_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bytedance_seedream_5_0_lite_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bytedance_seedream_5_0_lite_t2i.png"
+      ]
+    },
+    {
+      "name": "api_bytedance_seedream_5_5_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_bytedance_seedream_5_5_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_bytedance_seedream_5_5_t2i.png"
+      ]
+    },
+    {
+      "name": "api_creatify_aurora_2_avatar",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_creatify_aurora_2_avatar.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_creatify_aurora_2_avatar.mp4"
+      ]
+    },
+    {
+      "name": "api_elevenlabs_text_to_dialogue",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_elevenlabs_text_to_dialogue.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_elevenlabs_text_to_dialogue.mp3"
+      ]
+    },
+    {
+      "name": "api_elevenlabs_text_to_sound_effects",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_elevenlabs_text_to_sound_effects.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_elevenlabs_text_to_sound_effects.mp3"
+      ]
+    },
+    {
+      "name": "api_elevenlabs_text_to_speech",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_elevenlabs_text_to_speech.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_elevenlabs_text_to_speech.mp3"
+      ]
+    },
+    {
+      "name": "api_elevenlabs_voice_isolation",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_elevenlabs_voice_isolation.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_elevenlabs_voice_isolation.mp3"
+      ]
+    },
+    {
+      "name": "api_flux3_max_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_flux3_max_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_flux3_max_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_flux3_max_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_flux3_max_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_flux3_max_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_flux_erase_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_flux_erase_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_flux_erase_image.png"
+      ]
+    },
+    {
+      "name": "api_flux_video_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_flux_video_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_flux_video_edit.mp4"
+      ]
+    },
+    {
+      "name": "api_google_gemini_omni_flash_1_1_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_gemini_omni_flash_1_1_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_gemini_omni_flash_1_1_edit.mp4"
+      ]
+    },
+    {
+      "name": "api_google_gemini_omni_flash_1_1_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_gemini_omni_flash_1_1_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_gemini_omni_flash_1_1_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_google_gemini_omni_flash_1_1_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_gemini_omni_flash_1_1_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_gemini_omni_flash_1_1_r2v.mp4"
+      ]
+    },
+    {
+      "name": "api_google_gemini_omni_flash_1_1_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_gemini_omni_flash_1_1_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_gemini_omni_flash_1_1_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_google_gemini_omni_flash_1_2_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_gemini_omni_flash_1_2_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_gemini_omni_flash_1_2_edit.mp4"
+      ]
+    },
+    {
+      "name": "api_google_gemini_omni_flash_1_2_extend",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_gemini_omni_flash_1_2_extend.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_gemini_omni_flash_1_2_extend.mp4"
+      ]
+    },
+    {
+      "name": "api_google_gemini_omni_flash_1_2_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_gemini_omni_flash_1_2_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_gemini_omni_flash_1_2_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_google_gemini_omni_flash_1_2_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_gemini_omni_flash_1_2_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_gemini_omni_flash_1_2_r2v.mp4"
+      ]
+    },
+    {
+      "name": "api_google_gemini_omni_flash_1_2_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_gemini_omni_flash_1_2_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_gemini_omni_flash_1_2_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_google_gemini_omni_flash_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_gemini_omni_flash_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_gemini_omni_flash_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_google_gemini_omni_flash_video_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_gemini_omni_flash_video_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_gemini_omni_flash_video_edit.mp4"
+      ]
+    },
+    {
+      "name": "api_google_nano_banana2_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_nano_banana2_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_nano_banana2_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_google_nano_banana2_text_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_google_nano_banana2_text_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_google_nano_banana2_text_to_image.png"
+      ]
+    },
+    {
+      "name": "api_grok_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_grok_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_grok_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_grok_imagine_image_2_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_grok_imagine_image_2_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_grok_imagine_image_2_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_grok_imagine_image_2_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_grok_imagine_image_2_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_grok_imagine_image_2_t2i.png"
+      ]
+    },
+    {
+      "name": "api_grok_imagine_image_quality_image_generation",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_grok_imagine_image_quality_image_generation.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_grok_imagine_image_quality_image_generation.png"
+      ]
+    },
+    {
+      "name": "api_grok_imagine_video_1_5",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_grok_imagine_video_1_5.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_grok_imagine_video_1_5.mp4"
+      ]
+    },
+    {
+      "name": "api_grok_reference_to_video",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_grok_reference_to_video.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_grok_reference_to_video.mp4"
+      ]
+    },
+    {
+      "name": "api_grok_text_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_grok_text_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_grok_text_to_image.png"
+      ]
+    },
+    {
+      "name": "api_grok_video",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_grok_video.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_grok_video.mp4"
+      ]
+    },
+    {
+      "name": "api_grok_video_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_grok_video_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_grok_video_edit.mp4"
+      ]
+    },
+    {
+      "name": "api_grok_video_extend",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_grok_video_extend.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_grok_video_extend.mp4"
+      ]
+    },
+    {
+      "name": "api_happyhorse1_0_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_happyhorse1_0_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_happyhorse1_0_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_happyhorse1_0_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_happyhorse1_0_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_happyhorse1_0_r2v.mp4"
+      ]
+    },
+    {
+      "name": "api_happyhorse1_0_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_happyhorse1_0_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_happyhorse1_0_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_happyhorse1_0_video_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_happyhorse1_0_video_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_happyhorse1_0_video_edit.mp4"
+      ]
+    },
+    {
+      "name": "api_heygen_avatar_6_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_heygen_avatar_6_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_heygen_avatar_6_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_heygen_avatar_6_id2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_heygen_avatar_6_id2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_heygen_avatar_6_id2v.mp4"
+      ]
+    },
+    {
+      "name": "api_heygen_avatar_video",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_heygen_avatar_video.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_heygen_avatar_video.mp4"
+      ]
+    },
+    {
+      "name": "api_heygen_talking_photo",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_heygen_talking_photo.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_heygen_talking_photo.mp4"
+      ]
+    },
+    {
+      "name": "api_heygen_video_1_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_heygen_video_1_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_heygen_video_1_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_heygen_video_1_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_heygen_video_1_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_heygen_video_1_r2v.mp4"
+      ]
+    },
+    {
+      "name": "api_heygen_video_1_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_heygen_video_1_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_heygen_video_1_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_heygen_video_translate",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_heygen_video_translate.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_heygen_video_translate.mp4"
+      ]
+    },
+    {
+      "name": "api_higgsfield_genjutsu_motion_transfer",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_higgsfield_genjutsu_motion_transfer.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_higgsfield_genjutsu_motion_transfer.mp4"
+      ]
+    },
+    {
+      "name": "api_hunyuan3d_3_6_image_to_model",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_hunyuan3d_3_6_image_to_model.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_hunyuan3d_3_6_image_to_model.glb"
+      ]
+    },
+    {
+      "name": "api_hunyuan3d_3_6_multiview_to_model",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_hunyuan3d_3_6_multiview_to_model.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_hunyuan3d_3_6_multiview_to_model.glb"
+      ]
+    },
+    {
+      "name": "api_hunyuan3d_3_6_text_to_model",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_hunyuan3d_3_6_text_to_model.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_hunyuan3d_3_6_text_to_model.glb"
+      ]
+    },
+    {
+      "name": "api_ideogram_p_image_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ideogram_p_image_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ideogram_p_image_t2i.png"
+      ]
+    },
+    {
+      "name": "api_ideogram_v4_5_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ideogram_v4_5_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ideogram_v4_5_t2i.png"
+      ]
+    },
+    {
+      "name": "api_ideogram_v4_6_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ideogram_v4_6_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ideogram_v4_6_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_ideogram_v4_6_precise_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ideogram_v4_6_precise_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ideogram_v4_6_precise_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_ideogram_v4_6_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ideogram_v4_6_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ideogram_v4_6_t2i.png"
+      ]
+    },
+    {
+      "name": "api_ideogram_v4_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ideogram_v4_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ideogram_v4_t2i.png"
+      ]
+    },
+    {
+      "name": "api_kling4_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_kling4_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_kling4_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_kling4_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_kling4_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_kling4_r2v.mp4"
+      ]
+    },
+    {
+      "name": "api_kling4_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_kling4_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_kling4_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_kling4_video_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_kling4_video_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_kling4_video_edit.mp4"
+      ]
+    },
+    {
+      "name": "api_kling_o3_video_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_kling_o3_video_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_kling_o3_video_edit.mp4"
+      ]
+    },
+    {
+      "name": "api_kling_omni_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_kling_omni_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_kling_omni_image.png"
+      ]
+    },
+    {
+      "name": "api_kling_v3_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_kling_v3_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_kling_v3_t2i.png"
+      ]
+    },
+    {
+      "name": "api_kling_v3_video",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_kling_v3_video.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_kling_v3_video.mp4"
+      ]
+    },
+    {
+      "name": "api_krea2_style_reference",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_krea2_style_reference.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_krea2_style_reference.png"
+      ]
+    },
+    {
+      "name": "api_krea2_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_krea2_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_krea2_t2i.png"
+      ]
+    },
+    {
+      "name": "api_krea3_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_krea3_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_krea3_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_krea3_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_krea3_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_krea3_t2i.png"
+      ]
+    },
+    {
+      "name": "api_ltx2_5_flf2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ltx2_5_flf2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ltx2_5_flf2v.mp4"
+      ]
+    },
+    {
+      "name": "api_ltx2_5_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ltx2_5_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ltx2_5_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_ltx2_5_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ltx2_5_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ltx2_5_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_ltx_video_reframe",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ltx_video_reframe.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ltx_video_reframe.mp4"
+      ]
+    },
+    {
+      "name": "api_ltx_video_sdr2hdr",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ltx_video_sdr2hdr.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ltx_video_sdr2hdr.mp4"
+      ]
+    },
+    {
+      "name": "api_ltx_video_upscale",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_ltx_video_upscale.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_ltx_video_upscale.mp4"
+      ]
+    },
+    {
+      "name": "api_luma_photon_style_ref",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_luma_photon_style_ref.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_luma_photon_style_ref.png"
+      ]
+    },
+    {
+      "name": "api_luma_uni_1_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_luma_uni_1_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_luma_uni_1_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_magi2_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_magi2_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_magi2_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_magi2_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_magi2_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_magi2_r2v.mp4"
+      ]
+    },
+    {
+      "name": "api_magi2_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_magi2_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_magi2_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_magnific_image_relight",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_magnific_image_relight.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_magnific_image_relight.png"
+      ]
+    },
+    {
+      "name": "api_magnific_image_style_transfer",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_magnific_image_style_transfer.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_magnific_image_style_transfer.png"
+      ]
+    },
+    {
+      "name": "api_magnific_image_upscale_precise",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_magnific_image_upscale_precise.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_magnific_image_upscale_precise.png"
+      ]
+    },
+    {
+      "name": "api_magnific_skin_enhancer",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_magnific_skin_enhancer.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_magnific_skin_enhancer.png"
+      ]
+    },
+    {
+      "name": "api_meta_muse_image_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_meta_muse_image_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_meta_muse_image_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_minimax_h3_flf2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_minimax_h3_flf2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_minimax_h3_flf2v.mp4"
+      ]
+    },
+    {
+      "name": "api_minimax_h3_image_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_minimax_h3_image_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_minimax_h3_image_t2i.png"
+      ]
+    },
+    {
+      "name": "api_minimax_h3_max_flf2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_minimax_h3_max_flf2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_minimax_h3_max_flf2v.mp4"
+      ]
+    },
+    {
+      "name": "api_minimax_h3_max_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_minimax_h3_max_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_minimax_h3_max_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_minimax_h3_max_lipsync",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_minimax_h3_max_lipsync.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_minimax_h3_max_lipsync.mp4"
+      ]
+    },
+    {
+      "name": "api_minimax_h3_max_recast",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_minimax_h3_max_recast.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_minimax_h3_max_recast.mp4"
+      ]
+    },
+    {
+      "name": "api_minimax_h3_max_reframe",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_minimax_h3_max_reframe.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_minimax_h3_max_reframe.mp4"
+      ]
+    },
+    {
+      "name": "api_minimax_h3_max_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_minimax_h3_max_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_minimax_h3_max_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_minimax_h3_max_turbo_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_minimax_h3_max_turbo_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_minimax_h3_max_turbo_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_minimax_h3_max_turbo_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_minimax_h3_max_turbo_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_minimax_h3_max_turbo_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_minimax_h3_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_minimax_h3_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_minimax_h3_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_nano_banana_2_1_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_nano_banana_2_1_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_nano_banana_2_1_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_nano_banana_2_1_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_nano_banana_2_1_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_nano_banana_2_1_t2i.png"
+      ]
+    },
+    {
+      "name": "api_nano_banana_2_lite_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_nano_banana_2_lite_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_nano_banana_2_lite_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_nano_banana_2_lite_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_nano_banana_2_lite_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_nano_banana_2_lite_t2i.png"
+      ]
+    },
+    {
+      "name": "api_nano_banana_pro",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_nano_banana_pro.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_nano_banana_pro.png"
+      ]
+    },
+    {
+      "name": "api_openai_gpt_image_25_flare_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_openai_gpt_image_25_flare_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_openai_gpt_image_25_flare_t2i.png"
+      ]
+    },
+    {
+      "name": "api_openai_gpt_image_25_sunburst_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_openai_gpt_image_25_sunburst_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_openai_gpt_image_25_sunburst_t2i.png"
+      ]
+    },
+    {
+      "name": "api_openai_gpt_image_26_flare_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_openai_gpt_image_26_flare_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_openai_gpt_image_26_flare_t2i.png"
+      ]
+    },
+    {
+      "name": "api_openai_gpt_image_26_sunburst_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_openai_gpt_image_26_sunburst_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_openai_gpt_image_26_sunburst_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_openai_gpt_image_26_sunburst_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_openai_gpt_image_26_sunburst_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_openai_gpt_image_26_sunburst_t2i.png"
+      ]
+    },
+    {
+      "name": "api_openai_gpt_image_2_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_openai_gpt_image_2_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_openai_gpt_image_2_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_openai_gpt_image_2_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_openai_gpt_image_2_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_openai_gpt_image_2_t2i.png"
+      ]
+    },
+    {
+      "name": "api_openrouter_mai_image_26_flash",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_openrouter_mai_image_26_flash.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_openrouter_mai_image_26_flash.png"
+      ]
+    },
+    {
+      "name": "api_openrouter_mai_image_26_flash_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_openrouter_mai_image_26_flash_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_openrouter_mai_image_26_flash_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_openrouter_mai_image_26_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_openrouter_mai_image_26_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_openrouter_mai_image_26_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_patina_material_extract",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_patina_material_extract.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_patina_material_extract.png"
+      ]
+    },
+    {
+      "name": "api_patina_material_i2m",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_patina_material_i2m.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_patina_material_i2m.png"
+      ]
+    },
+    {
+      "name": "api_patina_material_t2m",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_patina_material_t2m.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_patina_material_t2m.png"
+      ]
+    },
+    {
+      "name": "api_patina_pbr_maps",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_patina_pbr_maps.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_patina_pbr_maps.png"
+      ]
+    },
+    {
+      "name": "api_pika_music",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_pika_music.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_pika_music.mp3"
+      ]
+    },
+    {
+      "name": "api_pika_sfx",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_pika_sfx.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_pika_sfx.mp3"
+      ]
+    },
+    {
+      "name": "api_pixverse6_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_pixverse6_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_pixverse6_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_pixverse6_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_pixverse6_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_pixverse6_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_pixverse_v6_max_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_pixverse_v6_max_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_pixverse_v6_max_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_pruna_p_video_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_pruna_p_video_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_pruna_p_video_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_pruna_p_video_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_pruna_p_video_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_pruna_p_video_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_pruna_p_video_upscale",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_pruna_p_video_upscale.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_pruna_p_video_upscale.mp4"
+      ]
+    },
+    {
+      "name": "api_qwen3_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_qwen3_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_qwen3_image_edit.png"
+      ]
+    },
+    {
+      "name": "api_qwen3_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_qwen3_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_qwen3_t2i.png"
+      ]
+    },
+    {
+      "name": "api_recraft_style_reference",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_recraft_style_reference.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_recraft_style_reference.png"
+      ]
+    },
+    {
+      "name": "api_recraft_v4_1_flash_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_recraft_v4_1_flash_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_recraft_v4_1_flash_t2i.png"
+      ]
+    },
+    {
+      "name": "api_recraft_v4_1_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_recraft_v4_1_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_recraft_v4_1_t2i.png"
+      ]
+    },
+    {
+      "name": "api_recraft_v4_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_recraft_v4_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_recraft_v4_t2i.png"
+      ]
+    },
+    {
+      "name": "api_seedance2_0_flf2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_0_flf2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_0_flf2v.mp4"
+      ]
+    },
+    {
+      "name": "api_seedance2_0_flf2v_real_human",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_0_flf2v_real_human.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_0_flf2v_real_human.mp4"
+      ]
+    },
+    {
+      "name": "api_seedance2_0_mini_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_0_mini_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_0_mini_r2v.mp4"
+      ]
+    },
+    {
+      "name": "api_seedance2_0_mini_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_0_mini_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_0_mini_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_seedance2_0_r2v_4k",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_0_r2v_4k.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_0_r2v_4k.mp4"
+      ]
+    },
+    {
+      "name": "api_seedance2_0_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_0_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_0_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_seedance2_5_draft_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_5_draft_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_5_draft_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_seedance2_5_draft_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_5_draft_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_5_draft_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_seedance2_5_i2v_1080p",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_5_i2v_1080p.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_5_i2v_1080p.mp4"
+      ]
+    },
+    {
+      "name": "api_seedance2_5_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_5_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_5_r2v.mp4"
+      ]
+    },
+    {
+      "name": "api_seedance2_5_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_5_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_5_t2v.mp4"
+      ]
+    },
+    {
+      "name": "api_seedance2_5_t2v_1080p",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_seedance2_5_t2v_1080p.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_seedance2_5_t2v_1080p.mp4"
+      ]
+    },
+    {
+      "name": "api_sync_so_lip_sync_video",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_sync_so_lip_sync_video.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_sync_so_lip_sync_video.mp4"
+      ]
+    },
+    {
+      "name": "api_sync_so_talking_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_sync_so_talking_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_sync_so_talking_image.mp4"
+      ]
+    },
+    {
+      "name": "api_tencent_hy_image_3_5_preview_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_tencent_hy_image_3_5_preview_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_tencent_hy_image_3_5_preview_t2i.png"
+      ]
+    },
+    {
+      "name": "api_topaz_image_enhance_wonder3_5",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_topaz_image_enhance_wonder3_5.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_topaz_image_enhance_wonder3_5.png"
+      ]
+    },
+    {
+      "name": "api_tripo3_5_image_to_model",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_tripo3_5_image_to_model.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_tripo3_5_image_to_model.glb"
+      ]
+    },
+    {
+      "name": "api_tripo3_5_multiview_to_model",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_tripo3_5_multiview_to_model.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_tripo3_5_multiview_to_model.glb"
+      ]
+    },
+    {
+      "name": "api_tripo3_5_text_to_model",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_tripo3_5_text_to_model.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_tripo3_5_text_to_model.glb"
+      ]
+    },
+    {
+      "name": "api_vidu_q4_preview_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_vidu_q4_preview_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_vidu_q4_preview_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_vidu_q4_preview_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_vidu_q4_preview_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_vidu_q4_preview_r2v.mp4"
+      ]
+    },
+    {
+      "name": "api_wan2_7_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_wan2_7_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_wan2_7_i2v.mp4"
+      ]
+    },
+    {
+      "name": "api_wan2_7_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_wan2_7_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_wan2_7_r2v.mp4"
+      ]
+    },
+    {
+      "name": "api_wan2_7_video_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/api_wan2_7_video_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/api_wan2_7_video_edit.mp4"
+      ]
+    },
+    {
+      "name": "audio_ace_step_1_5_split_llm",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/audio_ace_step_1_5_split_llm.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/audio_ace_step_1_5_split_llm.mp3"
+      ]
+    },
+    {
+      "name": "flux1_dev_uso_reference_image_gen",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/flux1_dev_uso_reference_image_gen.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/flux1_dev_uso_reference_image_gen.png"
+      ]
+    },
+    {
+      "name": "flux1_krea_dev",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/flux1_krea_dev.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/flux1_krea_dev.png"
+      ]
+    },
+    {
+      "name": "flux_dev_checkpoint_example",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/flux_dev_checkpoint_example.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/flux_dev_checkpoint_example.png"
+      ]
+    },
+    {
+      "name": "flux_dev_full_text_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/flux_dev_full_text_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/flux_dev_full_text_to_image.png"
+      ]
+    },
+    {
+      "name": "flux_fill_inpaint_example",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/flux_fill_inpaint_example.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/flux_fill_inpaint_example.png"
+      ]
+    },
+    {
+      "name": "flux_kontext_dev_basic",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/flux_kontext_dev_basic.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/flux_kontext_dev_basic.png"
+      ]
+    },
+    {
+      "name": "flux_schnell_full_text_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/flux_schnell_full_text_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/flux_schnell_full_text_to_image.png"
+      ]
+    },
+    {
+      "name": "hidream_e1_full",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/hidream_e1_full.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/hidream_e1_full.png"
+      ]
+    },
+    {
+      "name": "hidream_i1_dev",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/hidream_i1_dev.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/hidream_i1_dev.png"
+      ]
+    },
+    {
+      "name": "hidream_i1_fast",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/hidream_i1_fast.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/hidream_i1_fast.png"
+      ]
+    },
+    {
+      "name": "hidream_i1_full",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/hidream_i1_full.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/hidream_i1_full.png"
+      ]
+    },
+    {
+      "name": "image-qwen_image_edit_2511_lora_inflation",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image-qwen_image_edit_2511_lora_inflation.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image-qwen_image_edit_2511_lora_inflation.png"
+      ]
+    },
+    {
+      "name": "image_anima_base_v1",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_anima_base_v1.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_anima_base_v1.png"
+      ]
+    },
+    {
+      "name": "image_anima_lllite_any_control_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_anima_lllite_any_control_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_anima_lllite_any_control_to_image.png"
+      ]
+    },
+    {
+      "name": "image_anima_lllite_depth_control_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_anima_lllite_depth_control_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_anima_lllite_depth_control_to_image.png"
+      ]
+    },
+    {
+      "name": "image_anima_lllite_image_inpainting",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_anima_lllite_image_inpainting.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_anima_lllite_image_inpainting.png"
+      ]
+    },
+    {
+      "name": "image_anima_preview",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_anima_preview.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_anima_preview.png"
+      ]
+    },
+    {
+      "name": "image_boogu_image_0_1_edit_int8",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_boogu_image_0_1_edit_int8.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_boogu_image_0_1_edit_int8.png"
+      ]
+    },
+    {
+      "name": "image_chroma1_radiance_text_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_chroma1_radiance_text_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_chroma1_radiance_text_to_image.png"
+      ]
+    },
+    {
+      "name": "image_chroma_text_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_chroma_text_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_chroma_text_to_image.png"
+      ]
+    },
+    {
+      "name": "image_chrono_edit_14B",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_chrono_edit_14B.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_chrono_edit_14B.png"
+      ]
+    },
+    {
+      "name": "image_ernie_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_ernie_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_ernie_image.png"
+      ]
+    },
+    {
+      "name": "image_ernie_image_turbo",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_ernie_image_turbo.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_ernie_image_turbo.png"
+      ]
+    },
+    {
+      "name": "image_fibo2_edit_dev_pe",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_fibo2_edit_dev_pe.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_fibo2_edit_dev_pe.png"
+      ]
+    },
+    {
+      "name": "image_fibo2_edit_turbo_pe",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_fibo2_edit_turbo_pe.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_fibo2_edit_turbo_pe.png"
+      ]
+    },
+    {
+      "name": "image_firered_image_edit1_1",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_firered_image_edit1_1.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_firered_image_edit1_1.png"
+      ]
+    },
+    {
+      "name": "image_flux.1_fill_dev_OneReward",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_flux.1_fill_dev_OneReward.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_flux.1_fill_dev_OneReward.png"
+      ]
+    },
+    {
+      "name": "image_flux2",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_flux2.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_flux2.png"
+      ]
+    },
+    {
+      "name": "image_flux2_fp8",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_flux2_fp8.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_flux2_fp8.png"
+      ]
+    },
+    {
+      "name": "image_flux2_klein_9b_kv_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_flux2_klein_9b_kv_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_flux2_klein_9b_kv_image_edit.png"
+      ]
+    },
+    {
+      "name": "image_flux2_klein_image_edit_4b_distilled",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_flux2_klein_image_edit_4b_distilled.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_flux2_klein_image_edit_4b_distilled.png"
+      ]
+    },
+    {
+      "name": "image_flux2_klein_image_edit_9b_distilled",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_flux2_klein_image_edit_9b_distilled.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_flux2_klein_image_edit_9b_distilled.png"
+      ]
+    },
+    {
+      "name": "image_flux2_klein_text_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_flux2_klein_text_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_flux2_klein_text_to_image.png"
+      ]
+    },
+    {
+      "name": "image_flux2_text_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_flux2_text_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_flux2_text_to_image.png"
+      ]
+    },
+    {
+      "name": "image_flux2_text_to_image_9b",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_flux2_text_to_image_9b.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_flux2_text_to_image_9b.png"
+      ]
+    },
+    {
+      "name": "image_flux3_klein_distilled_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_flux3_klein_distilled_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_flux3_klein_distilled_t2i.png"
+      ]
+    },
+    {
+      "name": "image_flux3_klein_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_flux3_klein_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_flux3_klein_image_edit.png"
+      ]
+    },
+    {
+      "name": "image_hidream_o1",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_hidream_o1.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_hidream_o1.png"
+      ]
+    },
+    {
+      "name": "image_hidream_o1_dev",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_hidream_o1_dev.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_hidream_o1_dev.png"
+      ]
+    },
+    {
+      "name": "image_ideogram4_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_ideogram4_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_ideogram4_t2i.png"
+      ]
+    },
+    {
+      "name": "image_ideogram4_t2i_int8",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_ideogram4_t2i_int8.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_ideogram4_t2i_int8.png"
+      ]
+    },
+    {
+      "name": "image_krea2_turbo_int8_image_style_reference",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_krea2_turbo_int8_image_style_reference.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_krea2_turbo_int8_image_style_reference.png"
+      ]
+    },
+    {
+      "name": "image_krea2_turbo_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_krea2_turbo_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_krea2_turbo_t2i.png"
+      ]
+    },
+    {
+      "name": "image_krea2_turbo_t2i_int8",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_krea2_turbo_t2i_int8.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_krea2_turbo_t2i_int8.png"
+      ]
+    },
+    {
+      "name": "image_lens_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_lens_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_lens_t2i.png"
+      ]
+    },
+    {
+      "name": "image_lens_turbo_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_lens_turbo_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_lens_turbo_t2i.png"
+      ]
+    },
+    {
+      "name": "image_longcat_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_longcat_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_longcat_image_edit.png"
+      ]
+    },
+    {
+      "name": "image_longcat_text_to_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_longcat_text_to_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_longcat_text_to_image.png"
+      ]
+    },
+    {
+      "name": "image_lotus_depth_v1_1",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_lotus_depth_v1_1.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_lotus_depth_v1_1.png"
+      ]
+    },
+    {
+      "name": "image_marigold_v2_albedo_estimation",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_marigold_v2_albedo_estimation.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_marigold_v2_albedo_estimation.png"
+      ]
+    },
+    {
+      "name": "image_marigold_v2_depth_estimation",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_marigold_v2_depth_estimation.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_marigold_v2_depth_estimation.png"
+      ]
+    },
+    {
+      "name": "image_marigold_v2_surface_normal_estimation",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_marigold_v2_surface_normal_estimation.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_marigold_v2_surface_normal_estimation.png"
+      ]
+    },
+    {
+      "name": "image_ming_image_01_design_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_ming_image_01_design_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_ming_image_01_design_image_edit.png"
+      ]
+    },
+    {
+      "name": "image_ming_image_01_design_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_ming_image_01_design_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_ming_image_01_design_t2i.png"
+      ]
+    },
+    {
+      "name": "image_minimax_h3_image_character_swap",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_minimax_h3_image_character_swap.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_minimax_h3_image_character_swap.png"
+      ]
+    },
+    {
+      "name": "image_minimax_h3_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_minimax_h3_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_minimax_h3_image_edit.png"
+      ]
+    },
+    {
+      "name": "image_minimax_h3_image_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_minimax_h3_image_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_minimax_h3_image_t2i.png"
+      ]
+    },
+    {
+      "name": "image_minimax_h3_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_minimax_h3_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_minimax_h3_t2i.png"
+      ]
+    },
+    {
+      "name": "image_moss_image_t2i_bboxes",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_moss_image_t2i_bboxes.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_moss_image_t2i_bboxes.png"
+      ]
+    },
+    {
+      "name": "image_netayume_lumina_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_netayume_lumina_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_netayume_lumina_t2i.png"
+      ]
+    },
+    {
+      "name": "image_newbieimage_exp0_1-t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_newbieimage_exp0_1-t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_newbieimage_exp0_1-t2i.png"
+      ]
+    },
+    {
+      "name": "image_omnigen2_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_omnigen2_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_omnigen2_image_edit.png"
+      ]
+    },
+    {
+      "name": "image_omnigen2_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_omnigen2_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_omnigen2_t2i.png"
+      ]
+    },
+    {
+      "name": "image_p_h3_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_p_h3_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_p_h3_image_edit.png"
+      ]
+    },
+    {
+      "name": "image_p_h3_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_p_h3_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_p_h3_t2i.png"
+      ]
+    },
+    {
+      "name": "image_pixeldit_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_pixeldit_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_pixeldit_t2i.png"
+      ]
+    },
+    {
+      "name": "image_qwen_Image_2512",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_Image_2512.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_Image_2512.png"
+      ]
+    },
+    {
+      "name": "image_qwen_Image_2512_controlnet",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_Image_2512_controlnet.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_Image_2512_controlnet.png"
+      ]
+    },
+    {
+      "name": "image_qwen_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_image.png"
+      ]
+    },
+    {
+      "name": "image_qwen_image_2512_with_2steps_lora",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_image_2512_with_2steps_lora.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_image_2512_with_2steps_lora.png"
+      ]
+    },
+    {
+      "name": "image_qwen_image_2_1_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_image_2_1_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_image_2_1_image_edit.png"
+      ]
+    },
+    {
+      "name": "image_qwen_image_2_1_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_image_2_1_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_image_2_1_t2i.png"
+      ]
+    },
+    {
+      "name": "image_qwen_image_2_1_turbo_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_image_2_1_turbo_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_image_2_1_turbo_image_edit.png"
+      ]
+    },
+    {
+      "name": "image_qwen_image_2_1_turbo_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_image_2_1_turbo_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_image_2_1_turbo_t2i.png"
+      ]
+    },
+    {
+      "name": "image_qwen_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_image_edit.jpg"
+      ]
+    },
+    {
+      "name": "image_qwen_image_edit_2509",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_image_edit_2509.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_image_edit_2509.png"
+      ]
+    },
+    {
+      "name": "image_qwen_image_edit_2511",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_image_edit_2511.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_image_edit_2511.png"
+      ]
+    },
+    {
+      "name": "image_qwen_image_edit_2511_int8",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_image_edit_2511_int8.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_image_edit_2511_int8.png"
+      ]
+    },
+    {
+      "name": "image_qwen_image_union_control_lora",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_qwen_image_union_control_lora.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_qwen_image_union_control_lora.png"
+      ]
+    },
+    {
+      "name": "image_sdxl_simple",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_sdxl_simple.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_sdxl_simple.png"
+      ]
+    },
+    {
+      "name": "image_sensenova_u16_image_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_sensenova_u16_image_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_sensenova_u16_image_edit.png"
+      ]
+    },
+    {
+      "name": "image_sensenova_u16_t2i",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_sensenova_u16_t2i.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_sensenova_u16_t2i.png"
+      ]
+    },
+    {
+      "name": "image_z_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_z_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_z_image.png"
+      ]
+    },
+    {
+      "name": "image_z_image_int8",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_z_image_int8.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_z_image_int8.png"
+      ]
+    },
+    {
+      "name": "image_z_image_turbo",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_z_image_turbo.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_z_image_turbo.png"
+      ]
+    },
+    {
+      "name": "image_z_image_turbo_int8",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/image_z_image_turbo_int8.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/image_z_image_turbo_int8.png"
+      ]
+    },
+    {
+      "name": "template-Animation_Trajectory_Control_Wan_ATI",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template-Animation_Trajectory_Control_Wan_ATI.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template-Animation_Trajectory_Control_Wan_ATI.mp4"
+      ]
+    },
+    {
+      "name": "template-recraft_create_style",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template-recraft_create_style.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template-recraft_create_style.png"
+      ]
+    },
+    {
+      "name": "template_eric_exploded_view",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template_eric_exploded_view.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template_eric_exploded_view.mp4"
+      ]
+    },
+    {
+      "name": "template_image_speech_to_video",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template_image_speech_to_video.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template_image_speech_to_video.mp4"
+      ]
+    },
+    {
+      "name": "template_ltx2_3_ic_lora_ingredients",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template_ltx2_3_ic_lora_ingredients.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template_ltx2_3_ic_lora_ingredients.mp4"
+      ]
+    },
+    {
+      "name": "template_ltx2_3_style_transition",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template_ltx2_3_style_transition.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template_ltx2_3_style_transition.mp4"
+      ]
+    },
+    {
+      "name": "template_product_placement",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template_product_placement.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template_product_placement.mp4"
+      ]
+    },
+    {
+      "name": "template_qwen_image_edit_2511_systms_action",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template_qwen_image_edit_2511_systms_action.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template_qwen_image_edit_2511_systms_action.png"
+      ]
+    },
+    {
+      "name": "template_qwen_image_illustration_lora",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template_qwen_image_illustration_lora.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template_qwen_image_illustration_lora.png"
+      ]
+    },
+    {
+      "name": "template_rob_realistic_2k_images_quick_variations",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template_rob_realistic_2k_images_quick_variations.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template_rob_realistic_2k_images_quick_variations.png"
+      ]
+    },
+    {
+      "name": "template_rob_split_stack_qwen_multi_wan22",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template_rob_split_stack_qwen_multi_wan22.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template_rob_split_stack_qwen_multi_wan22.mp4"
+      ]
+    },
+    {
+      "name": "template_sirolim_seamless_loop",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template_sirolim_seamless_loop.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template_sirolim_seamless_loop.mp4"
+      ]
+    },
+    {
+      "name": "template_sugar_coated_gummy_style_qwen",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/template_sugar_coated_gummy_style_qwen.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/template_sugar_coated_gummy_style_qwen.png"
+      ]
+    },
+    {
+      "name": "templates-assemble_dieline",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates-assemble_dieline.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates-assemble_dieline.png"
+      ]
+    },
+    {
+      "name": "templates-color_illustration",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates-color_illustration.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates-color_illustration.png"
+      ]
+    },
+    {
+      "name": "templates-image_to_real",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates-image_to_real.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates-image_to_real.png"
+      ]
+    },
+    {
+      "name": "templates-product_scene_relight",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates-product_scene_relight.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates-product_scene_relight.png"
+      ]
+    },
+    {
+      "name": "templates-qwen_image_edit-crop_and_stitch-fusion",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates-qwen_image_edit-crop_and_stitch-fusion.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates-qwen_image_edit-crop_and_stitch-fusion.png"
+      ]
+    },
+    {
+      "name": "templates-wan2_1_infinitetalk_music",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates-wan2_1_infinitetalk_music.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates-wan2_1_infinitetalk_music.mp4"
+      ]
+    },
+    {
+      "name": "templates_doc_workbox_klein_9b_image_extend",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_doc_workbox_klein_9b_image_extend.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_doc_workbox_klein_9b_image_extend.png"
+      ]
+    },
+    {
+      "name": "templates_doc_workbox_poster_recreator",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_doc_workbox_poster_recreator.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_doc_workbox_poster_recreator.png"
+      ]
+    },
+    {
+      "name": "templates_graphic_design_recomposer",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_graphic_design_recomposer.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_graphic_design_recomposer.png"
+      ]
+    },
+    {
+      "name": "templates_mjm_airt_machIne",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_mjm_airt_machIne.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_mjm_airt_machIne.mp4"
+      ]
+    },
+    {
+      "name": "templates_mjm_looped_restyler",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_mjm_looped_restyler.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_mjm_looped_restyler.mp4"
+      ]
+    },
+    {
+      "name": "templates_purz_crossfade",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_purz_crossfade.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_purz_crossfade.mp4"
+      ]
+    },
+    {
+      "name": "templates_purz_image_glitch",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_purz_image_glitch.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_purz_image_glitch.png"
+      ]
+    },
+    {
+      "name": "templates_purz_pixel_sort_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_purz_pixel_sort_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_purz_pixel_sort_image.png"
+      ]
+    },
+    {
+      "name": "templates_purz_wan22_animate_auto_full_scene",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_purz_wan22_animate_auto_full_scene.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_purz_wan22_animate_auto_full_scene.mp4",
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_purz_wan22_animate_auto_full_scene.png"
+      ]
+    },
+    {
+      "name": "templates_rob_kling3_0_multishot_llm_product",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_rob_kling3_0_multishot_llm_product.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_rob_kling3_0_multishot_llm_product.mp4"
+      ]
+    },
+    {
+      "name": "templates_rob_wan_ati_motion_control",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_rob_wan_ati_motion_control.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_rob_wan_ati_motion_control.mp4"
+      ]
+    },
+    {
+      "name": "templates_shane_change_any_objects",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_shane_change_any_objects.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_shane_change_any_objects.mp4"
+      ]
+    },
+    {
+      "name": "templates_shane_single_image_to_3d_model",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_shane_single_image_to_3d_model.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_shane_single_image_to_3d_model.glb"
+      ]
+    },
+    {
+      "name": "templates_shane_video_restyle",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/templates_shane_video_restyle.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/templates_shane_video_restyle.mp4"
+      ]
+    },
+    {
+      "name": "utility-depthAnything-v2-relative-video",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility-depthAnything-v2-relative-video.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility-depthAnything-v2-relative-video.mp4"
+      ]
+    },
+    {
+      "name": "utility_bria_remove_image_background",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_bria_remove_image_background.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_bria_remove_image_background.png"
+      ]
+    },
+    {
+      "name": "utility_image_stitch",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_image_stitch.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_image_stitch.png"
+      ]
+    },
+    {
+      "name": "utility_image_upscale_supir",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_image_upscale_supir.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_image_upscale_supir.png"
+      ]
+    },
+    {
+      "name": "utility_interpolation_image_upscale",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_interpolation_image_upscale.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_interpolation_image_upscale.png"
+      ]
+    },
+    {
+      "name": "utility_nanobanana_pro_ai_image_fix",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_nanobanana_pro_ai_image_fix.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_nanobanana_pro_ai_image_fix.png"
+      ]
+    },
+    {
+      "name": "utility_nanobanana_pro_illustration_upscale",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_nanobanana_pro_illustration_upscale.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_nanobanana_pro_illustration_upscale.png"
+      ]
+    },
+    {
+      "name": "utility_recraft_creative_image_upscale",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_recraft_creative_image_upscale.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_recraft_creative_image_upscale.png"
+      ]
+    },
+    {
+      "name": "utility_recraft_crisp_image_upscale",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_recraft_crisp_image_upscale.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_recraft_crisp_image_upscale.png"
+      ]
+    },
+    {
+      "name": "utility_relayvsr_video_x2_upscale",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_relayvsr_video_x2_upscale.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_relayvsr_video_x2_upscale.mp4"
+      ]
+    },
+    {
+      "name": "utility_relayvsr_video_x4_upscale",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_relayvsr_video_x4_upscale.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_relayvsr_video_x4_upscale.mp4"
+      ]
+    },
+    {
+      "name": "utility_rmbg3_remove_background",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_rmbg3_remove_background.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_rmbg3_remove_background.png"
+      ]
+    },
+    {
+      "name": "utility_sdpose_ood_image_to_pose",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_sdpose_ood_image_to_pose.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_sdpose_ood_image_to_pose.png"
+      ]
+    },
+    {
+      "name": "utility_sdpose_ood_video_to_pose_map",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_sdpose_ood_video_to_pose_map.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_sdpose_ood_video_to_pose_map.mp4"
+      ]
+    },
+    {
+      "name": "utility_seedvr2_3b_int8_upscale_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_seedvr2_3b_int8_upscale_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_seedvr2_3b_int8_upscale_image.png"
+      ]
+    },
+    {
+      "name": "utility_seedvr2_3b_int8_upscale_video",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_seedvr2_3b_int8_upscale_video.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_seedvr2_3b_int8_upscale_video.mp4"
+      ]
+    },
+    {
+      "name": "utility_seedvr2_7b_int8_upscale_image",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_seedvr2_7b_int8_upscale_image.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_seedvr2_7b_int8_upscale_image.png"
+      ]
+    },
+    {
+      "name": "utility_seedvr2_image_upscale",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_seedvr2_image_upscale.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_seedvr2_image_upscale.png"
+      ]
+    },
+    {
+      "name": "utility_seedvr2_video_upscale",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_seedvr2_video_upscale.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_seedvr2_video_upscale.mp4"
+      ]
+    },
+    {
+      "name": "utility_video_segment_sam3",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_video_segment_sam3.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_video_segment_sam3.mp4"
+      ]
+    },
+    {
+      "name": "utility_void_video_inpainting",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/utility_void_video_inpainting.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/utility_void_video_inpainting.mp4"
+      ]
+    },
+    {
+      "name": "video_capybara_v0_1_image_to_video",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_capybara_v0_1_image_to_video.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_capybara_v0_1_image_to_video.mp4"
+      ]
+    },
+    {
+      "name": "video_capybara_v0_1_video_edit",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_capybara_v0_1_video_edit.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_capybara_v0_1_video_edit.mp4"
+      ]
+    },
+    {
+      "name": "video_fasth3_ominiref_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_fasth3_ominiref_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_fasth3_ominiref_r2v.mp4"
+      ]
+    },
+    {
+      "name": "video_fastvideo_fasth3_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_fastvideo_fasth3_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_fastvideo_fasth3_i2v.mp4"
+      ]
+    },
+    {
+      "name": "video_fastvideo_fasth3_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_fastvideo_fasth3_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_fastvideo_fasth3_t2v.mp4"
+      ]
+    },
+    {
+      "name": "video_hunyuan_video_1.5_720p_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_hunyuan_video_1.5_720p_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_hunyuan_video_1.5_720p_t2v.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_3_flf2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_3_flf2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_3_flf2v.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_3_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_3_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_3_i2v.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_3_ia2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_3_ia2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_3_ia2v.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_3_id_lora",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_3_id_lora.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_3_id_lora.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_3_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_3_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_3_t2v.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_5_dfr_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_5_dfr_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_5_dfr_i2v.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_5_flf2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_5_flf2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_5_flf2v.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_5_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_5_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_5_i2v.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_5_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_5_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_5_t2v.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_i2v.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_i2v_lora",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_i2v_lora.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_i2v_lora.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx2_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx2_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx2_t2v.mp4"
+      ]
+    },
+    {
+      "name": "video_ltx_2_audio_to_video",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_ltx_2_audio_to_video.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_ltx_2_audio_to_video.mp4"
+      ]
+    },
+    {
+      "name": "video_minimax_h3_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_minimax_h3_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_minimax_h3_i2v.mp4"
+      ]
+    },
+    {
+      "name": "video_minimax_h3_r2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_minimax_h3_r2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_minimax_h3_r2v.mp4"
+      ]
+    },
+    {
+      "name": "video_minimax_h3_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_minimax_h3_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_minimax_h3_t2v.mp4"
+      ]
+    },
+    {
+      "name": "video_pika_h3_flex_fl2va",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_pika_h3_flex_fl2va.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_pika_h3_flex_fl2va.mp4"
+      ]
+    },
+    {
+      "name": "video_pika_h3_flex_ref2va",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_pika_h3_flex_ref2va.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_pika_h3_flex_ref2va.mp4"
+      ]
+    },
+    {
+      "name": "video_pika_h3_flex_t2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_pika_h3_flex_t2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_pika_h3_flex_t2v.mp4"
+      ]
+    },
+    {
+      "name": "video_wan21_scail2_character_replacement_int8",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_wan21_scail2_character_replacement_int8.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_wan21_scail2_character_replacement_int8.mp4"
+      ]
+    },
+    {
+      "name": "video_wan2_1_infinitetalk",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_wan2_1_infinitetalk.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_wan2_1_infinitetalk.mp4"
+      ]
+    },
+    {
+      "name": "video_wan2_2_14B_i2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_wan2_2_14B_i2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_wan2_2_14B_i2v.mp4"
+      ]
+    },
+    {
+      "name": "video_wan_animate2",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_wan_animate2.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_wan_animate2.mp4"
+      ]
+    },
+    {
+      "name": "video_wan_vace_14B_v2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_wan_vace_14B_v2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_wan_vace_14B_v2v.mp4"
+      ]
+    },
+    {
+      "name": "video_wan_vace_flf2v",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates/video_wan_vace_flf2v.json",
+      "outputs": [
+        "https://github.com/Comfy-Org/workflow_templates/blob/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/output/video_wan_vace_flf2v.mp4"
+      ]
+    }
+  ]
+}
